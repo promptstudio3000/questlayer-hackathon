@@ -132,7 +132,10 @@ export default function TourHelper({
   onStep?: (id: string | null) => void;
 }) {
   const [state, setState] = useState<TourState | null>(null);
-  const [folded, setFolded] = useState(false);
+  const [foldChoice, setFolded] = useState<boolean | null>(null);
+  // A new player can see their first objective before opting into the tour.
+  const folded = foldChoice ?? !state?.started;
+  const offerAvatar = useRef<HTMLButtonElement>(null);
   const [busy, setBusy] = useState(false);
   const lastDone = useRef<number | null>(null);
   const [fresh, setFresh] = useState(false);
@@ -210,11 +213,16 @@ export default function TourHelper({
   }, [stepId]);
   if (!state?.enabled || state.hidden === true) return null;
 
-  // Not started yet: "Not now" folds Pip to a small head in the corner; a tap opens the offer again.
+  function foldOffer() {
+    setFolded(true);
+    offerAvatar.current?.focus();
+  }
+
+  // An unstarted tour waits behind Pip in the corner until the player opens it.
   if (!state.started)
     return onMap ? (
       <aside className={`tour-helper${folded ? " is-folded" : ""}`} aria-label={tr("Tour")}>
-        <button type="button" className="tour-avatar" onClick={() => setFolded(!folded)} aria-label={folded ? tr("Open the tour") : tr("Fold the tour")}>
+        <button type="button" className="tour-avatar" ref={offerAvatar} aria-expanded={!folded} onClick={() => setFolded(!folded)} aria-label={folded ? tr("Open the tour") : tr("Fold the tour")}>
           <Pip />
         </button>
         {!folded && (
@@ -223,12 +231,12 @@ export default function TourHelper({
             <p className="tour-sub">{tr("Every quest, encounter and trade, step by step.")}</p>
             <div className="tour-buttons">
               <button type="button" className="tour-go" disabled={busy} onClick={() => void act("start")}>{tr("Start the tour")}</button>
-              <button type="button" className="tour-quiet" onClick={() => setFolded(true)}>{tr("Not now")}</button>
+              <button type="button" className="tour-quiet" onClick={foldOffer}>{tr("Not now")}</button>
             </div>
           </div>
         )}
         {!folded && (
-          <button type="button" className="tour-fold" onClick={() => setFolded(true)} aria-label={tr("Close")}>
+          <button type="button" className="tour-fold" onClick={foldOffer} aria-label={tr("Close")}>
             <X size={16} aria-hidden="true" />
           </button>
         )}
@@ -240,7 +248,7 @@ export default function TourHelper({
     const list = state.transactions?.list || [];
     return (
       <aside className={`tour-helper tour-finished${folded ? " is-folded" : ""}`} aria-label={tr("Tour")}>
-        <button type="button" className="tour-avatar" onClick={() => setFolded(!folded)} aria-label={folded ? tr("Open the tour") : tr("Fold the tour")}><Pip mood="cheer" /></button>
+        <button type="button" className="tour-avatar" aria-expanded={!folded} onClick={() => setFolded(!folded)} aria-label={folded ? tr("Open the tour") : tr("Fold the tour")}><Pip mood="cheer" /></button>
         {!folded && (
           <div className="tour-body">
             <p className="tour-line">{tr("Tour done!")}</p>
@@ -318,7 +326,7 @@ export default function TourHelper({
   };
   return (
     <aside className={`tour-helper${folded ? " is-folded" : ""}${fresh ? " is-fresh" : ""}`} aria-label={tr("Tour")} aria-live="polite">
-      <button type="button" className="tour-avatar" onClick={() => setFolded(!folded)} aria-label={folded ? tr("Open the tour") : tr("Fold the tour")}>
+      <button type="button" className="tour-avatar" aria-expanded={!folded} onClick={() => setFolded(!folded)} aria-label={folded ? tr("Open the tour") : tr("Fold the tour")}>
         <Pip mood={fresh ? "cheer" : spot ? "point" : "talk"} />
         {count}
       </button>
