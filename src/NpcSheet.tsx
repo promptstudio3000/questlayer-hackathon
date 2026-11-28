@@ -96,6 +96,7 @@ export default function NpcSheet({ actorId, playerId, draftRealm, encounter, onC
   const [trades, setTrades] = useState<Record<string, NpcTrade>>({});
   const [vault, setVault] = useState<KeeperView | null>(null);
   const [tab, setTab] = useState<Tab>("talk");
+  const tabChosen = useRef(false);
   const [selectedOffer, setSelectedOffer] = useState<ActorOffer | null>(null);
   const flowHost = useRef<HTMLDivElement>(null);
   useEffect(() => {
@@ -201,24 +202,31 @@ export default function NpcSheet({ actorId, playerId, draftRealm, encounter, onC
   const active = reply?.active ?? [];
   const ready = active.filter((line) => line.steps.every((s) => s.done));
   const offers = reply?.menu || [];
+  const taskCount = offers.length + active.length;
   const pendingHandOver = Object.entries(trades).filter(([, x]) => x.kind === "trade_up" && x.state === "issued");
   const hasVault = !!(vault || keeperPanel);
   const tabs: ScreenTab<Tab>[] = [
     { id: "talk", label: t.tabTalk, icon: Sparkle },
-    { id: "tasks", label: t.tabTasks, icon: ListChecks, count: offers.length + ready.length || undefined },
+    { id: "tasks", label: t.tabTasks, icon: ListChecks, count: taskCount || undefined },
     ...(hasVault ? [{ id: "vault" as Tab, label: t.tabVault, icon: Vault }] : []),
     { id: "about", label: t.tabAbout, icon: IdentificationCard },
   ];
-  // The first tab is the one with something to do: a reward to collect or a
-  // trader's counter goes to Tasks, the keeper to the vault, the rest talk.
-  const opened = useRef(false);
+  // Let a keeper's vault finish loading before choosing its default tab.
+  // Once the player picks a tab, background replies leave that choice alone.
   useEffect(() => {
-    if (!reply || opened.current) return;
-    opened.current = true;
-    if (ready.length || (archetype === "trader" && offers.length)) setTab("tasks");
-    else if (archetype === "keeper" && hasVault) setTab("vault");
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [reply, hasVault]);
+    if (!reply || tabChosen.current) return;
+    if (taskCount) setTab("tasks");
+    else if (archetype === "keeper") {
+      if (!hasVault) return;
+      setTab("vault");
+    }
+    tabChosen.current = true;
+  }, [reply, taskCount, archetype, hasVault]);
+
+  const chooseTab = (next: Tab) => {
+    tabChosen.current = true;
+    setTab(next);
+  };
 
   const offerMeta = (offer: ActorOffer) => {
     const terms = offer.terms as { xp?: number; aura?: boolean; patron?: boolean; pathLine?: number; pathOf?: number };
@@ -279,7 +287,7 @@ export default function NpcSheet({ actorId, playerId, draftRealm, encounter, onC
           </div>
         </header>
 
-        <ScreenTabs label={t.talkTo(name)} idBase={`npc-${actorId}`} tabs={tabs} value={tab} onChange={setTab} sticky={false} />
+        <ScreenTabs label={t.talkTo(name)} idBase={`npc-${actorId}`} tabs={tabs} value={tab} onChange={chooseTab} sticky={false} />
 
         {error && (
           <div className="npc-error" role="alert">
@@ -312,9 +320,9 @@ export default function NpcSheet({ actorId, playerId, draftRealm, encounter, onC
                 {t.thinking}
               </p>
             )}
-            {reply && (offers.length > 0 || ready.length > 0) && (
-              <button type="button" className="npc-link" onClick={() => setTab("tasks")}>
-                {t.tasksWaiting(offers.length + ready.length)} →
+            {reply && taskCount > 0 && (
+              <button type="button" className="npc-link" onClick={() => chooseTab("tasks")}>
+                {t.tasksWaiting(taskCount)} →
               </button>
             )}
           </div>
