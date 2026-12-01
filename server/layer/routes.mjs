@@ -1,6 +1,6 @@
 // /api/layer/* (docs/LAYER.md). Reuses the authenticated game session; a
 // request body can never select the acting explorer.
-import { LAYER_REGISTRY, publicLayer } from "./layers.mjs";
+import { LAYER_REGISTRY, publicLayer, DEFAULT_LAYER } from "./layers.mjs";
 
 export function createLayerRoutes({ store, authenticate, actorFor }) {
   return {
@@ -20,7 +20,12 @@ export function createLayerRoutes({ store, authenticate, actorFor }) {
         const chunks = [];
         for await (const chunk of req) {
           size += chunk.length;
-          ctx.assert(size <= 8192, "This layer request is too large.", 413);
+          const limit = store.gotchiverse && route === "gotchiverse/photo"
+            ? 67584
+            : store.gotchiverse && route === "gotchiverse/action"
+              ? 70000
+              : 8192;
+          ctx.assert(size <= limit, "This layer request is too large.", 413);
           chunks.push(chunk);
         }
         try {
@@ -35,6 +40,37 @@ export function createLayerRoutes({ store, authenticate, actorFor }) {
       const actor = actorFor(ctx.player);
       const q = (name) => url.searchParams.get(name);
       let result;
+      if(store.gotchiverse&&route.startsWith("gotchiverse/")){
+        if(route==="gotchiverse/status"&&method==="GET")result=store.gotchiverse.status(actor);
+        else if(route==="gotchiverse/workshop"&&method==="GET")result=store.gotchiverse.workshop(actor);
+        else if(route==="gotchiverse/state"&&method==="GET")result=store.gotchiverse.state(actor);
+        else if(route==="gotchiverse/finds"&&method==="GET")result=store.gotchiverse.finds(actor);
+        else if(route==="gotchiverse/realm"&&method==="GET")result=store.gotchiverse.realm(actor);
+        else if(route==="gotchiverse/wild"&&method==="GET")result=store.gotchiverse.wild(actor);
+        else if(route==="gotchiverse/bonk"&&method==="POST")result=store.gotchiverse.bonk(actor,input);
+        else if(route==="gotchiverse/collect"&&method==="POST")result=store.gotchiverse.collect(actor,input);
+        else if(route==="gotchiverse/photo"&&method==="POST"){
+          ctx.assert(input.action==="submit-field-photo","Expected a field photo.");
+          result=store.gotchiverse.action(actor,input);
+        }else if(route==="gotchiverse/photo"&&method==="GET"){
+          const bytes=store.gotchiverse.photo(actor,q("id"));
+          res.writeHead(200,{"Content-Type":"image/jpeg","X-Content-Type-Options":"nosniff","Cache-Control":"private,no-store",Vary:"Cookie"});
+          res.end(bytes);return true;
+        }else if(route==="gotchiverse/action"&&method==="POST"){
+          result=store.gotchiverse.action(actor,input);
+          if(input.action==="altar-cross"||input.action==="portal-travel")store.leave(actor,DEFAULT_LAYER);
+        }
+        else ctx.assert(false,"Unknown field action.",404);
+        ctx.respond(res,result,200,{"Cache-Control":"private,no-store",Vary:"Cookie"});return true;
+      }
+      if(store.gotchiverse&&route!=="layers"){
+        const target=input?.layer??q("layer");
+        ctx.assert(!["expedition/verify","expedition/parcel","expedition/economy"].includes(route),"Live settlement is disabled in this local world.",409);
+        if(route==="presence")ctx.assert(input.expedition===true&&!input.home,"Use the native expedition controls.",409);
+        if(route!=="leave")store.gotchiverse.allow(actor,target);
+        if(target?.startsWith("gv-"))ctx.assert(!["home","edit","plots","plot","expedition/parcel","expedition/verify"].includes(route),"This service is available in the northern realm.",409);
+        if(route==="expedition/enter"&&target?.startsWith("gv-")&&input.plaza)ctx.assert(false,"Use the camp to return.",409);
+      }
       if (route === "layers" && method === "GET") result = { layers: LAYER_REGISTRY.map(publicLayer) };
       else if (route === "expedition/enter" && method === "POST") result = store.expedition.enter(actor, input.layer, input.plaza === true);
       else if (route === "expedition/state" && method === "GET") result = store.expedition.snapshot(actor, q("layer"), Number(q("x")), Number(q("z")));

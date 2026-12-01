@@ -1,0 +1,10 @@
+export type AtlasRegion={id:string;name:string;x:number;z:number;width:number;depth:number;biome:string};
+export type FieldSite={id:string;name:string;kind:string;x:number;z:number;description:string};
+export const EQUATOR_Z:number;
+export const SOUTH_DOCK:Readonly<{x:number;y:number;z:number}>;
+export const SOUTH_CAMP:Readonly<{x:number;y:number;z:number}>;
+export const atlasRegions:readonly AtlasRegion[];
+export function regionAt(x:number,z:number):AtlasRegion|null;
+export function fieldSites(seed:number,south?:boolean):readonly FieldSite[];
+export function frontierBiome(seed:number):{id:number;name:string;fins:number};
+export function soundingRoute(seed:number):ReadonlyArray<{x:number;z:number}>;

@@ -1,0 +1,17 @@
+/* Gate Siege (Gotchiverse layer): the defence of a gate of the Great Portal. It wears the Watch's HUD and bar,
+   with a bank chip, a shield beside the hearts, and a bar of five builds for a cell in hand. */
+.gvs-shield { display: inline-flex; align-items: center; gap: 2px; margin-left: 6px; color: #ecd4ff; font-weight: 700; font-variant-numeric: tabular-nums; }
+.gvs-bank { background: rgb(53 230 255 / .14); color: #b8f6ff; }
+.gvs-bar[data-kind=cell] { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.gvs-bar[data-kind=cell] > button { min-height: 56px; padding: 4px 6px; gap: 6px; border-radius: 16px; }
+.gvs-bar[data-kind=cell] > button:first-child { grid-column: auto; }
+.gvs-bar[data-kind=end] { grid-template-columns: minmax(0, 1fr) 56px; }
+.gvs-bar[data-kind=end] > button:first-child { grid-column: auto; }
+.gvs-bar .gvw-cost { gap: 0 6px; }
+.gvs-why { grid-column: 1 / -1; margin: 0; font-size: 13px; text-align: center; color: #ffd35a; }
+.gvs-bar small[data-why] { color: #ffd35a; opacity: 1; }
+@media (max-height: 500px) and (min-width: 600px) {
+  .gvs-bar[data-kind=cell] { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
+  .gvs-bar[data-kind=cell] > button { min-height: 48px; }
+  .gvs-bar[data-kind=cell] > .gvw-side { min-height: 48px; }
+}

@@ -1,0 +1,10 @@
+.gv-farm-offer {display:flex;width:100%;align-items:center;gap:10px;text-align:left}
+.gv-farm-offer span {display:grid;gap:2px}
+.gv-farm-offer small {font-size:14px;color:var(--ink-secondary)}
+.gv-farm-detail .gv-pump-list {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.gv-farm-detail .gv-pump-list button {display:flex;align-items:center;gap:7px;text-align:left;min-height:48px}
+.gv-farm-detail .gv-pump-list svg,.gv-farm-success svg {flex:none}
+.gv-farm-detail .gv-pump-list.repair {grid-template-columns:minmax(0,1fr)}
+.gv-farm-success {display:flex;gap:8px;align-items:center}
+
+.gv-pump-directions > summary {min-height:48px;align-content:center;cursor:pointer;font-weight:650;}

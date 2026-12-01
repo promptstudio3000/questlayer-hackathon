@@ -2,6 +2,8 @@
 // receipts and daily beacon activations in SQLite, plus ephemeral presence
 // in memory. Nonfinancial: MetaLayer shares read-only receipt validation,
 // without signing, payout or reward writes. Virtual positions are never GPS evidence.
+import { FIELD_MAX_SPEED } from "./field-pace.mjs";
+import {createGotchiverse} from "./gotchiverse.mjs";
 import { atomic } from "../database.mjs";
 import { assert, hash, id } from "../domain.mjs";
 import {
@@ -114,9 +116,12 @@ export const spawnOf = (plot) => ({
   z: plot.z0 + plot.size / 2,
 });
 
-export function createLayerStore(db, { now = () => Date.now(), economy = null } = {}) {
+export function createLayerStore(db, { now = () => Date.now(), economy = null, rewardSource = undefined } = {}) {
   ensureModuleVersion(db, LAYER_SCHEMA);
-  const expedition = createExpeditionStore(db, { now, onRecord: economy?.onRecord ?? null, ownsLand: economy?.ownsLand ?? null });
+  if(process.env.GOTCHIVERSE_LOCAL==="1")economy=null;
+  let gotchiverse;
+  const expedition = createExpeditionStore(db, { now, onRecord: economy?.onRecord ?? null, ownsLand: process.env.GOTCHIVERSE_LOCAL==="1" ? (actor,x0,z0,x,z)=>gotchiverse.ownsLand(actor,x0,z0,x,z) : economy?.ownsLand ?? null });
+  gotchiverse=process.env.GOTCHIVERSE_LOCAL==="1"?createGotchiverse(db,now,rewardSource):null;
   const presence = new Map();
   const plotRow = db.prepare(
     "SELECT p.*, pl.name AS owner_name FROM layer_plots p JOIN players pl ON pl.id=p.owner_id WHERE p.id=?",
@@ -273,7 +278,8 @@ export function createLayerStore(db, { now = () => Date.now(), economy = null } 
       position = { x, y, z, yaw: yaw ?? 0 };
       if (last && at - last.at < LAYER_LIMITS.presenceTtlMs) {
         const seconds = Math.max(0.25, (at - last.at) / 1000);
-        if (Math.hypot(x - last.x, z - last.z) > LAYER_LIMITS.maxSpeed * seconds + 4) {
+        const maxSpeed = input.expedition === true && process.env.GOTCHIVERSE_LOCAL === "1" ? FIELD_MAX_SPEED : LAYER_LIMITS.maxSpeed;
+        if (Math.hypot(x - last.x, z - last.z) > maxSpeed * seconds + 4) {
           position = { ...last };
           corrected = { x: last.x, y: last.y, z: last.z };
         }
@@ -287,6 +293,12 @@ export function createLayerStore(db, { now = () => Date.now(), economy = null } 
         position = { ...position, ...expeditionState.corrected };
         corrected = expeditionState.corrected;
       }
+    }
+    // Lickquidators hunt in Tier 2 and 3 land of the local Gotchiverse; a fall sets the explorer down in a ward.
+    const hunt = input.expedition === true && !corrected && gotchiverse?.hunt ? gotchiverse.hunt(actor, layer.id, position, at) : null;
+    if (hunt?.wake) {
+      corrected = { x: hunt.wake.x, y: hunt.wake.y, z: hunt.wake.z };
+      position = { ...position, ...corrected };
     }
     const look = publicLook(db, actor.id, at);
     presence.set(key, { ...position, at, name: actor.name, outfit: outfitById(input.outfit).id, layer: layer.id, peer: hash(key).slice(0, 16), look: { above: look.above, below: look.below } });
@@ -318,7 +330,7 @@ export function createLayerStore(db, { now = () => Date.now(), economy = null } 
       peers.push({ id: v.peer, name: v.name, outfit: v.outfit, x: v.x, y: v.y, z: v.z, yaw: v.yaw, look: v.look });
       if (peers.length >= LAYER_LIMITS.peersPerReply) break;
     }
-    return { peers, corrected, activated, progress: progress(actor, layer, at), ...(expeditionState ? { expedition: expeditionState } : {}) };
+    return { peers, corrected, activated, progress: progress(actor, layer, at), ...(expeditionState ? { expedition: expeditionState } : {}), ...(hunt ? { hunt } : {}) };
   }
 
   function leave(actor, layerId) {
@@ -335,5 +347,5 @@ export function createLayerStore(db, { now = () => Date.now(), economy = null } 
     if (!economy?.syncParcel) return { owned: false, owner: null };
     return economy.syncParcel(actor, Number(input.x0), Number(input.z0));
   };
-  return { home, plotsNear, plot, edit, visit, leave, expedition, economy: economyOf, syncParcel, progress: (actor, l) => progress(actor, layerOf(l)) };
+  return { gotchiverse, home, plotsNear, plot, edit, visit, leave, expedition, economy: economyOf, syncParcel, progress: (actor, l) => progress(actor, layerOf(l)) };
 }

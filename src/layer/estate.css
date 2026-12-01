@@ -1,0 +1,27 @@
+/* Estate and portal panels (Gotchiverse layer). They share the satchel's list, action and note styles (alchemica.css). */
+.estate-here { display: grid; gap: 4px; padding: 12px; border: 1px solid var(--control-border); border-radius: var(--radius-control); background: var(--surface); }
+.estate-here > small { font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; opacity: .72; }
+/* Zone, district and half stay on one line on a 360 px phone. */
+@media (max-width: 420px) { .estate-here > small { letter-spacing: .01em; } }
+.estate-here > b { font-size: 18px; line-height: 1.25; }
+.estate-here > p { margin: 0; }
+.estate-here > :is(.alch-actions, .estate-price, .estate-sign, .estate-door) { margin-top: 6px; }
+.estate-price { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px; }
+.estate-price .alch-chip { flex-direction: column; gap: 2px; padding: 8px 2px 6px; border: 1px solid var(--control-border); border-radius: var(--radius-control); }
+.estate-price .alch-qgold :is(svg, img, .gold-icon) { width: 16px; height: 16px; }
+.estate-refusal { font-weight: 600; opacity: 1; }
+.estate-heading { margin: 6px 0 0; font-size: var(--text-body, 15px); display: flex; align-items: baseline; gap: 8px; }
+.estate-heading > small { font-size: 12px; font-weight: 400; opacity: .72; }
+.estate-sign { display: grid; gap: 8px; }
+.estate-sign > label { display: grid; gap: 4px; font-size: 13px; }
+.estate-sign input { min-height: 48px; padding: 0 12px; font: inherit; font-size: 16px; color: inherit; border: 1px solid var(--control-border); border-radius: var(--radius-control); background: var(--surface); min-width: 0; }
+.estate-door { display: grid; gap: 8px; padding: 10px 12px; border-radius: var(--radius-control); background: color-mix(in srgb, var(--surface) 86%, #b65cff); }
+.estate-door > p { margin: 0; font-size: var(--text-meta); overflow-wrap: anywhere; }
+.estate-door a.primary-button { text-decoration: none; }
+.estate-panel .alch-list > li.estate-open { flex-wrap: wrap; }
+.estate-panel .alch-list > li.estate-open > .estate-door { flex: 1 1 100%; }
+.estate-buttons { display: inline-flex; gap: 6px; flex: none; }
+.estate-buttons > button { min-height: 48px; min-width: 48px; display: inline-flex; align-items: center; justify-content: center; }
+.estate-panel .alch-list > li > button { min-height: 48px; display: inline-flex; align-items: center; justify-content: center; gap: 6px; }
+.estate-panel .alch-list > li[data-closed] { opacity: .72; }
+.estate-closed { display: inline-flex; align-items: center; gap: 4px; font-size: 12px; font-weight: 700; }

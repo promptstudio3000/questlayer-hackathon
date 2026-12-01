@@ -1,5 +1,7 @@
 // Durable, nonfinancial MetaLayer play preview. All resource counts live here,
 // independently of QuestLayer inventory, XP, QGOLD and native settlement.
+import { FIELD_MAX_SPEED } from "./field-pace.mjs";
+import { EQUATOR_Z } from "./gotchiverse-world.mjs";
 import { atomic } from "../database.mjs";
 import { assert, hash, id } from "../domain.mjs";
 import {
@@ -133,7 +135,7 @@ export function createExpeditionStore(db, { now = () => Date.now(), near, onReco
         occupied(layer, x, y, z))
     )
       return row.block;
-    return naturalExpeditionBlock(layer.seed, x, y, z);
+    return naturalExpeditionBlock(layer.seed, x, y, z,process.env.GOTCHIVERSE_LOCAL==="1" && layer.id===DEFAULT_LAYER);
   }
   const activity = createLayerActivity(db, { now, ...near, onRecord });
   const story = createStoryStore(db, { now, readBlock, record: activity.record });
@@ -248,11 +250,16 @@ export function createExpeditionStore(db, { now = () => Date.now(), near, onReco
     // A body that slipped below the floor or above the sky (for example while
     // the first chunks were still loading) goes back to its last saved spot
     // instead of failing the whole world start.
-    if (y < 0 || y > HEIGHT + 4)
+    // A voyage lies south of the equator. In the charted world nobody walks across it:
+    // the lift carries explorers between the Night half and the Day half.
+    const wrongShore = process.env.GOTCHIVERSE_LOCAL === "1" &&
+      (layer.id.startsWith("gv-") ? z < EQUATOR_Z : (z >= EQUATOR_Z) !== (row.z >= EQUATOR_Z));
+    if (wrongShore || y < 0 || y > HEIGHT + 4)
       return { corrected: { x: row.x, y: row.y, z: row.z }, ...progress(actor, layer) };
     const seconds = Math.max(0.2, Math.min(2, (at - row.seen_at) / 1000));
+    const maxSpeed = process.env.GOTCHIVERSE_LOCAL === "1" ? FIELD_MAX_SPEED : 12;
     const corrected =
-      Math.hypot(x - row.x, z - row.z) > 12 * seconds + 2 ||
+      Math.hypot(x - row.x, z - row.z) > maxSpeed * seconds + 2 ||
       Math.abs(y - row.y) > 14 * seconds + 2;
     let blocked = false;
     for (const ox of [-0.29, 0.29])
@@ -359,7 +366,7 @@ export function createExpeditionStore(db, { now = () => Date.now(), near, onReco
       const pose = nearActor(actor, layer);
       const onSquare = inPlaza(target.x, target.z) && !protectedPlaza(target.x, target.z) && target.y > PLAZA.y && target.y < 40;
       const onOwnLand = !inPlaza(target.x, target.z) && target.y > 0 && target.y < 60 &&
-        !!ownsLand?.(actor, Math.floor(target.x / PARCEL) * PARCEL, Math.floor(target.z / PARCEL) * PARCEL);
+        !!ownsLand?.(actor, Math.floor(target.x / PARCEL) * PARCEL, Math.floor(target.z / PARCEL) * PARCEL, target.x, target.z);
       assert(onSquare || onOwnLand, "Build on the green areas of the public square or on your own land.", 403);
       assert(
         Math.hypot(

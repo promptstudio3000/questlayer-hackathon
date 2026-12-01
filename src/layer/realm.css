@@ -1,0 +1,28 @@
+/* What the land offers underfoot (a portal, a parcel, a game house) and the lift's passage. */
+.gv-realm-prompt { position: absolute; z-index: 4; top: calc(30% + 52px); left: 16px; right: 16px; width: fit-content; margin-inline: auto; display: flex; align-items: center; gap: 10px; min-height: 52px;
+  padding: 6px 14px 6px 12px; text-align: left; font: inherit; color: var(--ink); cursor: pointer;
+  border: 2px solid var(--action); border-radius: var(--radius-sheet, 16px); background: var(--surface); box-shadow: 0 4px 16px #25153355; animation: realm-prompt-in .28s ease-out; }
+.gv-realm-prompt > svg { flex: none; color: var(--action); }
+.gv-realm-prompt > span { display: grid; min-width: 0; }
+.gv-realm-prompt b { font-size: 15px; line-height: 1.25; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.gv-realm-prompt small { font-size: 12px; opacity: .78; white-space: nowrap; }
+.gv-realm-prompt:focus-visible { outline: 3px solid var(--action); outline-offset: 3px; }
+@keyframes realm-prompt-in { from { opacity: 0; translate: 0 8px; } }
+/* It sits just under the notice line (layer.css, top 30%), which may wrap to two lines on a phone. */
+@media (max-width: 700px) { .gv-realm-prompt { top: calc(30% + 68px); } }
+/* Short landscape: the middle belongs to the notice line and the explorer, so the prompt sits on the road card (layer.css). */
+@media (max-height: 500px) and (min-width: 600px) { .gv-realm-prompt { top: auto; bottom: 116px; left: auto; right: 80px; margin-inline: 0; max-width: min(35vw, 280px); min-height: 48px; } }
+
+/* The lift: a veil of ring-light that opens onto the place where it sets the explorer down. */
+.gv-lift { position: absolute; inset: 0; z-index: 30; pointer-events: none; overflow: hidden;
+  background: radial-gradient(120% 90% at 50% 55%, #fff 0, #e9dcff 22%, #a66bff 55%, #3a1680 100%); animation: lift-open 1.15s cubic-bezier(.3, .1, .2, 1) forwards; }
+.gv-lift > i { position: absolute; inset: -60% 0; background: repeating-linear-gradient(90deg, transparent 0 22px, #ffffff66 22px 24px, transparent 24px 61px, #ffffff3d 61px 62px, transparent 62px 97px);
+  mask-image: linear-gradient(#0000, #000 30%, #000 70%, #0000); animation: lift-rise 1.15s linear forwards; }
+@keyframes lift-open { 0%, 28% { opacity: 1; } 100% { opacity: 0; } }
+@keyframes lift-rise { from { translate: 0 28%; } to { translate: 0 -28%; } }
+@media (prefers-reduced-motion: reduce) {
+  .gv-realm-prompt { animation: none; }
+  .gv-lift { animation: lift-fade .4s linear forwards; background: #a66bff; }
+  .gv-lift > i { display: none; }
+  @keyframes lift-fade { from { opacity: .7; } to { opacity: 0; } }
+}

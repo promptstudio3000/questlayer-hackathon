@@ -2235,7 +2235,6 @@
   "Your hit did not land.": "Dein Treffer ging daneben.",
   "Your inventory and wallet are still available.": "Dein Inventar und deine Wallet sind weiter verfügbar.",
   "Your keys stay in your wallet. QuestLayer never asks for your recovery phrase.": "Deine Schlüssel bleiben in deiner Wallet. QuestLayer fragt nie nach deiner Wiederherstellungsphrase.",
-  "Your level and your skill decide this fight. Auras only change how it looks. You get one try per hour, and losing costs nothing.": "Dein Level und dein Können entscheiden diesen Kampf. Auras ändern nur das Aussehen. Du hast einen Versuch pro Stunde, und Verlieren kostet nichts.",
   "Your linked Aavegotchi": "Dein verknüpfter Aavegotchi",
   "Your linked account brings this explorer back on any device.": "Dein verknüpftes Konto bringt diesen Entdecker auf jedes Gerät zurück.",
   "Your local text draft was restored. Review it before saving; consent is never restored.": "Dein lokaler Textentwurf wurde wiederhergestellt. Prüfe ihn vor dem Speichern; die Zustimmung wird nie wiederhergestellt.",
@@ -3380,5 +3379,18 @@
   "Write the observation requirement, or untick it.": "Schreib die Beobachtungsanforderung oder entferne das Häkchen.",
   "Your quest title": "Titel deiner Quest",
   "{0} stops": "{0} Halte",
-  "1 stop": "1 Halt"
+  "1 stop": "1 Halt",
+  "Continent": "Kontinent",
+  "Face destination": "Zum Ziel blicken",
+  "Local terrain": "Gelände vor Ort",
+  "Northern Gotchiverse atlas": "Atlas des nördlichen Gotchiverse",
+  "Open field guide": "Feldführer öffnen",
+  "Region": "Region",
+  "Southern frontier": "Südliches Grenzland",
+  "Start in the Citaadel. Follow the market road to South Beach and sail beyond the equator.": "Starte in der Citaadel. Folge der Marktstraße nach South Beach und segle über den Äquator.",
+  "Track region": "Region anpeilen",
+  "{0} blocks": "{0} Blöcke",
+  "Gotchiverse": "Gotchiverse",
+  "The Citaadel": "Citaadel",
+  "Your level and your skill decide this fight. Auras only change how it looks. If it gets away, you can try again in a few minutes — losing costs nothing.": "Dein Level und dein Können entscheiden diesen Kampf. Auras ändern nur das Aussehen. Wenn es entkommt, kannst du es in ein paar Minuten erneut versuchen — Verlieren kostet nichts."
 }

@@ -21,13 +21,14 @@ import {
   type Icon,
 } from "@phosphor-icons/react";
 import { cue, feedbackPreferences, previewSound, setFeedbackPreferences, subscribeFeedback } from "../feedback";
+import {fieldText} from "./field-text";
 import { tr } from "../i18n";
 import { LanguageSetting, SettingsSwitch } from "../screens";
 import { Group, LinkRow } from "../SettingsScreen";
 import "../settings-screen.css";
 
-export function LayerSettings({ mapShown, onMap, onLocate, onAtlas, onSquare, onLand, onGuide, onProofs, onAccount, onExit }: {
-  mapShown: boolean; onMap: () => void; onLocate: () => void; onAtlas: () => void;
+export function LayerSettings({ mapShown, south, onMap, onLocate, onAtlas, onSquare, onLand, onGuide, onProofs, onAccount, onExit }: {
+  mapShown: boolean; south?:boolean; onMap: () => void; onLocate: () => void; onAtlas: () => void;
   onSquare: () => void; onLand: () => void; onGuide: () => void; onProofs: () => void;
   onAccount: () => void; onExit: () => void;
 }) {
@@ -45,7 +46,7 @@ export function LayerSettings({ mapShown, onMap, onLocate, onAtlas, onSquare, on
         <div className="settings-tiles">
           {tile(Crosshair, tr("My location"), onLocate)}
           {tile(MapTrifold, tr("Shared atlas"), onAtlas)}
-          {tile(House, tr("Central square"), onSquare)}
+          {tile(House, south?fieldText("Camp"):tr("Central square"), onSquare)}
           {tile(Cube, tr("Land and building"), onLand)}
         </div>
         <SettingsSwitch icon={MapTrifold} label={tr("Show minimap")} checked={mapShown} onChange={() => onMap()} />

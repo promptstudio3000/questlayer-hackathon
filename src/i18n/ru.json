@@ -2235,7 +2235,6 @@
   "Your hit did not land.": "Твой удар не попал.",
   "Your inventory and wallet are still available.": "Твой инвентарь и кошелёк по-прежнему доступны.",
   "Your keys stay in your wallet. QuestLayer never asks for your recovery phrase.": "Твои ключи остаются в кошельке. QuestLayer никогда не спрашивает фразу восстановления.",
-  "Your level and your skill decide this fight. Auras only change how it looks. You get one try per hour, and losing costs nothing.": "Исход этого боя решают твой уровень и умение. Ауры меняют только внешний вид. Одна попытка в час, и проигрыш ничего не стоит.",
   "Your linked Aavegotchi": "Твой привязанный Aavegotchi",
   "Your linked account brings this explorer back on any device.": "Привязанный аккаунт возвращает этого исследователя на любом устройстве.",
   "Your local text draft was restored. Review it before saving; consent is never restored.": "Твой локальный черновик восстановлен. Проверь его перед сохранением; согласие никогда не восстанавливается.",
@@ -3380,5 +3379,18 @@
   "Write the observation requirement, or untick it.": "Напиши требование наблюдения или сними галочку.",
   "Your quest title": "Название твоего квеста",
   "{0} stops": "Остановок: {0}",
-  "1 stop": "1 остановка"
+  "1 stop": "1 остановка",
+  "Continent": "Континент",
+  "Face destination": "Повернуться к цели",
+  "Local terrain": "Местный рельеф",
+  "Northern Gotchiverse atlas": "Атлас северного Готчиверса",
+  "Open field guide": "Открыть полевой журнал",
+  "Region": "Регион",
+  "Southern frontier": "Южное пограничье",
+  "Start in the Citaadel. Follow the market road to South Beach and sail beyond the equator.": "Начни в Цитадели. Пройди по рыночной дороге до Южного пляжа и отплыви за экватор.",
+  "Track region": "Отметить регион",
+  "{0} blocks": "Блоков: {0}",
+  "Gotchiverse": "Gotchiverse",
+  "The Citaadel": "Citaadel",
+  "Your level and your skill decide this fight. Auras only change how it looks. If it gets away, you can try again in a few minutes — losing costs nothing.": "Исход этого боя решают твой уровень и умение. Ауры меняют только внешний вид. Если он сбежит, через пару минут можно попробовать снова — проигрыш ничего не стоит."
 }

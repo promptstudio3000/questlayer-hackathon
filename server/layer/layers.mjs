@@ -19,11 +19,16 @@ export const LAYER_REGISTRY = Object.freeze([
 export const DEFAULT_LAYER = LAYER_REGISTRY[0].id;
 
 export function layerById(id) {
+  if(process.env.GOTCHIVERSE_LOCAL==="1"&&typeof id==="string"&&/^gv-[a-f0-9]{10}-[1-9][0-9]{0,8}$/.test(id)){
+   let seed=2166136261;for(const ch of id)seed=Math.imul(seed^ch.charCodeAt(0),16777619);
+   return {...LAYER_REGISTRY[0],id,seed:seed>>>0,demoActors:false};
+  }
   return LAYER_REGISTRY.find((layer) => layer.id === id) ?? null;
 }
 
 /** Fields the browser may see. */
 export const publicLayer = (layer) => ({
+  localGotchiverse:process.env.GOTCHIVERSE_LOCAL==="1",
   id: layer.id,
   name: layer.name,
   community: layer.community,

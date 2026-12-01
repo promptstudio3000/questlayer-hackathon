@@ -42,11 +42,18 @@ export function buildCityPlan(city, day) {
     // The demo layout keeps every zone, rarer ones too, open all day.
     alwaysOpen = city.demoZones?.alwaysOpen === true;
   const zones = base.map((z) => {
+    // Wider player-friendly windows apply from 2026-11-04 onward so historical
+    // published blueprints (2026-11-02 / 03) preserve their deterministic hashes.
+    const widerWindows = day >= "2026-11-04";
     const hours = alwaysOpen
       ? 0
-      : z.tier === 3 ? 1 : z.tier === 2 && z.slot === timedTier2 ? 3 : 0;
+      : z.tier === 3
+        ? (widerWindows ? 3 : 1)
+        : z.tier === 2 && z.slot === timedTier2
+          ? (widerWindows ? 6 : 3)
+          : 0;
     const opensAt = hours
-      ? endsAt - (24 - (z.tier === 3 ? 18 : 12)) * 3600000
+      ? endsAt - (24 - (z.tier === 3 ? (widerWindows ? 16 : 18) : (widerWindows ? 11 : 12))) * 3600000
       : startsAt;
     const zone = {
       ...z,

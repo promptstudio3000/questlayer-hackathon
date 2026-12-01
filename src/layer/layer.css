@@ -39,7 +39,7 @@
 .ml-sheet p { font-size: var(--text-body); line-height: 1.45; }
 .ml-sheet h2 { font-size: var(--text-title); font-weight: 500; }
 .ml-sheet h3 { font-size: 16px; font-weight: 600; }
-.ml-sheet .panel-heading { margin-bottom: 12px; }
+.ml-sheet .panel-heading { position: sticky; top: 0; z-index: 8; margin-bottom: 12px; padding-block: 4px 10px; background: var(--surface); border-bottom: 1px solid var(--decorative-border); }
 .ml-sheet .panel-heading > div { min-width: 0; flex: 1; }
 .ml-sheet .panel-heading h1 { font-size: 20px; line-height: 1.4; }
 .ml-sheet .panel-close { display: grid; place-items: center; min-width: 48px; min-height: 48px; padding: 0; }

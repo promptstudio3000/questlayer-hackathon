@@ -200,7 +200,7 @@ function Menu({ menu, busy, start, help }: { menu: ChallengeMenu; busy: boolean;
   return (
     <>
       <p className="monster-fair">
-        {tr("Your level and your skill decide this fight. Auras only change how it looks. You get one try per hour, and losing costs nothing.")}</p>
+        {tr("Your level and your skill decide this fight. Auras only change how it looks. If it gets away, you can try again in a few minutes — losing costs nothing.")}</p>
       {menu.tendency && (
         <p className="monster-tell">
           <Sparkle size={18} weight="fill" aria-hidden="true" /> {" "}{tr("Word on the street: it likes to")}{" "}

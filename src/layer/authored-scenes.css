@@ -1,0 +1,97 @@
+.gv-workshop,
+.gv-workshop-form,
+.gv-workshop-form form {
+  display: grid;
+  gap: 10px;
+}
+.gv-workshop h3 {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin: 2px 0 6px;
+  overflow-wrap: anywhere;
+}
+.gv-workshop label {
+  display: grid;
+  gap: 5px;
+  font-size: 14px;
+}
+.gv-workshop input,
+.gv-workshop textarea,
+.gv-workshop select {
+  font: inherit;
+  font-size: 16px;
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  padding: 10px;
+  min-height: 48px;
+}
+.gv-workshop :is(button, summary),
+.gv-workshop-placement button {
+  min-height: 48px;
+}
+.gv-workshop p {
+  overflow-wrap: anywhere;
+}
+.gv-workshop-placement {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+  flex: 1;
+}
+.gv-workshop-placement > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+.gv-workshop-placement button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-width: 48px;
+}
+.gv-workshop-placement small {
+  font-size: 14px;
+}
+
+.layer-screen.app-shell[data-screen][data-workshop-editing="true"]
+  .main-panel.ml-objective-panel {
+  inset: calc(env(safe-area-inset-top, 0px) + 60px) auto auto
+    max(10px, env(safe-area-inset-left, 0px));
+  width: min(310px, 64vw);
+  max-width: initial;
+  transform: none;
+  height: auto;
+  padding: 8px;
+  border-radius: 12px;
+}
+.layer-screen[data-workshop-editing="true"] > .ml-location {
+  visibility: hidden;
+}
+.layer-screen .gv-workshop-placement > div {
+  display: grid;
+  grid-template-columns: 48px minmax(0, 1fr) 48px;
+  gap: 4px;
+}
+.layer-screen .gv-workshop-placement button {
+  width: 100%;
+  margin: 0;
+  padding-inline: 4px;
+}
+.layer-screen .gv-workshop-placement button:not(.primary-button) {
+  border: 1px solid var(--control-border);
+  border-radius: 8px;
+  background: var(--surface-raised);
+  color: var(--ink);
+}
+
+.layer-screen.app-shell[data-screen][data-workshop-editing="true"] .topbar > .stake-tier-chip {
+  visibility: hidden;
+}
+@media (max-width: 520px) {
+  .layer-screen[data-workshop-editing="true"] > .ml-map-tools {
+    visibility: hidden;
+  }
+}

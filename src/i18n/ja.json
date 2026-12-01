@@ -2235,7 +2235,6 @@
   "Your hit did not land.": "攻撃が当たりませんでした。",
   "Your inventory and wallet are still available.": "持ち物とウォレットは引き続き利用できます。",
   "Your keys stay in your wallet. QuestLayer never asks for your recovery phrase.": "鍵はあなたのウォレットに保管されたままです。QuestLayerが復元フレーズを求めることはありません。",
-  "Your level and your skill decide this fight. Auras only change how it looks. You get one try per hour, and losing costs nothing.": "この戦いを決めるのはあなたのレベルと腕前。Auraは見た目を変えるだけです。挑戦は1時間に1回、負けても何も失いません。",
   "Your linked Aavegotchi": "連携したきみのAavegotchi",
   "Your linked account brings this explorer back on any device.": "連携したアカウントで、どのデバイスでもこの探検者に戻れます。",
   "Your local text draft was restored. Review it before saving; consent is never restored.": "ローカルのテキスト下書きを復元しました。保存前に確認してください。同意は復元されません。",
@@ -3380,5 +3379,18 @@
   "Write the observation requirement, or untick it.": "観察の条件を書くか、チェックを外そう。",
   "Your quest title": "クエストのタイトル",
   "{0} stops": "{0} か所",
-  "1 stop": "1 か所"
+  "1 stop": "1 か所",
+  "Continent": "大陸",
+  "Face destination": "目的地の方を向く",
+  "Local terrain": "周辺の地形",
+  "Northern Gotchiverse atlas": "ゴッチバース北部の地図帳",
+  "Open field guide": "冒険手帳を開く",
+  "Region": "地域",
+  "Southern frontier": "南の辺境",
+  "Start in the Citaadel. Follow the market road to South Beach and sail beyond the equator.": "シタデルから出発。市場通りを抜けてサウスビーチへ向かい、船で赤道の先を目指そう。",
+  "Track region": "地域を追跡",
+  "{0} blocks": "{0} ブロック",
+  "Gotchiverse": "Gotchiverse",
+  "The Citaadel": "Citaadel",
+  "Your level and your skill decide this fight. Auras only change how it looks. If it gets away, you can try again in a few minutes — losing costs nothing.": "この戦いを決めるのはあなたのレベルと腕前。Auraは見た目を変えるだけです。逃げられても数分後に再挑戦でき、負けても何も失いません。"
 }

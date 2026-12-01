@@ -1,9 +1,24 @@
+import type { Placement } from "./workshop-types";
 // Layer renderer and local simulation (docs/LAYER.md): chunked voxel world in
 // three.js, a third-person blocky explorer with low-gravity physics, voxel
 // building on the explorer's own plot, peers, plot borders and beacons.
 // The server stays authoritative for plots, edits and beacon activations.
 import * as THREE from "three";
 import { MARKER, SIGNAL_SITES, nearbyPlace, type WorldPlaceId } from "../../server/layer/story-world.mjs";
+import {altarCentre} from "../../server/layer/great-altar.mjs";
+import {hasSurveyReader,surveyBounds,surveyFrame} from "./survey-stream";
+import {createSurveyCamera} from "./survey-camera";
+import { authoredSceneModels } from "./authored-scene-models";
+import {distantGround} from "./distant-ground";
+import {FUD_TREE} from "./daark-tree";
+import {createRealmHorizon} from "./realm-horizon";
+import { createAtmosphere } from "./atmosphere";
+import { createLatticeMaterials } from "./lattice-materials";
+import { createChunkBatches, type ChunkHandles } from "./chunk-batch";
+import { isLatticeGround, latticeCss, latticeGroundY, meshChunkLattice, northStyle } from "./lattice-mesher";
+import { passageSigns } from "./route-signs";
+import { createCitaadelModels } from "./citaadel-models";
+import { EQUATOR_Z, fieldSites, frontierBiome } from "../../server/layer/gotchiverse-world.mjs";
 import { createWorldPlaces } from "./world-places";
 import {
   MINES,
@@ -21,12 +36,18 @@ import {
   type Bucket,
 } from "./mesher";
 import { createAvatar, disposeSprite, nameTag, type Avatar } from "./avatar";
+import { createFindsLayer, type FindRefusal, type FindsState, type FindTouch } from "./finds-layer";
+import { createRealmLayer, type RealmView } from "./realm-layer";
+import { createRealmDecor } from "./realm-decor";
+import { createWildLayer, type WildState } from "./wild-layer";
+import type { HuntView } from "../../server/layer/gotchiverse-pouch.mjs";
 import {
   BEACON_REACH,
   BLOCK,
   CHUNK,
   HEIGHT,
   PLOT_DEPTH,
+  SEA_LEVEL,
   SETTLE_Y,
   beaconsNear,
   biomeAt,
@@ -97,6 +118,10 @@ export type EngineOptions = {
   facing?: { x: number; z: number };
   home?: LayerPlot;
   expedition?: boolean;
+  south?: boolean;
+  /** The Day half of the local charted world: northern rules and terrain (mirrored), under the day sky. */
+  day?: boolean;
+  localGotchiverse?: boolean;
   /** MetaLayer: true when the explorer owns the 16 × 16 parcel at x, z. */
   ownLand?: (x: number, z: number) => boolean;
   demoActors?: boolean;
@@ -113,11 +138,21 @@ export type EngineOptions = {
   }) => Promise<{ token: string; durationMs: number }>;
   onMineFinish?: (token: string) => Promise<void>;
   onNotice: (text: "own-plot" | "too-far" | "occupied" | "depth" | "too-hard") => void;
+  /** Gotchiverse finds: the explorer touched a shard or a coin; the server decides the result. */
+  onFindTouch?: (touch: FindTouch) => void;
+  onFindRefused?: (reason: FindRefusal, tier: number) => void;
+  /** The explorer ran into a Lickquidator, or reached a cairn of the survey in hand. */
+  onBonk?: (id: string) => void;
+  onCairn?: (n: number) => void;
 };
+
+import { FIELD_WALK, FIELD_RUN, FIELD_BOOST } from "../../server/layer/field-pace.mjs";
+
+/** An open dialog that covers the whole view: a Guild game stage, or any dialog that says so. */
+const COVERING_STAGE = "dialog[open].gvg-stage, dialog[open][data-covers-world]";
 
 const GRAVITY = 17,
   JUMP = 7.6,
-  WALK = 4.6,
   HALF = 0.3,
   TALL = 1.8,
   REACH = 9,
@@ -126,12 +161,18 @@ const key = (x: number, y: number, z: number) => `${x},${y},${z}`;
 
 export function createLayerEngine(host: HTMLElement, options: EngineOptions) {
   const { seed, phone } = options;
+  const localRealm=!!options.localGotchiverse;
   const renderer = new THREE.WebGLRenderer({
     antialias: !phone,
     powerPreference: "high-performance",
+    // Long sight lines: a reversed depth buffer keeps far terrain free of flicker where the GPU supports it.
+    reversedDepthBuffer: localRealm,
   });
   renderer.setPixelRatio(Math.min(devicePixelRatio || 1, phone ? 1.25 : 1.5));
   renderer.outputColorSpace = THREE.SRGBColorSpace;
+  renderer.shadowMap.enabled=localRealm;
+  renderer.shadowMap.type=THREE.PCFSoftShadowMap;
+  renderer.shadowMap.autoUpdate=false;
   const canvas = renderer.domElement;
   canvas.className = "layer-canvas";
   canvas.tabIndex = 0;
@@ -140,27 +181,41 @@ export function createLayerEngine(host: HTMLElement, options: EngineOptions) {
   host.append(canvas);
 
   const scene = new THREE.Scene();
-  const radius = phone ? 2 : 3;
-  const fogFar = radius * CHUNK - 8;
-  const camera = new THREE.PerspectiveCamera(phone ? 68 : 60, 1, 0.1, 900);
+  const radius = localRealm ? (phone ? 3 : 5) : (phone ? 2 : 3);
+  const fogFar = localRealm ? (phone ? 300 : 460) : radius * CHUNK - 8;
+  // Haze reaches far past the editable chunks; coarse terrain fills the distance (distant-ground.ts).
+  const hazeFar = phone ? 760 : 1300;
+  // Southern frontiers change belt every 512 blocks; the north follows the atlas.
+  const SOUTH_STYLES = ["wetland", "crag", "desert", "southwood"];
+  const styleAt = options.south
+    ? (_x: number, z: number) => z < EQUATOR_Z + 6 ? "beach" : SOUTH_STYLES[(frontierBiome(seed).id + Math.max(0, Math.floor((z - EQUATOR_Z) / 512))) % 4]
+    : northStyle;
+  const distant = localRealm ? distantGround(scene,seed,phone,!options.south,styleAt) : null;
+  let terrainRevision=0, surveyGroundReady=false;
+  const camera = new THREE.PerspectiveCamera(phone ? 68 : 60, 1, 0.1, localRealm && !options.south ? FUD_TREE.sight+160 : 900);
 
   // ------------------------------------------------------------ space sky
   const hour = new Date().getHours() + new Date().getMinutes() / 60;
   const daylight = Math.max(0, Math.min(1, Math.min(hour - 6, 21 - hour) / 2));
   const sky = new THREE.Color().lerpColors(
-    new THREE.Color(0x0a0820),
-    new THREE.Color(0x2c2470),
+    new THREE.Color(localRealm ? 0x45345c : 0x0a0820),
+    new THREE.Color(localRealm ? 0x829bc6 : 0x2c2470),
     daylight,
   );
   scene.background = sky;
   scene.fog = new THREE.Fog(
-    sky.clone().lerp(new THREE.Color(0x3a2f7a), 0.4),
-    fogFar * 0.45,
+    sky.clone().lerp(new THREE.Color(localRealm ? 0xc296b3 : 0x3a2f7a), localRealm ? .23 : .4),
+    fogFar * (localRealm ? .33 : .45),
     fogFar,
   );
+  // The far silhouettes are the landmarks of the Night half.
+  const horizon=localRealm&&!options.south&&!options.day?createRealmHorizon(scene):null;
   const skyGroup = new THREE.Group();
   scene.add(skyGroup);
-  {
+  // The Gotchiverse has a living sky; the classic layer keeps its fixed space sky.
+  const atmosphere = localRealm ? createAtmosphere(scene, skyGroup, {half: options.south || options.day ? "day" : "night", phone, reducedMotion: options.reducedMotion, fogFar: hazeFar, styleAt}) : null;
+  const surveyView=localRealm?createSurveyCamera(renderer,scene,skyGroup,seed,!!options.south):null;
+  if(!localRealm){
     const stars = new Float32Array(1800 * 3);
     for (let i = 0; i < 1800; i++) {
       const u = Math.random() * 2 - 1,
@@ -178,7 +233,9 @@ export function createLayerEngine(host: HTMLElement, options: EngineOptions) {
         g,
         new THREE.PointsMaterial({
           color: 0xffffff,
-          size: 1.6,
+          size: localRealm?1.2:1.6,
+          transparent: localRealm, opacity:localRealm?.72-.58*daylight:1,
+          depthWrite:!localRealm,
           sizeAttenuation: false,
           fog: false,
         }),
@@ -192,7 +249,8 @@ export function createLayerEngine(host: HTMLElement, options: EngineOptions) {
         fog: false,
       }),
     );
-    planet.position.set(-260, 170, -420);
+    if(localRealm){planet.position.set(-445,162,52);planet.scale.setScalar(.71);}
+    else planet.position.set(-260, 170, -420);
     const ring = new THREE.Mesh(
       new THREE.RingGeometry(95, 140, 64),
       new THREE.MeshBasicMaterial({
@@ -205,6 +263,7 @@ export function createLayerEngine(host: HTMLElement, options: EngineOptions) {
     );
     ring.position.copy(planet.position);
     ring.rotation.set(1.2, 0.3, 0.2);
+    if(localRealm){ring.scale.setScalar(.71);ring.rotation.set(.28,.94,-.44);}
     const moon = new THREE.Mesh(
       new THREE.SphereGeometry(16, 20, 12),
       new THREE.MeshLambertMaterial({
@@ -216,13 +275,22 @@ export function createLayerEngine(host: HTMLElement, options: EngineOptions) {
     moon.position.set(300, 210, -250);
     skyGroup.add(planet, ring, moon);
   }
-  scene.add(
+  if (!atmosphere) scene.add(
     new THREE.HemisphereLight(0xc9b8ff, 0x2a2040, 1.6 + daylight * 0.8),
   );
-  const sun = new THREE.DirectionalLight(0xfff1dc, 1.2 + daylight * 1.4);
+  const sun = atmosphere?.sun ?? new THREE.DirectionalLight(0xfff1dc, 1.2 + daylight * 1.4);
   sun.position.set(0.5, 1, 0.3);
   scene.add(sun);
-  const materials = {
+  let shadowX=Infinity,shadowZ=Infinity;
+  if(localRealm){
+    sun.castShadow=true;
+    const span=phone?21:30;
+    Object.assign(sun.shadow.camera,{left:-span,right:span,top:span,bottom:-span,near:.5,far:110});
+    sun.shadow.camera.updateProjectionMatrix();
+    sun.shadow.mapSize.set(phone?768:1024,phone?768:1024);
+    sun.shadow.bias=-.00055;sun.shadow.normalBias=.045;scene.add(sun.target);
+  }
+  const materials: Record<string, THREE.Material> = atmosphere ? createLatticeMaterials(atmosphere.uniforms.time) : {
     opaque: new THREE.MeshLambertMaterial({ vertexColors: true }),
     glow: new THREE.MeshBasicMaterial({ vertexColors: true }),
     clear: new THREE.MeshLambertMaterial({
@@ -232,13 +300,15 @@ export function createLayerEngine(host: HTMLElement, options: EngineOptions) {
       depthWrite: false,
     }),
   };
-
+  const blockCss = localRealm ? latticeCss : cssColor;
+  const batches = localRealm ? createChunkBatches(scene, materials, phone) : null;
   // ------------------------------------------------------------- chunks
   type Chunk = {
     cx: number;
     cz: number;
     vox: Uint8Array;
     group: THREE.Group | null;
+    handles?: ChunkHandles | null;
     dirty: boolean;
   };
   const chunks = new Map<string, Chunk>();
@@ -250,7 +320,7 @@ export function createLayerEngine(host: HTMLElement, options: EngineOptions) {
   const publicBlocks = new Map<string, number>();
   const naturalAt = (x: number, y: number, z: number) =>
     options.expedition
-      ? naturalExpeditionBlock(seed, x, y, z)
+      ? naturalExpeditionBlock(seed, x, y, z,localRealm && !options.south)
       : columnBlock(column(seed, x, z), y);
   function overrideAt(x: number, y: number, z: number) {
     if (options.expedition) return publicBlocks.get(key(x, y, z));
@@ -268,7 +338,16 @@ export function createLayerEngine(host: HTMLElement, options: EngineOptions) {
     return overrideAt(x, y, z) ?? naturalAt(x, y, z);
   }
   const places = options.expedition ? createWorldPlaces(scene, !!options.demoActors, (x,z) =>
-    blockAt(Math.floor(x),15,Math.floor(z)) === BLOCK.air && blockAt(Math.floor(x),16,Math.floor(z)) === BLOCK.air) : null;
+    blockAt(Math.floor(x),15,Math.floor(z)) === BLOCK.air && blockAt(Math.floor(x),16,Math.floor(z)) === BLOCK.air,localRealm) : null;
+  const workshopModels=localRealm && !options.south ? authoredSceneModels(scene) : null;
+  const architecture = localRealm ? createCitaadelModels(scene, {seed,sightDistance:fogFar,
+    south: !!options.south,
+    sites: fieldSites(seed, !!options.south).map(s => s.kind === 'signal' ? {...s,fins:options.south ? frontierBiome(seed).fins : 3} : s),
+    ground: (x,z) => {
+      for(let y=27;y>=3;y--)if(isSolid(naturalAt(Math.floor(x),y,Math.floor(z))))return y+1;
+      return 15;
+    }
+  }) : null;
   /** Writes a voxel into every loaded chunk whose padded copy holds it. */
   function setVoxel(x: number, y: number, z: number, b: number) {
     for (let ox = -1; ox <= 1; ox++)
@@ -298,6 +377,14 @@ export function createLayerEngine(host: HTMLElement, options: EngineOptions) {
     return g;
   }
   function remesh(c: Chunk) {
+    if (batches) {
+      // The Gotchiverse draws the same cells as shaped, faceted land (lattice-mesher.ts).
+      batches.remove(c.handles);
+      c.handles = batches.add(meshChunkLattice(c.vox, c.cx, c.cz, {style: styleAt, phone}));
+      c.dirty = false;
+      renderer.shadowMap.needsUpdate = true;
+      return;
+    }
     if (c.group) {
       scene.remove(c.group);
       c.group.children.forEach((m) => (m as THREE.Mesh).geometry.dispose());
@@ -317,9 +404,10 @@ export function createLayerEngine(host: HTMLElement, options: EngineOptions) {
     c.dirty = false;
   }
   function loadChunk(cx: number, cz: number) {
-    const vox = chunkVoxels(seed, cx, cz, options.expedition);
+    const vox = chunkVoxels(seed, cx, cz, options.expedition, localRealm && !options.south);
     const c: Chunk = { cx, cz, vox, group: null, dirty: true };
     chunks.set(ckey(cx, cz), c);
+    terrainRevision++;
     const x0 = cx * CHUNK - 1,
       z0 = cz * CHUNK - 1;
     for (const p of plots.values()) {
@@ -347,11 +435,14 @@ export function createLayerEngine(host: HTMLElement, options: EngineOptions) {
     remesh(c);
   }
   function unloadChunk(c: Chunk) {
+    batches?.remove(c.handles);
+    c.handles = null;
     if (c.group) {
       scene.remove(c.group);
       c.group.children.forEach((m) => (m as THREE.Mesh).geometry.dispose());
     }
     chunks.delete(ckey(c.cx, c.cz));
+    terrainRevision++;
   }
 
   // -------------------------------------------------------------- plots
@@ -420,22 +511,31 @@ export function createLayerEngine(host: HTMLElement, options: EngineOptions) {
     options.spawn.z,
   );
   const vel = new THREE.Vector3();
-  const arrivalYaw = options.facing ? Math.atan2(pos.x-options.facing.x,pos.z-options.facing.z) : 0;
+  // All eight native guest arrival slots share the clear lane through Lantern Court.
+  const arrivingAtCourt = localRealm && !options.south && !options.day &&
+    pos.x >= 10 && pos.x <= 17 && Math.abs(pos.z) <= 2;
+  const arrivalFocus=arrivingAtCourt?null:options.facing;
+  // A newcomer looks south down the lane to Tide Gate from every arrival slot (the camera stands
+  // north of the explorer). Aiming at the Keeper instead swung it behind a market stall from the eastern slots.
+  const arrivalYaw = arrivingAtCourt ? Math.PI : arrivalFocus ? Math.atan2(pos.x-arrivalFocus.x,pos.z-arrivalFocus.z) : 0;
   let onGround = false,
     lastGround = false,
     camYaw = arrivalYaw,
-    camPitch = 0.45,
-    camDist = phone ? 7 : 6.5,
+    camPitch = arrivingAtCourt ? .3 : localRealm ? .24 : .45,
+    camDist = localRealm ? (phone?7.3:8) : (phone?7:6.5),
     faceYaw = options.expedition ? arrivalYaw : Math.PI,
     running = true,
+    boost = false,
     follow = false,
     inputEnabled = true;
-  const me = createAvatar(options.outfit, options.aura);
+  const me = createAvatar(options.outfit, options.aura, localRealm);
   scene.add(me.group);
+  const passage = localRealm && !options.south ? passageSigns(scene,me.group) : null;
   const move = { x: 0, y: 0 };
   const keys = new Set<string>();
   let wantJump = false;
   function collides(px: number, py: number, pz: number) {
+    if(architecture?.collides(px,py,pz,HALF,TALL-.01))return true;
     for (let x = Math.floor(px - HALF); x <= Math.floor(px + HALF); x++)
       for (let y = Math.floor(py); y <= Math.floor(py + TALL - 0.01); y++)
         for (let z = Math.floor(pz - HALF); z <= Math.floor(pz + HALF); z++)
@@ -479,10 +579,10 @@ export function createLayerEngine(host: HTMLElement, options: EngineOptions) {
       dx = -Math.sin(camYaw) * my + Math.cos(camYaw) * mx;
       dz = -Math.cos(camYaw) * my - Math.sin(camYaw) * mx;
     }
-    const speed =
-      (options.expedition && (keys.has("shift") ? !running : running)
-        ? 8.5
-        : WALK) * (swimming ? 0.55 : 1);
+    const shift = keys.has("shift");
+    const useRun = localRealm ? running : shift ? !running : running;
+    const baseSpeed = options.expedition && useRun ? FIELD_RUN : FIELD_WALK;
+    const speed = baseSpeed * (localRealm && (shift || boost) ? FIELD_BOOST : 1) * (swimming ? 0.55 : 1);
     vel.x = dx * speed;
     vel.z = dz * speed;
     if (wantJump && (onGround || swimming)) vel.y = swimming ? 4.2 : JUMP;
@@ -514,6 +614,8 @@ export function createLayerEngine(host: HTMLElement, options: EngineOptions) {
             pos.y += 1.01;
           else pos[axis] -= d;
         }
+        // Official decor stands in the way of a step towards it; a step away is always free.
+        if (realmDecor?.blocks(pos.x, pos.y, pos.z, HALF, TALL, axis === "x" ? pos.x - d : pos.x, axis === "z" ? pos.z - d : pos.z)) pos[axis] -= d;
       }
       pos.y += vel.y * h;
       if (collides(pos.x, pos.y, pos.z)) {
@@ -527,6 +629,12 @@ export function createLayerEngine(host: HTMLElement, options: EngineOptions) {
     lastGround = onGround;
     if (pos.y < -8) teleport(options.spawn);
     me.group.position.copy(pos);
+    if (localRealm) {
+      // Collision still uses whole cells; the explorer is drawn on the shaped hillside.
+      const want = onGround ? drawnLift(pos.x, pos.y, pos.z) : 0;
+      footLift += (want - footLift) * Math.min(1, dt * 14);
+      me.group.position.y += footLift;
+    }
     const diff = Math.atan2(
       Math.sin(faceYaw - me.group.rotation.y),
       Math.cos(faceYaw - me.group.rotation.y),
@@ -534,24 +642,95 @@ export function createLayerEngine(host: HTMLElement, options: EngineOptions) {
     me.group.rotation.y += diff * Math.min(1, dt * 12);
     return Math.hypot(dx, dz) > 0.05;
   }
+  /** First cell above the natural ground of a column, as the lattice mesher counts it. */
+  function groundOf(x: number, z: number) {
+    let y = 0;
+    while (y < HEIGHT && isLatticeGround(blockAt(x, y, z))) y++;
+    return y;
+  }
+  let footLift = 0;
+  /** How far the drawn hillside sits above or below a standing height at this point. */
+  function drawnLift(x: number, y: number, z: number) {
+    if (Math.abs(groundOf(Math.floor(x), Math.floor(z)) - y) > 0.05) return 0;
+    return Math.max(-1, Math.min(1, latticeGroundY(x, z, groundOf) - y));
+  }
   function teleport(p: { x: number; y: number; z: number }) {
     pos.set(p.x, p.y, p.z);
     vel.set(0, 0, 0);
   }
+  // Shards and coins hover over the drawn hillside, moved out of trunks, walls and models.
+  const FIND_NUDGES = [[0, 0], [2.5, 0], [-2.5, 0], [0, 2.5], [0, -2.5]];
+  function clearSpot(x: number, z: number) {
+    for (const [dx, dz] of FIND_NUDGES) {
+      const px = x + dx, pz = z + dz, bx = Math.floor(px), bz = Math.floor(pz), ground = groundOf(bx, bz);
+      if (ground <= SEA_LEVEL - 1 || isSolid(blockAt(bx, ground, bz)) || isSolid(blockAt(bx, ground + 1, bz))) continue;
+      const y = latticeGroundY(px, pz, groundOf);
+      if (architecture?.collides(px, y + 0.2, pz, 0.35, 1.4)) continue;
+      return { x: px, y, z: pz };
+    }
+    return null;
+  }
+  const finds = localRealm && options.onFindTouch ? createFindsLayer(scene, {
+    seed, south: !!options.south, phone, reducedMotion: options.reducedMotion,
+    spotFor: clearSpot,
+    onTouch: options.onFindTouch,
+    onRefused: options.onFindRefused ?? (() => {}),
+    label: (text, color) => nameTag(text, color),
+    disposeLabel: disposeSprite,
+  }) : null;
+  const chest = new THREE.Vector3();
+  let realmRevision = -1, realmDrawnAt = 0;
+  // Small portals, parcel borders and game houses of the charted (northern) world.
+  const wild = localRealm && !options.south && options.onBonk ? createWildLayer(scene, {
+    seed, phone, reducedMotion: !!options.reducedMotion, spotFor: clearSpot,
+    groundAt: (x, z) => latticeGroundY(x, z, groundOf),
+    onBonk: options.onBonk, onCairn: options.onCairn ?? (() => {}),
+    label: (text, color) => nameTag(text, color, 26), disposeLabel: disposeSprite,
+  }) : null;
+  const realmLayer = localRealm && !options.south ? createRealmLayer(scene, {
+    phone, reducedMotion: options.reducedMotion,
+    groundAt: (x, z) => latticeGroundY(x, z, groundOf),
+    label: (text, color) => nameTag(text, color, 26),
+    disposeLabel: disposeSprite,
+  }) : null;
+  const realmDecor = localRealm && !options.south ? createRealmDecor(scene, { day: !!options.day, groundAt: (x, z) => latticeGroundY(x, z, groundOf) }) : null;
 
   // ------------------------------------------------------------- camera
   const target = new THREE.Vector3();
+  type EncounterView = {x:number;y:number;z:number};
+  let encounterView:EncounterView|null = null;
+  let sanctuaryView = false;
+  function lowestCameraPitch() {
+    if (!localRealm || options.south) return -.15;
+    const distance = Math.hypot(pos.x - FUD_TREE.x, pos.z - FUD_TREE.z);
+    return -.15 - 1.03 * (1 - THREE.MathUtils.smoothstep(distance, 90, 380));
+  }
   function placeCamera() {
-    target.set(pos.x, pos.y + 1.5, pos.z);
+    if(sanctuaryView){
+      camera.position.set(altarCentre.x+58,61,altarCentre.z+108);
+      camera.lookAt(altarCentre.x,54,altarCentre.z);
+      skyGroup.position.copy(camera.position);
+      return;
+    }
+    // In the grove the player can tilt into the treetop while the orbit stays
+    // above the ground. Neutral pitch and the usual walking view are unchanged.
+    if (camPitch < -.15) camPitch = Math.max(camPitch, lowestCameraPitch());
+    const treeLook = camPitch < -.15 ? -Math.sin(camPitch + .15) * camDist : 0;
+    target.set(pos.x, pos.y + 1.5 + treeLook, pos.z);
     const off = new THREE.Vector3(
       Math.sin(camYaw) * Math.cos(camPitch),
       Math.sin(camPitch),
       Math.cos(camYaw) * Math.cos(camPitch),
     );
-    let d = camDist;
-    for (let t = 0.6; t <= camDist; t += 0.25) {
+    if (encounterView) {
+      target.set(encounterView.x, encounterView.y + 1.35, encounterView.z);
+      off.set(.38,.22,.90).normalize();
+    }
+    const orbitDistance = encounterView ? 7.5 : camDist;
+    let d = orbitDistance;
+    for (let t = 0.6; t <= orbitDistance; t += 0.25) {
       const p = target.clone().addScaledVector(off, t);
-      if (isSolid(blockAt(Math.floor(p.x), Math.floor(p.y), Math.floor(p.z)))) {
+      if (isSolid(blockAt(Math.floor(p.x), Math.floor(p.y), Math.floor(p.z))) || architecture?.collides(p.x,p.y,p.z,.08,.08)) {
         d = Math.max(0.6, t - 0.35);
         break;
       }
@@ -572,7 +751,7 @@ export function createLayerEngine(host: HTMLElement, options: EngineOptions) {
   highlight.visible = false;
   scene.add(highlight);
   const placementMaterial = new THREE.MeshBasicMaterial({
-    color: cssColor(BLOCK.plank),
+    color: blockCss(BLOCK.plank),
     transparent: true,
     opacity: 0.32,
     depthWrite: false,
@@ -668,7 +847,15 @@ export function createLayerEngine(host: HTMLElement, options: EngineOptions) {
     const voxel = pick(clientX,clientY);
     const collision = voxel ? ray.ray.intersectBox(new THREE.Box3(
       new THREE.Vector3(voxel.x,voxel.y,voxel.z),new THREE.Vector3(voxel.x+1,voxel.y+1,voxel.z+1)),new THREE.Vector3()) : null;
-    return places.pick(ray, collision ? collision.distanceTo(ray.ray.origin) : 30);
+    const reach=collision ? collision.distanceTo(ray.ray.origin) : 30;
+    const field=workshopModels?.pick(ray,reach) ?? architecture?.pick(ray,reach);
+    if(field)return {field};
+    const place=places.pick(ray,reach);
+    if(place)return {place};
+  }
+  function openPickedPlace(hit:NonNullable<ReturnType<typeof pickPlace>>){
+    if(hit.field)window.dispatchEvent(new CustomEvent("gotchiverse:open",{detail:{id:hit.field}}));
+    else if(hit.place)options.onPlace?.(hit.place);
   }
   function buildTarget(clientX: number, clientY: number) {
     const hit = pick(clientX, clientY);
@@ -861,7 +1048,7 @@ export function createLayerEngine(host: HTMLElement, options: EngineOptions) {
     }
     camYaw -= (e.clientX - p.x) * 0.006;
     camPitch = Math.max(
-      -0.15,
+      lowestCameraPitch(),
       Math.min(1.35, camPitch + (e.clientY - p.y) * 0.005),
     );
     p.x = e.clientX;
@@ -878,9 +1065,9 @@ export function createLayerEngine(host: HTMLElement, options: EngineOptions) {
     const tap = still && performance.now() - p.t < 400;
     if (tap && e.button !== 2 && e.type === "pointerup") {
       const place = !building && pickPlace(e.clientX,e.clientY);
-      if (place) { stopMining(); options.onPlace?.(place); }
+      if (place) { stopMining(); openPickedPlace(place); }
       else if (building) act(e.clientX, e.clientY);
-      else if (options.expedition && !digging) startMining(e.clientX, e.clientY);
+      else if (options.expedition && !digging) startMining(e.clientX, e.clientY, !localRealm);
     }
   };
   const context = (e: MouseEvent) => {
@@ -903,9 +1090,8 @@ export function createLayerEngine(host: HTMLElement, options: EngineOptions) {
     !inputEnabled ||
     !!document.querySelector("dialog[open],[role=dialog][aria-modal=true]") ||
     (e.target instanceof Element &&
-      !!e.target.closest(
-        "input,textarea,select,button,[contenteditable=true],[role=tab],[role=slider]",
-      )) ||
+      (!!e.target.closest("input,textarea,select,[contenteditable=true],[role=tab],[role=slider]") ||
+       (!!e.target.closest("button") && !(localRealm && /^(?:[wasd]|shift)$/i.test(e.key))))) ||
     e.metaKey ||
     e.ctrlKey;
   const keydown = (e: KeyboardEvent) => {
@@ -936,7 +1122,7 @@ export function createLayerEngine(host: HTMLElement, options: EngineOptions) {
         if (building) act(point.x, point.y);
         else {
           const place = pickPlace(point.x,point.y);
-          if (place) options.onPlace?.(place);
+          if (place) openPickedPlace(place);
           else startMining(point.x, point.y);
         }
       }
@@ -974,7 +1160,7 @@ export function createLayerEngine(host: HTMLElement, options: EngineOptions) {
       seen.add(p.id);
       let peer = peers.get(p.id);
       if (!peer) {
-        const avatar = createAvatar(outfitById(p.outfit), p.look?.above);
+        const avatar = createAvatar(outfitById(p.outfit), p.look?.above, localRealm);
         const tag = nameTag(p.name);
         tag.position.y = 2.75;
         avatar.group.add(tag);
@@ -1022,7 +1208,7 @@ export function createLayerEngine(host: HTMLElement, options: EngineOptions) {
       ((b as THREE.Mesh).material as THREE.Material).dispose();
     });
     beams.clear();
-    for (const b of beacons) {
+    for (const b of localRealm ? [] : beacons) {
       const beam = new THREE.Mesh(
         new THREE.CylinderGeometry(
           b.id === "plaza" ? 0.65 : 0.2,
@@ -1091,7 +1277,11 @@ export function createLayerEngine(host: HTMLElement, options: EngineOptions) {
     // Reserve a readable character area above the lower controls on short
     // portrait phones; world picking uses the same camera projection.
     const lift = w <= 700 && h > w ? Math.max(0, (740 - h) * 0.7) : 0;
-    if (lift) camera.setViewOffset(w, h, 0, lift, w, h);
+    if (encounterView) {
+      // Keep the opponent in the exposed part of the world above or beside the dialog.
+      const portrait = w <= 640 && h > w;
+      camera.setViewOffset(w,h,portrait ? 0 : Math.min(205,w*.235),portrait ? h*.275 : 0,w,h);
+    } else if (lift) camera.setViewOffset(w, h, 0, lift, w, h);
     else camera.clearViewOffset();
     camera.updateProjectionMatrix();
   };
@@ -1101,8 +1291,10 @@ export function createLayerEngine(host: HTMLElement, options: EngineOptions) {
   function streamChunks(budget: number) {
     const pcx = Math.floor(pos.x / CHUNK),
       pcz = Math.floor(pos.z / CHUNK);
+    const cover=localRealm && hasSurveyReader()?surveyBounds(surveyFrame(pos.x,pos.z,!!options.south),CHUNK):null;
     for (const c of chunks.values())
-      if (Math.max(Math.abs(c.cx - pcx), Math.abs(c.cz - pcz)) > radius + 1)
+      if (Math.max(Math.abs(c.cx - pcx), Math.abs(c.cz - pcz)) > radius + 1 &&
+          (!cover || c.cx<cover.x0 || c.cx>cover.x1 || c.cz<cover.z0 || c.cz>cover.z1))
         unloadChunk(c);
     let built = 0;
     for (const c of chunks.values())
@@ -1118,6 +1310,13 @@ export function createLayerEngine(host: HTMLElement, options: EngineOptions) {
           dx * dx + dz * dz <= (radius + 0.5) ** 2
         )
           wanted.push([pcx + dx, pcz + dz, dx * dx + dz * dz]);
+    // The survey camera looks over the surrounding district. Stream its actual
+    // editable chunks behind the immediate walking surface, under the same budget.
+    if (cover) for(let x=cover.x0;x<=cover.x1;x++)for(let z=cover.z0;z<=cover.z1;z++){
+      const d=(x-pcx)**2+(z-pcz)**2;
+      if(d>(radius+.5)**2 && !chunks.has(ckey(x,z)))wanted.push([x,z,d+radius*radius]);
+    }
+    surveyGroundReady=!!cover && !wanted.some(([x,z])=>x>=cover.x0 && x<=cover.x1 && z>=cover.z0 && z<=cover.z1);
     wanted.sort((a, b) => a[2] - b[2]);
     for (const [cx, cz] of wanted.slice(0, budget)) loadChunk(cx, cz);
     if (!wanted.length) ready = true;
@@ -1135,11 +1334,15 @@ export function createLayerEngine(host: HTMLElement, options: EngineOptions) {
   const frame = (now: number) => {
     if (disposed) return;
     raf = requestAnimationFrame(frame);
-    if (document.hidden) {
+    // A game stage that covers the whole view hides the world, so the world rests:
+    // nothing is simulated or drawn until the stage closes. Presence keeps its own timer.
+    if (document.hidden || document.querySelector(COVERING_STAGE)) {
       last = now;
       return;
     }
-    const dt = Math.min(0.05, (now - last) / 1000);
+    // The first animation timestamp can predate scene construction in this frame.
+    const elapsed = Math.max(0, Math.min(localRealm ? 0.24 : 0.05, (now - last) / 1000));
+    const dt = Math.min(0.05, elapsed);
     last = now;
     if (document.querySelector("dialog[open]")) blur();
     const hasGround = streamChunks(1);
@@ -1150,7 +1353,13 @@ export function createLayerEngine(host: HTMLElement, options: EngineOptions) {
         Math.floor((miningProgress * crackPoints.length) / 6) * 2,
       );
     }
-    const moving = hasGround ? step(dt) : false;
+    // Keep walking speed consistent while the first streets stream in. Small
+    // physics steps retain the existing stairs, jump and collision behavior.
+    let moving = false;
+    if (hasGround) {
+      const steps = Math.max(1, Math.ceil(elapsed / 0.05));
+      for (let i = 0; i < steps; i++) moving = step(elapsed / steps) || moving;
+    }
     if (digging && Math.hypot(pos.x - digging.fromX, pos.z - digging.fromZ) > 1.2) stopMining();
     if (digging && !moving) faceYaw = Math.atan2(pos.x - digging.x, pos.z - digging.z);
     me.animate(dt, moving, now / 1000, !!digging && !options.reducedMotion);
@@ -1160,7 +1369,7 @@ export function createLayerEngine(host: HTMLElement, options: EngineOptions) {
         t = peer.target;
       const k = Math.min(1, dt * 8);
       const was = g.position.clone();
-      g.position.lerp(new THREE.Vector3(t.x, t.y, t.z), k);
+      g.position.lerp(new THREE.Vector3(t.x, t.y + (localRealm ? drawnLift(t.x, t.y, t.z) : 0), t.z), k);
       g.rotation.y +=
         Math.atan2(
           Math.sin(t.yaw - g.rotation.y),
@@ -1177,7 +1386,33 @@ export function createLayerEngine(host: HTMLElement, options: EngineOptions) {
             0.26 + Math.sin(now / 600 + i) * 0.08),
       );
     placeCamera();
+    const air = atmosphere?.update(now / 1000, dt, pos, camera, canvas.clientHeight);
+    if(air&&(Math.abs(pos.x-shadowX)>6||Math.abs(pos.z-shadowZ)>6||air.shadowDirty)){
+      shadowX=pos.x;shadowZ=pos.z;sun.position.copy(pos).addScaledVector(air.lightDir,46);
+      sun.target.position.set(pos.x,pos.y,pos.z);renderer.shadowMap.needsUpdate=true;
+    }
+    if (air) horizon?.tint(scene.fog!.color);
+    finds?.update(now / 1000, pos, chest.set(pos.x, pos.y + 1 + footLift, pos.z));
+    // Borders follow the ground: lay them again once new land has streamed in.
+    if (realmLayer && terrainRevision !== realmRevision && now - realmDrawnAt > 1500) { realmRevision = terrainRevision; realmDrawnAt = now; realmLayer.redraw(); }
+    realmLayer?.update(now / 1000, pos);
+    realmDecor?.update(now / 1000, pos);
+    realmDecor?.clearView(camera.position, pos);
+    wild?.update(now / 1000, pos);
+    passage?.update(pos);
+    if (localRealm) {
+      for (const peer of peers.values()) {
+        const at = peer.avatar.group.position;
+        const distance = Math.hypot(at.x-camera.position.x, at.y+2.75-camera.position.y, at.z-camera.position.z);
+        peer.tag.visible = inputEnabled && distance > 3.4 && distance < 30;
+      }
+    }
+    workshopModels?.update(pos);
+    architecture?.updateMarker(pos,camera,now/1000,options.reducedMotion);
+    horizon?.update(pos);
+    distant?.update(pos.x,pos.z,terrainRevision,(cx,cz)=>chunks.has(ckey(cx,cz)));
     renderer.render(scene, camera);
+    if(surveyGroundReady)surveyView?.take(now,pos,terrainRevision);
     frames++;
     if (now - fpsAt > 1000) {
       fps = Math.round((frames * 1000) / (now - fpsAt));
@@ -1185,6 +1420,8 @@ export function createLayerEngine(host: HTMLElement, options: EngineOptions) {
       fpsAt = now;
       host.dataset.fps = String(fps);
       host.dataset.chunks = String(chunks.size);
+      host.dataset.calls = String(renderer.info.render.calls);
+      host.dataset.triangles = String(renderer.info.render.triangles);
       host.dataset.ready = String(ready);
     }
   };
@@ -1267,11 +1504,31 @@ export function createLayerEngine(host: HTMLElement, options: EngineOptions) {
   return {
     canvas,
     getState,
+    viewAltar: (on:boolean)=>{sanctuaryView=on;},
+    /** Shared sky: phase of the day and the region style under the explorer. */
+    sky: () => atmosphere?.state ?? null,
+    setSkyPhase: (phase: number | null) => atmosphere?.setPhase(phase),
+    setCamera: (yaw: number, pitch: number, distance?: number) => { camYaw = yaw; camPitch = pitch; if (distance) camDist = distance; follow = false; },
+    lightAltar: (on:boolean)=>architecture?.lightAltar(on),
+    /** Finds: the server view of the tide, and the answer to one pick-up (null when refused). */
+    setFinds: (state: FindsState) => finds?.setState(state),
+    settleFind: (id: string, gained: Record<string, number> | null) => finds?.settle(id, gained),
+    nearestCoin: () => finds?.nearestCoin(pos.x, pos.z) ?? null,
+    /** Portals in sight and kept parcels nearby, as the server sees them. */
+    setRealm: (view: RealmView) => realmLayer?.setView(view),
+    setWild: (state: WildState) => wild?.setState(state),
+    /** Lickquidators hunting the explorer, as the presence check answered (null: nothing hunts here). */
+    setHunt: (hunt: HuntView | null) => wild?.setHunt(hunt),
+    settleBonk: (id: string, hits: number, gone: boolean) => wild?.settleBonk(id, hits, gone),
+    nearestDweller: () => wild?.nearestDweller(pos.x, pos.z) ?? null,
     setPlot,
     knownPlots,
     setChanges,
     setRunning: (value: boolean) => {
       running = value;
+    },
+    setBoost: (value: boolean) => {
+      boost = value;
     },
     setInputEnabled: (value: boolean) => {
       inputEnabled = value;
@@ -1283,8 +1540,13 @@ export function createLayerEngine(host: HTMLElement, options: EngineOptions) {
       camYaw = faceYaw;
       camPitch = 0.45;
     },
+    frameEncounter: (site:EncounterView|null) => {
+      encounterView = site && Math.hypot(site.x-pos.x,site.z-pos.z)<=6 ? site : null;
+      resize();
+    },
     facePoint: (x: number, z: number) => {
       faceYaw = Math.atan2(pos.x - x, pos.z - z);
+      if (localRealm) camYaw = faceYaw;
       follow = true;
     },
     startMiningAtCenter: () => {
@@ -1295,6 +1557,24 @@ export function createLayerEngine(host: HTMLElement, options: EngineOptions) {
     setPeers,
     setActiveBeacons,
     setBlueprintVisible: (value: boolean) => { blueprint.visible = value; },
+    captureFieldPhoto: () => {
+      renderer.render(scene,camera);
+      const target=document.createElement("canvas"),ctx=target.getContext("2d");
+      if(!ctx||!canvas.width||!canvas.height)throw new Error("Camera unavailable.");
+      for(const edge of [400,280,160]){
+        const scale=Math.min(1,edge/Math.max(canvas.width,canvas.height));
+        target.width=Math.max(1,Math.round(canvas.width*scale));target.height=Math.max(1,Math.round(canvas.height*scale));
+        ctx.drawImage(canvas,0,0,target.width,target.height);
+        const image=target.toDataURL("image/jpeg",0.64);
+        if(image.startsWith("data:image/jpeg;base64,")&&image.length<=65536)return image;
+      }
+      throw new Error("Camera unavailable.");
+    },
+    setWorkshop:workshopModels?.set,
+    setWorkshopPreview:(placement:Placement|null)=>{workshopModels?.setPreview(placement);me.group.visible=!placement},
+    setAvatarLoadout: me.setLoadout,
+    setFieldWaypoint: (id:string|null) => {workshopModels?.setWaypoint(id);architecture?.setWaypoint(id);passage?.track(id)},
+    setLensStage:(stage:number)=>passage?.stage(stage),
     setObjectivePlace: (id: WorldPlaceId | null) => places?.setObjective(id),
     teleport,
     applyLocal,
@@ -1317,7 +1597,7 @@ export function createLayerEngine(host: HTMLElement, options: EngineOptions) {
     },
     setBlock: (b: number) => {
       selected = b;
-      placementMaterial.color.set(cssColor(b));
+      placementMaterial.color.set(blockCss(b));
     },
     setOutfit: (o: Outfit, aura?: string) => me.setOutfit(o, aura),
     /** Build at the screen centre (keyboard and accessibility path). */
@@ -1336,8 +1616,21 @@ export function createLayerEngine(host: HTMLElement, options: EngineOptions) {
       canvas.removeEventListener("webglcontextlost", lost);
       for (const c of [...chunks.values()]) unloadChunk(c);
       setPeers([]);
+      passage?.dispose();
+      me.group.removeFromParent();
       me.dispose();
       places?.dispose();
+      workshopModels?.dispose();
+      architecture?.dispose();
+      horizon?.dispose();
+      finds?.dispose();
+      realmLayer?.dispose();
+      realmDecor?.dispose();
+      wild?.dispose();
+      atmosphere?.dispose();
+      batches?.dispose();
+      surveyView?.dispose();
+      distant?.dispose();
       scene.traverse((n) => {
         if (
           n instanceof THREE.Mesh ||
@@ -1351,7 +1644,7 @@ export function createLayerEngine(host: HTMLElement, options: EngineOptions) {
         if (n instanceof THREE.Sprite) disposeSprite(n);
       });
       Object.values(materials).forEach((m) => m.dispose());
-      renderer.dispose();
+      sun.shadow.dispose();renderer.dispose();
       canvas.remove();
     },
   };

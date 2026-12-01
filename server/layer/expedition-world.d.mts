@@ -29,12 +29,14 @@ export function expeditionBlock(
   x: number,
   y: number,
   z: number,
+  localNorth?:boolean,
 ): number | undefined;
 export function naturalExpeditionBlock(
   seed: number,
   x: number,
   y: number,
   z: number,
+  localNorth?:boolean,
 ): number;
 export function miningDuration(block: number): number;
 export function mineable(

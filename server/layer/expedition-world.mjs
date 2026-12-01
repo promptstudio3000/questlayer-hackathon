@@ -1,6 +1,8 @@
+import {wardSurface} from "./citaadel-parcels.mjs";
 // Shared rules for the MetaLayer first-expedition preview. These are spatial
 // and resource rules only. No currency, XP, NFT or settlement is issued here.
 import { BLOCK, BUILD_BLOCKS, column, columnBlock } from "./world.mjs";
+import { fieldRoad } from "./realm-terrain.mjs";
 import { storySiteAt, protectedPlace } from "./story-world.mjs";
 
 export const DIAMOND_ORE = 20;
@@ -53,7 +55,7 @@ export const inExpeditionRegion = (x, z) => inPlaza(x, z) || !!mineAt(x, z);
 
 // The cave and quarry have one stable floor. Only natural stone and ore above
 // that floor are mineable; the entrance and the walking surface survive digging.
-export function expeditionBlock(seed, x, y, z) {
+export function expeditionBlock(seed, x, y, z,localNorth=false) {
   const mine = mineAt(x, z);
   if (mine) {
     if (y <= PLAZA.y) return y === PLAZA.y ? BLOCK.stone : BLOCK.dirt;
@@ -86,9 +88,10 @@ export function expeditionBlock(seed, x, y, z) {
     return BLOCK.stone;
   }
   if (!inPlaza(x, z)) return undefined;
+  if(localNorth && y===PLAZA.y){const ward=wardSurface(x,z);if(ward)return BLOCK[ward];}
   if (y <= PLAZA.y)
     return y === PLAZA.y
-      ? protectedPlaza(x, z)
+      ? protectedPlaza(x, z) || fieldRoad(seed,x,z)<=1.5
         ? BLOCK.path
         : BLOCK.grass
       : BLOCK.dirt;
@@ -119,8 +122,8 @@ export function expeditionBlock(seed, x, y, z) {
   return BLOCK.air;
 }
 
-export function naturalExpeditionBlock(seed, x, y, z) {
-  return expeditionBlock(seed, x, y, z) ?? columnBlock(column(seed, x, z), y);
+export function naturalExpeditionBlock(seed, x, y, z,localNorth=false) {
+  return expeditionBlock(seed, x, y, z,localNorth) ?? columnBlock(column(seed, x, z,localNorth), y);
 }
 export const miningDuration = (block) => (block === DIAMOND_ORE ? 1200 : 600);
 export const mineable = (seed, x, y, z, block) =>

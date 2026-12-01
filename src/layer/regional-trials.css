@@ -1,0 +1,209 @@
+.gv-trial-directory,
+.gv-trial-detail {
+  display: grid;
+  gap: 10px;
+}
+.gv-trial-directory .secondary-button,
+.gv-trial-gear,
+.gv-trial-detail header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.gv-trial-detail header svg,
+.gv-trial-cue svg,
+.gv-round-result svg,
+.gv-trial-gear > svg {
+  flex: none;
+  color: var(--action);
+}
+.gv-trial-detail h2,
+.gv-trial-detail p {
+  margin: 0;
+}
+.gv-trial-detail header small,
+.gv-trial-gear small,
+.gv-trial-directory small {
+  color: var(--ink-secondary);
+  display: block;
+}
+.gv-trial-detail :is(.primary-button, .secondary-button) {
+  display: flex;
+  gap: 7px;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+}
+.gv-trial-vitals {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+.gv-trial-hp span {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+}
+.gv-trial-hp progress {
+  width: 100%;
+  accent-color: var(--action);
+}
+.gv-trial-moves {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 5px;
+}
+.gv-trial-moves .secondary-button {
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 8px;
+  text-align: left;
+  line-height: 1.2;
+}
+.gv-trial-moves small {
+  font-size: 14px;
+  font-weight: 400;
+}
+.gv-trial-cue,
+.gv-round-result {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  line-height: 1.4;
+}
+.gv-trial-gear {
+  padding: 8px 0;
+}
+.gv-trial-gear button {
+  margin-left: auto;
+}
+.gv-nera {
+  display: grid;
+  grid-template-columns: 56px minmax(0, 1fr);
+  gap: 12px;
+  align-items: center;
+}
+.gv-nera img {
+  image-rendering: pixelated;
+}
+.gv-nera p {
+  line-height: 1.5;
+  margin: 0;
+}
+.gv-nera button {
+  grid-column: 1/-1;
+  min-height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+.gv-landfall {
+  position: absolute;
+  z-index: 4;
+  top: 28%;
+  left: 50%;
+  transform: translateX(-50%);
+  pointer-events: none;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: max-content;
+  max-width: calc(100% - 32px);
+  padding: 12px 18px;
+  background: var(--surface);
+  color: var(--ink);
+  border: 2px solid var(--action);
+  border-radius: var(--radius-sheet, 16px);
+  box-shadow: 0 4px 16px #25153355;
+}
+.gv-landfall svg {
+  flex: none;
+  color: var(--action);
+}
+.gv-landfall small {
+  display: block;
+  font-size: 14px;
+}
+.game-dialog.game-dialog-map:has(.gv-trial-sheet) {
+  margin: auto 16px 16px auto;
+  width: min(408px, calc(100vw - 32px));
+  max-height: calc(100dvh - 32px);
+  padding: 16px;
+}
+.game-dialog:has(.gv-trial-sheet)::backdrop {
+  background: rgb(20 10 34 / 0.22);
+  backdrop-filter: none;
+}
+.gv-trial-gear {
+  border-bottom: 1px solid var(--decorative-border);
+  overflow-wrap: anywhere;
+}
+.gv-trial-gear .secondary-button {
+  flex: none;
+}
+@media (max-width: 640px) and (orientation: portrait) {
+  .game-dialog.game-dialog-map:has(.gv-trial-sheet) {
+    width: calc(100vw - 12px);
+    max-width: none;
+    margin: auto 6px max(6px, env(safe-area-inset-bottom));
+    max-height: 60dvh;
+    padding: 12px;
+  }
+  .gv-trial-moves .secondary-button {
+    margin: 0;
+  }
+  .gv-trial-detail {
+    gap: 8px;
+  }
+}
+@media (max-height: 480px) and (orientation: landscape) {
+  .game-dialog.game-dialog-map:has(.gv-trial-sheet) {
+    max-width: 49vw;
+    max-height: calc(100dvh - 12px);
+    margin: 6px 6px 6px auto;
+    padding: 10px;
+  }
+}
+.gv-move-help summary {
+  min-height: 48px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  text-decoration: underline;
+}
+.gv-trial-moves .secondary-button {
+  margin: 0;
+  min-height: 76px;
+}
+.gv-trial-detail .text-button {
+  min-height: 48px;
+}
+.gv-landfall {
+  width: min(350px, calc(100% - 28px));
+  line-height: 1.35;
+}
+.gv-landfall small:last-child {
+  margin-top: 4px;
+}
+.gv-clasp-tip,.gv-clasp-proof{display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding:10px;background:var(--surface-secondary,#ede8f4);border-radius:12px}
+.gv-clasp-tip svg,.gv-clasp-proof svg{width:18px;flex:none;color:var(--action)}.gv-clasp-tip span{flex:1 1 75%}
+
+.gv-north-index {display:grid;gap:8px;margin-top:12px}
+.gv-north-index label {display:flex;align-items:center;gap:8px;font-weight:700}
+.gv-north-index select {max-width:100%;min-width:0;width:100%;min-height:48px;padding:6px 10px;font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--border);border-radius:10px}
+
+/* In a shallow viewport the vitality row already identifies the opponent.
+   Keep the cue and all three move descriptions together above the fold. */
+@media (orientation: landscape) and (max-height: 380px) {
+  .game-dialog.game-dialog-map:has(.gv-trial-moves) {
+    width: min(400px, 56vw);
+    max-width: 56vw;
+  }
+  .gv-trial-detail:has(.gv-trial-moves) > header {
+    display: none;
+  }
+  .gv-trial-detail:has(.gv-trial-moves) {
+    gap: 6px;
+  }
+}

@@ -1,0 +1,315 @@
+/* Guild games (Gotchiverse layer): the games sheet and the full-view stage of Alchemica Hop. */
+.gvg-game { display: grid; gap: 10px; }
+.gvg-game > h2 { margin: 0; }
+.gvg-game > p { margin: 0; }
+.gvg-banner { display: block; width: 100%; height: 96px; border-radius: var(--radius-control); image-rendering: pixelated; background: #1c1a45; }
+.gvg-rules { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; font-size: var(--text-meta); }
+.gvg-rules > li { display: flex; align-items: center; gap: 8px; }
+.gvg-rules svg { flex: none; color: #8554f2; }
+.gvg-stats, .gvg-result dl { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; margin: 0; }
+.gvg-stats > div, .gvg-result dl > div { padding: 8px 4px; text-align: center; border: 1px solid var(--control-border); border-radius: var(--radius-control); background: var(--surface); }
+.gvg-stats dt, .gvg-result dt { font-size: 12px; opacity: .8; }
+.gvg-stats dd, .gvg-result dd { margin: 0; font-size: 18px; font-weight: 700; font-variant-numeric: tabular-nums; }
+
+/* The stage covers the whole view: a game board, set apart from the voxel world. */
+dialog.gvg-stage { position: fixed; inset: 0; width: 100vw; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; overflow: hidden;
+  background: #0c0720; color: #f4eaff; font-size: 15px; }
+dialog.gvg-stage::backdrop { background: #0c0720; }
+/* The app tints every <small> with its secondary ink, which is too dark for this stage. */
+.gvg-stage small { color: inherit; }
+.gvg-frame { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; height: 100%; max-width: 560px; margin: 0 auto; outline: none;
+  padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); }
+.gvg-hud { display: grid; grid-template-columns: 48px auto minmax(0, 1fr) auto; grid-template-areas: "quit hearts row row" "purse purse purse safe"; align-items: center; gap: 4px 10px; padding: 6px 10px 8px; }
+.gvg-icon { grid-area: quit; display: grid; place-items: center; width: 48px; height: 48px; padding: 0; border: 1px solid rgb(255 255 255 / .18); border-radius: 14px; background: rgb(255 255 255 / .06); color: inherit; cursor: pointer; }
+.gvg-hearts { grid-area: hearts; display: flex; gap: 3px; color: #ff4f7b; }
+.gvg-hearts > [data-lost] { color: rgb(255 255 255 / .3); }
+.gvg-row { grid-area: row; justify-self: end; display: grid; text-align: right; line-height: 1.2; font-variant-numeric: tabular-nums; }
+.gvg-row > small { font-size: 12px; opacity: .78; }
+.gvg-purse { grid-area: purse; display: flex; gap: 12px; min-width: 0; font-size: 13px; font-variant-numeric: tabular-nums; }
+.gvg-purse > span, .gvg-won > span { display: inline-flex; align-items: center; gap: 5px; }
+.gvg-purse i, .gvg-won i { width: 10px; height: 10px; flex: none; rotate: 45deg; border-radius: 2px; }
+.gvg-purse small { font-size: 11px; opacity: .7; }
+.gvg-safe { grid-area: safe; display: inline-flex; align-items: center; gap: 5px; padding: 2px 10px; border-radius: 12px; background: rgb(93 255 140 / .14); color: #9dffb8; font-variant-numeric: tabular-nums; }
+.gvg-stage .gvg-board:is(:focus, :focus-visible), .gvg-stage .gvg-frame:focus { outline: none; box-shadow: none; }
+.gvg-board { position: relative; min-height: 0; touch-action: none; user-select: none; -webkit-user-select: none; }
+.gvg-board > canvas { display: block; width: 100%; height: 100%; image-rendering: pixelated; }
+.gvg-card { position: absolute; left: 50%; top: 50%; translate: -50% -50%; width: min(360px, calc(100% - 32px)); max-height: calc(100% - 16px); overflow-y: auto; display: grid; gap: 8px; padding: 16px;
+  text-align: center; border: 1px solid rgb(250 52 243 / .5); border-radius: 18px; background: rgb(22 11 46 / .94); box-shadow: 0 12px 36px rgb(0 0 0 / .45); }
+.gvg-card > b { font-size: 20px; line-height: 1.25; }
+.gvg-card > p { margin: 0; font-size: 15px; line-height: 1.4; }
+.gvg-card > small { font-size: 12px; opacity: .8; }
+.gvg-card .gvg-fine { font-size: 13px; opacity: .86; }
+.gvg-ready { top: 34%; pointer-events: none; }
+.gvg-result > small { font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: #ffd35a; opacity: 1; }
+.gvg-result dl > div { border-color: rgb(255 255 255 / .16); background: rgb(255 255 255 / .05); }
+.gvg-won { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 14px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.gvg-actions { display: grid; gap: 8px; margin-top: 4px; }
+.gvg-actions > button { min-height: 48px; display: inline-flex; align-items: center; justify-content: center; gap: 6px; }
+.gvg-stage .secondary-button { color: #f4eaff; border-color: rgb(255 255 255 / .28); background: rgb(255 255 255 / .06); }
+.gvg-pad { display: grid; grid-template-columns: 1fr 1.5fr 1fr; gap: 8px; padding: 8px 10px 10px; }
+.gvg-pad > button { display: flex; align-items: center; justify-content: center; gap: 6px; min-height: 64px; border: 1px solid rgb(255 255 255 / .2); border-radius: 18px; background: rgb(255 255 255 / .08);
+  color: inherit; font: inherit; font-weight: 700; cursor: pointer; touch-action: none; user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; }
+.gvg-pad > button:active { background: rgb(255 255 255 / .2); }
+.gvg-pad > .gvg-hop { border-color: #fa34f3; background: linear-gradient(180deg, #8a3ff0, #5b22c9); }
+.gvg-pad[aria-hidden=true] { visibility: hidden; }
+/* A short, wide screen: the field on the left, the HUD and the buttons beside it. */
+@media (max-height: 500px) and (min-width: 600px) {
+  .gvg-frame { max-width: none; grid-template-columns: minmax(0, 1fr) 232px; grid-template-rows: auto minmax(0, 1fr); grid-template-areas: "board hud" "board pad"; }
+  .gvg-hud { grid-area: hud; grid-template-columns: auto minmax(0, 1fr); grid-template-areas: "quit row" "hearts safe" "purse purse"; }
+  .gvg-row { justify-self: start; text-align: left; }
+  .gvg-safe { justify-self: end; }
+  .gvg-purse { flex-wrap: wrap; gap: 4px 12px; }
+  .gvg-board { grid-area: board; }
+  .gvg-pad { grid-area: pad; align-self: end; grid-template-columns: 1fr 1fr; }
+  .gvg-pad > .gvg-hop { grid-column: 1 / -1; grid-row: 1; }
+  .gvg-pad > button { min-height: 56px; }
+  .gvg-card { padding: 12px; gap: 6px; }
+  .gvg-card > b { font-size: 18px; }
+  .gvg-actions { grid-template-columns: 1fr 1fr; }
+}
+
+/* The games sheet with more than one game: a tab for each. */
+.gvg-tabs { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+.gvg-tabs > button { flex-direction: row; justify-content: center; gap: 6px; font-size: var(--text-meta); }
+/* Six tabs on a phone: the icon over its name, so each name keeps one line. */
+@media (max-width: 460px) { .gvg-tabs > button { flex-direction: column; gap: 2px; padding: 4px 2px; } }
+
+/* Portal Watch: the Portal's hearts in the HUD and the bar of orders under the board. */
+.gvw-hearts { align-items: center; gap: 5px; font-variant-numeric: tabular-nums; }
+.gvw-hearts > b { color: #f4eaff; font-size: 17px; }
+.gvw-frame .gvg-row { min-width: 0; }
+/* The chest shows four counts that grow to two digits: it gets a row of its own, and the night's pay sits beside the hearts. */
+.gvw-frame .gvg-hud { grid-template-columns: 48px auto auto minmax(0, 1fr); grid-template-areas: "quit hearts safe row" "purse purse purse purse"; }
+.gvw-frame .gvg-purse { justify-content: space-between; gap: 6px; }
+.gvw-bar { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) 56px; gap: 8px; padding: 8px 10px 10px; }
+.gvw-bar[data-kind=watch] { grid-template-columns: minmax(0, 1fr) 56px; }
+.gvw-bar > button, .gvw-tip { display: flex; align-items: center; justify-content: center; gap: 8px; min-width: 0; min-height: 64px; margin: 0; padding: 6px 8px; border: 1px solid rgb(255 255 255 / .2); border-radius: 18px;
+  background: rgb(255 255 255 / .08); color: inherit; font: inherit; text-align: left; cursor: pointer; touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+.gvw-bar > button:active:not(:disabled) { background: rgb(255 255 255 / .2); }
+.gvw-bar > button:disabled { opacity: .5; cursor: default; }
+.gvw-bar > button:only-child, .gvw-bar > button:first-child:nth-last-child(2):not(.gvw-call) { grid-column: 1 / span 2; }
+.gvw-tip { cursor: default; border-style: dashed; background: none; }
+.gvw-tip svg { color: rgb(255 255 255 / .4); }
+.gvw-tip svg[data-ready] { color: #35e6ff; }
+.gvw-bar svg { flex: none; }
+.gvw-bar span { display: grid; min-width: 0; line-height: 1.25; }
+.gvw-bar b { font-size: 14px; }
+.gvw-bar small { font-size: 12px; opacity: .82; }
+.gvw-bar > .gvw-call { border-color: #fa34f3; background: linear-gradient(180deg, #8a3ff0, #5b22c9); }
+.gvw-bar > .gvw-side { flex-direction: column; gap: 2px; padding: 0; }
+.gvw-bar > .gvw-side[aria-pressed=true] { border-color: #35e6ff; color: #9dffb8; }
+.gvw-bar .gvw-cost { display: flex; flex-wrap: wrap; gap: 1px 8px; font-size: 12px; font-variant-numeric: tabular-nums; }
+.gvw-cost > span { display: inline-flex; align-items: center; gap: 4px; white-space: nowrap; }
+.gvw-cost > [data-short] { color: #ffa3b8; }
+.gvw-cost i, .gvw-swatch { width: 9px; height: 9px; flex: none; rotate: 45deg; border-radius: 2px; }
+.gvw-swatch { width: 14px; height: 14px; }
+.gvw-bar[aria-hidden=true] { visibility: hidden; }
+/* The keys are named only where a keyboard is likely. */
+.gvw-keys { display: none; }
+@media (hover: hover) and (pointer: fine) { .gvw-keys { display: block; } }
+@media (max-height: 500px) and (min-width: 600px) {
+  .gvw-frame .gvg-hud { grid-template-columns: auto minmax(0, 1fr); grid-template-areas: "quit row" "hearts safe" "purse purse"; }
+  .gvw-frame .gvg-purse { justify-content: flex-start; gap: 4px 12px; }
+  .gvw-bar, .gvw-bar[data-kind=watch] { grid-area: pad; align-self: end; grid-template-columns: minmax(0, 1fr); }
+  .gvw-bar > button, .gvw-tip { min-height: 52px; grid-column: auto !important; }
+  .gvw-bar > .gvw-side { flex-direction: row; gap: 8px; min-height: 48px; }
+}
+
+/* Aarena Duel: two health bars over the yard, a stick and five keys under it. */
+/* The yard fills everything under the bars; the controls lie over its lower edge, and the view is lifted to clear them. */
+.gvd-frame { position: relative; max-width: 980px; grid-template-rows: auto minmax(0, 1fr); }
+.gvd-hud { display: grid; grid-template-columns: 48px minmax(0, 1fr) auto minmax(0, 1fr); align-items: start; gap: 4px 8px; padding: 6px 10px 6px; }
+.gvd-hud > .gvg-icon { grid-area: auto; }
+.gvd-side { display: grid; gap: 3px; min-width: 0; }
+.gvd-name { display: flex; align-items: baseline; gap: 6px; min-width: 0; white-space: nowrap; overflow: hidden; line-height: 1.2; }
+.gvd-name > small { font-size: 12px; opacity: .8; overflow: hidden; text-overflow: ellipsis; }
+.gvd-side[data-side="1"] .gvd-name, .gvd-side[data-side="1"] .gvd-marks { justify-content: flex-end; }
+.gvd-bar { position: relative; height: 15px; border-radius: 8px; background: rgb(255 255 255 / .14); overflow: hidden; }
+.gvd-bar > i { position: absolute; inset: 0 auto 0 0; border-radius: 8px; background: linear-gradient(180deg, #7dffb0, #27a85c); transition: width .12s linear; }
+.gvd-side[data-side="1"] .gvd-bar > i { inset: 0 0 0 auto; background: linear-gradient(180deg, #ff8ad8, #c22f9b); }
+.gvd-bar > b { position: absolute; inset: 0; font-size: 11px; line-height: 15px; text-align: center; color: #fff; text-shadow: 0 0 3px #0c0720, 0 1px 0 #0c0720; font-variant-numeric: tabular-nums; }
+.gvd-bar.gvd-spirit { height: 6px; }
+.gvd-bar.gvd-spirit > i, .gvd-side[data-side="1"] .gvd-bar.gvd-spirit > i { background: #35e6ff; }
+.gvd-marks { display: flex; gap: 4px; min-height: 15px; }
+.gvd-clock { display: grid; justify-items: center; gap: 5px; min-width: 50px; padding-top: 2px; font-variant-numeric: tabular-nums; }
+.gvd-clock > b { font-size: 24px; line-height: 1; }
+.gvd-clock > span { display: flex; gap: 3px; }
+.gvd-clock i { width: 9px; height: 9px; border-radius: 50%; border: 1px solid rgb(255 255 255 / .5); }
+.gvd-clock i:nth-child(2) { margin-right: 5px; }
+.gvd-clock i[data-won][data-side="0"] { border-color: #7dffb0; background: #7dffb0; }
+.gvd-clock i[data-won][data-side="1"] { border-color: #fa34f3; background: #fa34f3; }
+.gvd-board > canvas { image-rendering: auto; }
+.gvd-floats { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+.gvd-float { position: absolute; translate: -50% -50%; font-size: 17px; font-weight: 800; white-space: nowrap; text-shadow: 0 1px 0 #0c0720, 0 0 6px #0c0720; animation: gvd-rise .9s ease-out forwards; }
+.gvd-float.gvd-harm { font-size: 26px; }
+@keyframes gvd-rise { from { opacity: 1; transform: translateY(0) scale(1.15); } to { opacity: 0; transform: translateY(-46px) scale(1); } }
+.gvd-banner { position: absolute; left: 50%; top: 14%; translate: -50% 0; max-width: calc(100% - 24px); padding: 6px 18px; border: 1px solid rgb(250 52 243 / .5); border-radius: 14px; background: rgb(22 11 46 / .8);
+  font-size: 21px; font-weight: 800; text-align: center; pointer-events: none; animation: gvd-banner 1.5s ease-out forwards; }
+@keyframes gvd-banner { 0% { opacity: 0; scale: .8; } 12% { opacity: 1; scale: 1; } 75% { opacity: 1; } 100% { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) {
+  .gvd-float { animation-name: gvd-fade; }
+  .gvd-banner { animation-name: gvd-fade; animation-duration: 1.5s; }
+  @keyframes gvd-fade { 0%, 70% { opacity: 1; } 100% { opacity: 0; } }
+}
+.gvd-card { gap: 10px; }
+.gvd-kit, .gvd-choice { display: grid; gap: 8px; text-align: left; }
+.gvd-kit > button { display: grid; grid-template-columns: 84px minmax(0, 1fr) auto; align-items: center; gap: 8px; min-height: 48px; padding: 6px 12px; border: 1px solid rgb(255 255 255 / .2); border-radius: 14px;
+  background: rgb(255 255 255 / .06); color: inherit; font: inherit; text-align: left; cursor: pointer; }
+.gvd-kit small { font-size: 12px; opacity: .8; }
+.gvd-choice > button { display: grid; gap: 2px; min-height: 56px; padding: 9px 12px; border: 1px solid rgb(255 255 255 / .2); border-radius: 14px; background: rgb(255 255 255 / .06); color: inherit; font: inherit; text-align: left; cursor: pointer; }
+.gvd-choice > button[aria-pressed=true] { border-color: #fa34f3; background: rgb(250 52 243 / .14); }
+.gvd-choice > button:disabled { opacity: .55; cursor: default; }
+.gvd-choice b { display: inline-flex; align-items: center; gap: 6px; font-size: 15px; }
+.gvd-choice small { font-size: 13px; line-height: 1.3; opacity: .86; }
+.gvd-card .gvg-fine { text-align: left; }
+.gvd-card .gvg-fine svg { vertical-align: -2px; color: #ffd35a; }
+.gvd-back { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 48px; border: 0; background: none; color: inherit; font: inherit; text-decoration: underline; cursor: pointer; }
+.gvd-legend { display: none; }
+.gvd-pad { position: absolute; left: 0; right: 0; bottom: 0; display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; padding: 26px 14px max(12px, env(safe-area-inset-bottom));
+  background: linear-gradient(180deg, transparent, rgb(12 7 32 / .72) 34%); pointer-events: none; touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+.gvd-pad > * { pointer-events: auto; }
+.gvd-pad[aria-hidden=true] { visibility: hidden; }
+.gvd-stick { position: relative; flex: none; width: 132px; height: 132px; border: 1px solid rgb(255 255 255 / .22); border-radius: 50%; background: radial-gradient(circle, rgb(255 255 255 / .12), rgb(255 255 255 / .03)); touch-action: none; }
+.gvd-stick > i { position: absolute; left: 50%; top: 50%; width: 56px; height: 56px; margin: -28px 0 0 -28px; border: 1px solid #fa34f3; border-radius: 50%; background: linear-gradient(180deg, #8a3ff0, #5b22c9); pointer-events: none; }
+.gvd-keys { display: grid; grid-template-columns: 66px 66px; grid-template-areas: "ult ult" "spell dodge" "block strike"; gap: 8px; }
+.gvd-keys > button { display: grid; place-items: center; align-content: center; gap: 1px; width: 66px; height: 66px; padding: 0; border: 1px solid rgb(255 255 255 / .24); border-radius: 50%; background: rgb(255 255 255 / .09);
+  color: inherit; font: inherit; touch-action: none; cursor: pointer; opacity: .45; }
+.gvd-keys > button > small { font-size: 11px; line-height: 1; }
+.gvd-keys > button[data-ready] { opacity: 1; }
+.gvd-keys > button:active:not(:disabled) { background: rgb(255 255 255 / .24); }
+.gvd-keys > [data-act=spell] { grid-area: spell; }
+.gvd-keys > [data-act=dodge] { grid-area: dodge; }
+.gvd-keys > [data-act=block] { grid-area: block; }
+.gvd-keys > [data-act=strike] { grid-area: strike; border-color: #fa34f3; background: linear-gradient(180deg, #8a3ff0, #5b22c9); }
+.gvd-keys > [data-act=strike][data-charge="1"] { border-color: #ffd35a; box-shadow: 0 0 0 3px rgb(255 211 90 / .35); }
+.gvd-keys > [data-act=strike][data-charge="2"] { border-color: #fff; box-shadow: 0 0 0 4px rgb(255 255 255 / .6); }
+.gvd-keys > .gvd-ult { grid-area: ult; display: flex; gap: 6px; width: auto; height: 48px; border-radius: 24px; }
+.gvd-keys > .gvd-ult > small { font-size: 12px; }
+.gvd-keys > .gvd-ult[data-state=ready] { opacity: 1; border-color: #ffd35a; color: #ffd35a; background: rgb(255 211 90 / .14); }
+.gvd-keys > .gvd-ult[data-state=used] { opacity: .25; }
+/* A mouse and a keyboard: the keys are named on the buttons and the stick is not needed. */
+@media (hover: hover) and (pointer: fine) {
+  .gvd-legend { display: block; }
+  .gvd-stick { display: none; }
+  .gvd-pad { justify-content: center; padding: 18px 14px 14px; }
+  .gvd-keys { grid-template-columns: auto repeat(4, 66px); grid-template-areas: "ult spell dodge block strike"; align-items: center; }
+  .gvd-keys > .gvd-ult { padding: 0 16px; }
+  .gvd-keys > button::after { font-size: 11px; font-weight: 700; line-height: 1; opacity: .8; }
+  .gvd-keys > .gvd-ult::after { content: "O"; }
+  .gvd-keys > [data-act=spell]::after { content: "I"; }
+  .gvd-keys > [data-act=dodge]::after { content: "L"; }
+  .gvd-keys > [data-act=block]::after { content: "K"; }
+  .gvd-keys > [data-act=strike]::after { content: "J"; }
+}
+/* A short, wide screen: the yard fills the view, the bars lie over its top and the controls over its lower corners. */
+@media (max-height: 500px) and (min-width: 600px) {
+  .gvd-frame { max-width: none; grid-template-columns: minmax(0, 1fr); grid-template-areas: "hud" "board"; }
+  .gvd-hud { grid-area: hud; padding: 4px 10px 4px; }
+  .gvd-hud > .gvg-icon { width: 44px; height: 44px; }
+  .gvd-pad { padding: 0 max(18px, env(safe-area-inset-right)) 10px max(18px, env(safe-area-inset-left)); background: none; }
+  .gvd-stick { width: 118px; height: 118px; }
+  .gvd-keys { grid-template-columns: 58px 58px; }
+  .gvd-keys > button { width: 58px; height: 58px; }
+  .gvd-keys > .gvd-ult { width: auto; height: 48px; }
+  .gvd-card { width: min(620px, calc(100% - 32px)); }
+  .gvd-kit, .gvd-choice { grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); }
+  .gvd-kit > button { grid-template-columns: minmax(0, 1fr) auto; }
+  .gvd-kit > button > small { grid-column: 1 / -1; }
+  .gvd-banner { top: 8%; font-size: 18px; }
+  /* The reckoning keeps its numbers and buttons in view: the words about the rival give way. */
+  .gvd-frame .gvg-result { gap: 6px; padding: 12px 16px; }
+  .gvd-frame .gvg-result > b + p { display: none; }
+}
+
+
+/* Crystal Hunt: the lantern and the chimes in the HUD, the five veins under the quarry and the spade's bar. */
+.gvh-frame { grid-template-rows: auto minmax(0, 1fr) auto auto; }
+.gvh-frame .gvg-hud { grid-template-columns: 48px auto auto minmax(0, 1fr); grid-template-areas: "quit oil chimes row" "purse purse purse purse"; }
+.gvh-frame .gvg-row { min-width: 0; }
+.gvh-frame .gvg-row > small { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.gvh-frame .gvg-purse { justify-content: space-between; gap: 6px; }
+.gvh-oil { grid-area: oil; display: flex; align-items: baseline; gap: 4px; color: #ffd35a; font-variant-numeric: tabular-nums; }
+.gvh-oil > svg { align-self: center; }
+.gvh-oil > b { font-size: 17px; color: #f4eaff; }
+.gvh-oil > small { font-size: 12px; opacity: .78; }
+.gvh-oil[data-low] { color: #ff7a9a; }
+.gvh-chimes { grid-area: chimes; display: flex; gap: 2px; color: #35e6ff; }
+.gvh-chimes > [data-rung] { color: rgb(255 255 255 / .22); }
+.gvh-under { display: grid; gap: 4px; padding: 2px 12px 0; }
+.gvh-words { margin: 0; min-height: 2.6em; font-size: 13px; line-height: 1.3; text-align: center; opacity: .9; }
+.gvh-veins { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 11px; margin: 0; padding: 0; list-style: none; }
+.gvh-veins > li { display: inline-flex; align-items: center; gap: 3px; }
+.gvh-veins i { width: 9px; height: 9px; rotate: 45deg; border-radius: 2px; }
+.gvh-veins small { margin-left: 3px; font-size: 11px; opacity: .78; }
+.gvh-veins > [data-whole] { opacity: .45; }
+.gvh-veins > [data-whole] small { text-decoration: line-through; }
+.gvh-bar { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) 56px; gap: 8px; padding: 8px 10px 10px; }
+.gvh-bar[data-kind=quarry] { grid-template-columns: minmax(0, 1fr) auto; }
+.gvh-bar > button, .gvh-tip { display: flex; align-items: center; justify-content: center; gap: 8px; min-width: 0; min-height: 64px; margin: 0; padding: 6px 10px; border: 1px solid rgb(255 255 255 / .2); border-radius: 18px;
+  background: rgb(255 255 255 / .08); color: inherit; font: inherit; text-align: left; cursor: pointer; touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+.gvh-bar > button:active:not(:disabled) { background: rgb(255 255 255 / .2); }
+.gvh-bar > button:disabled { opacity: .5; cursor: default; }
+.gvh-bar > .gvh-dig { border-color: #fa34f3; background: linear-gradient(180deg, #8a3ff0, #5b22c9); }
+.gvh-bar > .gvh-side { padding: 0; }
+.gvh-tip { justify-content: flex-start; cursor: default; border-style: dashed; background: none; }
+.gvh-tip svg { color: #a28be3; }
+.gvh-bar svg { flex: none; }
+.gvh-bar span { display: grid; min-width: 0; line-height: 1.25; }
+.gvh-bar b { font-size: 14px; }
+.gvh-bar small { font-size: 12px; opacity: .82; }
+.gvh-errand { color: #9dffb8; }
+/* The result stands under the quarry, not over it: the whole quarry is shown once the hunt is over. */
+.gvh-frame .gvh-result { position: static; translate: none; width: auto; max-height: none; margin: 4px 10px 10px; gap: 6px; padding: 12px 14px; }
+.gvh-result .gvg-actions { grid-template-columns: 1fr 1fr; }
+@media (max-height: 700px) { .gvh-frame .gvh-result > b + p { display: none; } }
+.gvh-bar[aria-hidden=true], .gvh-under[aria-hidden=true] { visibility: hidden; }
+/* A narrow phone: tighter buttons, so every label keeps one line. */
+@media (max-width: 400px) {
+  .gvh-bar > button, .gvh-tip { gap: 6px; padding: 6px 8px; }
+  .gvh-bar svg { width: 20px; height: 20px; }
+  .gvh-bar b { font-size: 13px; }
+}
+@media (max-height: 500px) and (min-width: 600px) {
+  .gvh-frame { grid-template-columns: minmax(0, 1fr) 272px; grid-template-rows: auto auto minmax(0, 1fr); grid-template-areas: "board hud" "board under" "board bar"; }
+  .gvh-frame .gvg-hud { grid-template-columns: 48px auto auto minmax(0, 1fr); grid-template-areas: "quit oil chimes chimes" "row row row row" "purse purse purse purse"; }
+  .gvh-frame .gvg-row { justify-self: start; text-align: left; }
+  .gvh-frame .gvg-purse { justify-content: flex-start; gap: 4px 12px; }
+  .gvh-under { grid-area: under; padding: 0 10px; }
+  .gvh-words { min-height: 0; text-align: left; font-size: 12px; }
+  .gvh-veins { justify-content: flex-start; gap: 2px 10px; }
+  .gvh-bar, .gvh-bar[data-kind=quarry] { grid-area: bar; align-self: end; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) 48px; padding: 6px 10px 10px; }
+  .gvh-bar[data-kind=quarry] { grid-template-columns: minmax(0, 1fr); }
+  .gvh-bar > button, .gvh-tip { min-height: 52px; padding: 4px 8px; }
+  .gvh-bar[data-kind=cell] small, .gvh-tip small { display: none; }
+  /* Once the hunt is over the result takes the whole side: what the HUD counted is on the card. */
+  .gvh-frame[data-phase=result] .gvg-hud { display: none; }
+  .gvh-frame .gvh-result { grid-row: 1 / 4; grid-column: 2; align-self: center; max-height: calc(100% - 16px); overflow-y: auto; margin: 8px; padding: 10px; }
+}
+
+/* Portal Run: the wave behind in the HUD, the Warden's call over the road and a pad of three. */
+.gvr-frame { max-width: 1100px; }
+.gvr-frame .gvg-hud { grid-template-columns: 48px minmax(0, 1fr) auto; grid-template-areas: "quit wave row" "purse purse purse"; }
+.gvr-wave { grid-area: wave; display: flex; align-items: center; gap: 6px; min-width: 0; font-variant-numeric: tabular-nums; }
+.gvr-wave > small { font-size: 12px; opacity: .78; }
+.gvr-wave > i { flex: 1; max-width: 160px; height: 8px; border-radius: 4px; background: rgb(255 255 255 / .14); overflow: hidden; }
+.gvr-wave > i > b { display: block; height: 100%; border-radius: inherit; background: #9dffb8; transition: width .2s; }
+.gvr-wave[data-near] > i > b { background: #ff4f7b; }
+.gvr-wave[data-near] > span { color: #ff7a9a; }
+.gvr-wave > span { min-width: 2ch; font-weight: 700; }
+.gvr-hearts { grid-area: wave; }
+.gvr-frame .gvg-purse { justify-content: flex-start; }
+.gvr-call { position: absolute; left: 50%; top: 10px; translate: -50% 0; display: inline-flex; align-items: center; gap: 6px; padding: 6px 14px; border: 1px solid #ff2f6a; border-radius: 999px;
+  background: rgb(22 11 46 / .92); color: #ffd6e2; font-size: 16px; font-weight: 800; white-space: nowrap; pointer-events: none; }
+.gvr-call[data-call=strike] { border-color: #ffd35a; color: #ffd35a; }
+.gvr-pad { grid-template-columns: 1fr 1fr 1.4fr; }
+.gvr-dash { position: relative; overflow: hidden; }
+.gvr-dash > i { position: absolute; inset: 0 0 auto 0; height: calc(var(--rest, 0) * 100%); background: rgb(0 0 0 / .4); pointer-events: none; }
+.gvr-dash[data-resting] { color: rgb(244 234 255 / .6); }
+.gvr-dash > svg, .gvr-dash > span { position: relative; }
+.gvr-frame .gvg-result[data-freed] { border-color: #9dffb8; }
+@media (max-height: 500px) and (min-width: 600px) {
+  .gvr-frame .gvg-hud { grid-template-columns: 48px minmax(0, 1fr); grid-template-areas: "quit row" "wave wave" "purse purse"; }
+  .gvr-frame .gvg-row { justify-self: start; text-align: left; }
+  .gvr-pad { grid-template-columns: 1fr 1fr; }
+  .gvr-call { top: 8px; font-size: 15px; }
+}

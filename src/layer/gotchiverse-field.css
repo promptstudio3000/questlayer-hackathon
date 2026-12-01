@@ -1,0 +1,109 @@
+.gv-field {
+  width: 100%;
+  min-width: 0;
+}
+.gv-field fieldset {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+}
+.gv-field .screen-tabs {
+  margin-bottom: 0.6rem;
+}
+.gv-field .screen-tabs button {
+  min-height: 48px;
+}
+.gf-card {
+  padding: 0.65rem 0;
+  border-bottom: 1px solid #84799a55;
+}
+.gf-card summary {
+  cursor: pointer;
+  min-height: 48px;
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  font-weight: 700;
+}
+.gf-card summary small {
+  margin-left: auto;
+}
+.gf-card p {
+  margin: 0.45rem 0;
+}
+.gf-card small,
+.gv-field small {
+  display: block;
+  font-size: 0.875rem;
+}
+.gf-row,
+.gf-form {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+.gf-form {
+  margin: 0.65rem 0;
+}
+.gv-field input,
+.gv-field select {
+  min-height: 48px;
+  max-width: 100%;
+  font: inherit;
+}
+.gv-field label {
+  display: grid;
+  gap: 0.25rem;
+}
+.gv-field .secondary-button {
+  min-height: 48px;
+  margin: 0.2rem 0.2rem 0.2rem 0;
+}
+.gf-tag {
+  display: inline-block;
+  padding: 0.3rem 0.5rem;
+}
+.gf-notice {
+  font-weight: 600;
+}
+.gf-runes {
+  touch-action: none;
+  display: block;
+  background: #29203e;
+  width: min(100%, 230px);
+}
+.gf-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.gv-field fieldset > legend {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+.gf-feature {
+  display: grid;
+  grid-template-columns: 32px 1fr;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.75rem;
+  background: var(--surface-raised, #34264b);
+  border-radius: 12px;
+}
+.gf-feature .primary-button {
+  grid-column: 1 / -1;
+  min-height: 48px;
+}
+.gf-feature strong {
+  font-size: 1.05rem;
+}
+.gf-feature svg {
+  color: var(--accent, #e6bb65);
+}
+/* Links from the journal to the sheets of the realm: two to a row on a phone, labels on one line. */
+.gf-around { display: grid; grid-template-columns: repeat(auto-fit, minmax(132px, 1fr)); gap: 8px; }
+.gf-around .secondary-button { min-height: 48px; justify-content: center; gap: 6px; padding-inline: 10px; white-space: nowrap; }

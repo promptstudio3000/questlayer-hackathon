@@ -2235,7 +2235,6 @@
   "Your hit did not land.": "तुम्हारा वार नहीं लगा।",
   "Your inventory and wallet are still available.": "तुम्हारी इन्वेंटरी और वॉलेट अब भी उपलब्ध हैं।",
   "Your keys stay in your wallet. QuestLayer never asks for your recovery phrase.": "तुम्हारी चाबियाँ तुम्हारे वॉलेट में रहती हैं। QuestLayer कभी तुम्हारा रिकवरी फ़्रेज़ नहीं माँगता।",
-  "Your level and your skill decide this fight. Auras only change how it looks. You get one try per hour, and losing costs nothing.": "यह लड़ाई तुम्हारा लेवल और तुम्हारा हुनर तय करते हैं। ऑरा सिर्फ़ इसका रूप बदलते हैं। तुम्हें हर घंटे एक कोशिश मिलती है, और हारने पर कुछ नहीं जाता।",
   "Your linked Aavegotchi": "तुम्हारा जुड़ा हुआ Aavegotchi",
   "Your linked account brings this explorer back on any device.": "तुम्हारा जुड़ा हुआ अकाउंट इस खोजी को किसी भी डिवाइस पर वापस लाता है।",
   "Your local text draft was restored. Review it before saving; consent is never restored.": "तुम्हारा लोकल टेक्स्ट ड्राफ़्ट वापस आ गया। सेव करने से पहले इसे देख लो; सहमति कभी वापस नहीं आती।",
@@ -3380,5 +3379,18 @@
   "Write the observation requirement, or untick it.": "अवलोकन की शर्त लिखें, या टिक हटा दें।",
   "Your quest title": "आपके क्वेस्ट का शीर्षक",
   "{0} stops": "{0} पड़ाव",
-  "1 stop": "1 पड़ाव"
+  "1 stop": "1 पड़ाव",
+  "Continent": "महाद्वीप",
+  "Face destination": "लक्ष्य की ओर देखें",
+  "Local terrain": "आसपास का भूभाग",
+  "Northern Gotchiverse atlas": "उत्तरी गॉचिवर्स का एटलस",
+  "Open field guide": "यात्रा मार्गदर्शिका खोलें",
+  "Region": "क्षेत्र",
+  "Southern frontier": "दक्षिणी सीमा",
+  "Start in the Citaadel. Follow the market road to South Beach and sail beyond the equator.": "सिटाडेल से शुरू करें। बाज़ार के रास्ते साउथ बीच पहुँचें और भूमध्य रेखा के पार जाएँ।",
+  "Track region": "क्षेत्र की दिशा दिखाएँ",
+  "{0} blocks": "{0} ब्लॉक",
+  "Gotchiverse": "Gotchiverse",
+  "The Citaadel": "Citaadel",
+  "Your level and your skill decide this fight. Auras only change how it looks. If it gets away, you can try again in a few minutes — losing costs nothing.": "यह लड़ाई तुम्हारा लेवल और तुम्हारा हुनर तय करते हैं। ऑरा सिर्फ़ इसका रूप बदलते हैं। अगर यह बच निकले, तो कुछ ही मिनटों में फिर कोशिश कर सकते हो — हारने पर कुछ नहीं जाता।"
 }

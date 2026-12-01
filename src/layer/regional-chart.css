@@ -1,0 +1,207 @@
+.gv-region-chart {
+  display: block;
+  width: 100%;
+  text-align: left;
+  color: var(--text);
+}
+.gv-survey-image {
+  aspect-ratio: 8/5;
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  border-radius: 6px 6px 0 0;
+  background: #698a9b;
+}
+.gv-survey-image > canvas,
+.gv-survey-fallback {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.gv-survey-image > canvas {
+  opacity: 0;
+}
+.gv-survey-image > canvas.is-ready {
+  opacity: 1;
+}
+.gv-survey-north {
+  position: absolute;
+  top: 3px;
+  left: 5px;
+  border-radius: 4px;
+  padding: 1px 4px;
+  background: #35263c;
+  color: #fff2d4;
+  font-size: 12px;
+  font-weight: 800;
+  line-height: 1.2;
+}
+.gv-survey-north {
+  display: inline-flex;
+  align-items: center;
+  gap: 1px;
+}
+.gv-survey-north svg {
+  width: 12px;
+  height: 12px;
+  transform: rotate(-22deg);
+}
+.gv-survey-continent {
+  position: absolute;
+  right: 3px;
+  bottom: 3px;
+  width: 21%;
+  aspect-ratio: 1;
+  overflow: hidden;
+  border: 1px solid #faeac5;
+  border-radius: 4px;
+  box-shadow: 0 1px 3px #2a203a88;
+}
+.gv-survey-continent img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: fill;
+}
+.gv-survey-continent i {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  border-radius: 100%;
+  width: 6px;
+  height: 6px;
+  background: white;
+  border: 2px solid #4b2559;
+  box-shadow: 0 0 0 1px #fff;
+}
+.gv-survey-player,
+.gv-survey-flag {
+  position: absolute;
+  display: block;
+  line-height: 0;
+  z-index: 1;
+  filter: drop-shadow(0 1px 1px #25142e);
+}
+.gv-survey-player svg {
+  width: 15px;
+  height: 15px;
+}
+.gv-survey-flag {
+  color: #ffdc72;
+  transform: translate(-25%, -90%);
+}
+.gv-survey-flag svg {
+  width: 16px;
+  height: 16px;
+  stroke: #413047;
+  stroke-width: 10;
+}
+.gv-survey-caption {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  min-width: 0;
+  padding: 4px 5px;
+  background: #392740;
+  color: #fff1dc;
+  font-size: 12px;
+  line-height: 1.25;
+}
+.gv-survey-caption svg {
+  flex: none;
+  color: #efcf91;
+  width: 15px;
+  height: 15px;
+}
+.gv-survey-caption b {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.ml-map-tools:has(.gv-region-chart) {
+  width: clamp(122px, 15vw, 178px);
+}
+.gv-region-chart.is-large {
+  max-width: 600px;
+  margin: auto;
+}
+.is-large .gv-survey-caption {
+  font-size: 16px;
+  padding: 7px 10px;
+}
+.is-large .gv-survey-continent {
+  width: 15%;
+}
+.is-large .gv-survey-player svg,
+.is-large .gv-survey-flag svg {
+  width: 23px;
+  height: 23px;
+}
+.gv-chart-key {
+  display: flex;
+  gap: 8px 16px;
+  flex-wrap: wrap;
+  margin: 10px 0;
+  font-size: 14px;
+  color: var(--ink);
+}
+.gv-chart-key span {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+.gv-chart-key svg {
+  width: 17px;
+  height: 17px;
+}
+@media (max-height: 480px) {
+  .ml-map-tools:has(.gv-region-chart) {
+    width: 104px;
+  }
+}
+.gv-chart-tabs {
+  gap: 4px;
+}
+.gv-chart-tabs button {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 48px;
+  padding-inline: 8px;
+}
+.gv-chart-tabs button[aria-pressed="true"] {
+  background: var(--action);
+  color: var(--surface);
+}
+
+.gv-district-plots {
+  display: grid;
+  gap: 5px;
+  margin: 10px 0;
+  font-size: 14px;
+}
+.gv-district-plots span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.gv-district-plots select {
+  max-width: 100%;
+  min-height: 48px;
+  padding: 6px 10px;
+  font: inherit;
+  font-size: 16px;
+}
+
+.gv-survey-wait {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 4px;
+  background: #3c324c;
+  color: #f1e4cd;
+  font-size: 12px;
+}

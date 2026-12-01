@@ -2235,7 +2235,6 @@
   "Your hit did not land.": "Tu golpe no acertó.",
   "Your inventory and wallet are still available.": "Tu inventario y tu monedero siguen disponibles.",
   "Your keys stay in your wallet. QuestLayer never asks for your recovery phrase.": "Tus claves se quedan en tu monedero. QuestLayer nunca te pide tu frase de recuperación.",
-  "Your level and your skill decide this fight. Auras only change how it looks. You get one try per hour, and losing costs nothing.": "Tu nivel y tu habilidad deciden esta pelea. Las Auras solo cambian el aspecto. Tienes un intento por hora, y perder no cuesta nada.",
   "Your linked Aavegotchi": "Tu Aavegotchi vinculado",
   "Your linked account brings this explorer back on any device.": "Tu cuenta vinculada recupera este explorador en cualquier dispositivo.",
   "Your local text draft was restored. Review it before saving; consent is never restored.": "Se restauró tu borrador de texto local. Revísalo antes de guardar; el consentimiento nunca se restaura.",
@@ -3380,5 +3379,18 @@
   "Write the observation requirement, or untick it.": "Escribe el requisito de observación o desmárcalo.",
   "Your quest title": "Título de tu misión",
   "{0} stops": "{0} paradas",
-  "1 stop": "1 parada"
+  "1 stop": "1 parada",
+  "Continent": "Continente",
+  "Face destination": "Mirar hacia el destino",
+  "Local terrain": "Terreno local",
+  "Northern Gotchiverse atlas": "Atlas del norte del Gotchiverse",
+  "Open field guide": "Abrir la guía de campo",
+  "Region": "Región",
+  "Southern frontier": "Frontera sur",
+  "Start in the Citaadel. Follow the market road to South Beach and sail beyond the equator.": "Empieza en la Citaadel. Sigue la calle del mercado hasta South Beach y navega más allá del ecuador.",
+  "Track region": "Seguir región",
+  "{0} blocks": "{0} bloques",
+  "Gotchiverse": "Gotchiverse",
+  "The Citaadel": "Citaadel",
+  "Your level and your skill decide this fight. Auras only change how it looks. If it gets away, you can try again in a few minutes — losing costs nothing.": "Tu nivel y tu habilidad deciden esta pelea. Las Auras solo cambian el aspecto. Si se escapa, puedes intentarlo de nuevo en unos minutos: perder no cuesta nada."
 }

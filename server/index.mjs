@@ -883,7 +883,10 @@ const readTreasuryMix = async () => {
   }
   return view;
 };
-if (treasuryHistory) setInterval(() => void readTreasuryMix().catch(() => {}), 60 * 60_000).unref();
+const treasuryHistoryTimer = treasuryHistory
+  ? setInterval(() => void readTreasuryMix().catch(() => {}), 60 * 60_000)
+  : null;
+treasuryHistoryTimer?.unref?.();
 const liquidStakeConfig = liquidStakeSettings(process.env, NETWORK);
 const liquidStake =
   liquidStakeConfig.enabled && liquidStakeConfig.tokens.length
@@ -909,9 +912,11 @@ const qgoldConfig = qgoldVaultSettings(
 const qgoldVault = qgoldConfig.enabled
   ? createQgoldVaultReader({ provider, settings: qgoldConfig, log: (event, data) => console.warn(JSON.stringify({ event, ...data })) })
   : null;
-if (qgoldVault) {
+let qgoldVaultTimer = null;
+if (qgoldVault && !backgroundWorkersDisabled) {
   void qgoldVault.read().catch(() => {});
-  setInterval(() => void qgoldVault.read({ fresh: true }).catch(() => {}), 60_000).unref();
+  qgoldVaultTimer = setInterval(() => void qgoldVault.read({ fresh: true }).catch(() => {}), 60_000);
+  qgoldVaultTimer.unref();
 }
 // Every Staker source besides the native vault, summed for the Keeper's reading.
 const stakerReaders = combineStakeReaders([liquidStake, yieldVaultReader]);
@@ -1020,7 +1025,8 @@ const marketModerators = new Set(
 const escrowManifest = loadEscrowManifest(APP_ROOT, MANIFEST_SET);
 setEscrowConfig(escrowManifest);
 const marketEscrowView = escrowManifest ? escrowView(provider, escrowManifest.contractId) : null;
-if (escrowManifest && process.env.QGOLD_ESCROW_WORKER !== "0") {
+let escrowWorkerTimer = null;
+if (escrowManifest && !backgroundWorkersDisabled && process.env.QGOLD_ESCROW_WORKER !== "0") {
   const keyPath =
     process.env.QGOLD_ESCROW_PUBLISHER_KEY_PATH ||
     resolve(dirname(defaultDatabasePath()), "escrow-publisher.json");
@@ -1049,7 +1055,8 @@ if (escrowManifest && process.env.QGOLD_ESCROW_WORKER !== "0") {
       running = false;
     }
   };
-  setInterval(() => void tick(), 15_000).unref();
+  escrowWorkerTimer = setInterval(() => void tick(), 15_000);
+  escrowWorkerTimer.unref();
   void tick();
 }
 const marketRoutes = createMarketRoutes({
@@ -4225,9 +4232,15 @@ const server = createServer(async (req, res) => {
       url.pathname,
       process.env.STATIC_ASSET_DIR,
     );
+    const ext = extname(target.file);
     res.writeHead(200, {
-      "Content-Type": types[extname(target.file)] || "application/octet-stream",
+      "Content-Type": types[ext] || "application/octet-stream",
       "Cache-Control": target.cacheControl,
+      ...(ext === ".html"
+        ? {
+            "X-Frame-Options": "SAMEORIGIN",
+          }
+        : {}),
     });
     if (req.method === "HEAD") return res.end();
     const stream = createReadStream(target.file);
@@ -4372,6 +4385,10 @@ server.listen(port, process.env.HOST || "127.0.0.1", () =>
 async function close() {
   clearInterval(maintenance);
   if (testSeedWorker) clearInterval(testSeedWorker);
+  if (treasuryHistoryTimer) clearInterval(treasuryHistoryTimer);
+  if (qgoldVaultTimer) clearInterval(qgoldVaultTimer);
+  if (escrowWorkerTimer) clearInterval(escrowWorkerTimer);
+  if (qgoldKeeperWorker) clearInterval(qgoldKeeperWorker);
   await worldPlanner?.stop();
   globalActivityLoader?.stop();
   await rewardWorker?.stop();
