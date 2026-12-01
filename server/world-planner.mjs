@@ -285,6 +285,68 @@ export function worldPreparationStatus(
     }),
   };
 }
+/**
+ * Deletes blueprints and jobs older than 14 local days of their own city,
+ * except blueprints a running job leases, a world manifest references or a
+ * native day was built from. A local-day cutoff belongs to its own pack:
+ * another city's timezone must not retire this city's preparations early.
+ * Candidates are found from plain columns first; the JSON references are read
+ * once, and only when something is old enough to retire.
+ */
+export function retireOldPreparations(db, now, cityList) {
+  const cutoffs = new Map(
+    cityList.map((city) => [city.id, shiftDate(dayKey(now, city.timezone), -14)]),
+  );
+  if (!cutoffs.size) return { blueprints: 0, jobs: 0 };
+  const oldJobs = db
+    .prepare("SELECT id,city_id,day FROM world_jobs WHERE state!='running' OR lease_until<=?")
+    .all(now)
+    .filter((j) => cutoffs.has(j.city_id) && j.day < cutoffs.get(j.city_id));
+  const candidates = db
+    .prepare(
+      "SELECT id,city_id,day,source_hash FROM world_blueprints WHERE id NOT IN(SELECT id FROM world_jobs WHERE state='running' AND lease_until>?)",
+    )
+    .all(now)
+    .filter((b) => cutoffs.has(b.city_id) && b.day < cutoffs.get(b.city_id));
+  if (!candidates.length && !oldJobs.length) return { blueprints: 0, jobs: 0 };
+  let retired = [];
+  if (candidates.length) {
+    const referenced = new Set(
+      db
+        .prepare(
+          "SELECT json_extract(manifest,'$.blueprintId') AS id FROM worlds WHERE json_valid(manifest) AND json_extract(manifest,'$.blueprintId') IS NOT NULL",
+        )
+        .all()
+        .map((r) => r.id),
+    );
+    const nativeDays = new Set();
+    if (
+      db
+        .prepare("SELECT 1 FROM sqlite_master WHERE type='table' AND name='native_days'")
+        .get()
+    )
+      for (const r of db
+        .prepare(
+          "SELECT json_extract(body,'$.cityId') AS c,json_extract(body,'$.day') AS d,json_extract(body,'$.sourceHash') AS h FROM native_days WHERE json_valid(body)",
+        )
+        .all())
+        nativeDays.add(JSON.stringify([r.c, r.d, r.h]));
+    retired = candidates.filter(
+      (b) =>
+        !referenced.has(b.id) &&
+        !nativeDays.has(JSON.stringify([b.city_id, b.day, b.source_hash])),
+    );
+  }
+  atomic(db, () => {
+    const dropBlueprint = db.prepare("DELETE FROM world_blueprints WHERE id=?");
+    for (const b of retired) dropBlueprint.run(b.id);
+    const dropJob = db.prepare(
+      "DELETE FROM world_jobs WHERE id=? AND (state!='running' OR lease_until<=?)",
+    );
+    for (const j of oldJobs) dropJob.run(j.id, now);
+  });
+  return { blueprints: retired.length, jobs: oldJobs.length };
+}
 export function startWorldPlanner(
   db,
   {
@@ -296,36 +358,24 @@ export function startWorldPlanner(
     autoCities = () => AUTO_CITIES.entries,
     maxJobs = 2,
     afterPreparation = async () => {},
+    retireEveryMs = 60 * 60000,
   } = {},
 ) {
   let running = null,
-    stopped = false;
+    stopped = false,
+    retiredAt = -Infinity;
   async function tick() {
     if (stopped || running) return running;
     running = (async () => {
       enqueueCityPlans(db, clock(), cities);
       await runWorldJobs(db, { clock, cities, maxJobs });
       await afterPreparation();
-      // A local-day cutoff belongs to its own pack. Another city's timezone
-      // must not retire this city's preparations early.
-      atomic(db, () => {
-        const nativeReferences = !!db
-          .prepare(
-            "SELECT 1 FROM sqlite_master WHERE type='table' AND name='native_days'",
-          )
-          .get();
-        for (const city of [...cities, ...autoCities()]) {
-          const cutoff = shiftDate(dayKey(clock(), city.timezone), -14);
-          db.prepare(
-            `DELETE FROM world_blueprints WHERE city_id=? AND day<? AND id NOT IN(SELECT id FROM world_jobs WHERE state='running' AND lease_until>?)
-             AND id NOT IN(SELECT json_extract(manifest,'$.blueprintId') FROM worlds WHERE json_valid(manifest) AND json_extract(manifest,'$.blueprintId') IS NOT NULL)
-             ${nativeReferences ? `AND NOT EXISTS(SELECT 1 FROM native_days n WHERE json_valid(n.body) AND json_extract(n.body,'$.cityId')=world_blueprints.city_id AND json_extract(n.body,'$.day')=world_blueprints.day AND json_extract(n.body,'$.sourceHash')=world_blueprints.source_hash)` : ""}`,
-          ).run(city.id, cutoff, clock());
-          db.prepare(
-            `DELETE FROM world_jobs WHERE city_id=? AND day<? AND (state!='running' OR lease_until<=?)`,
-          ).run(city.id, cutoff, clock());
-        }
-      });
+      // Retiring two-week-old preparations reads every world manifest and
+      // native day body, so it runs at most once per retireEveryMs.
+      if (clock() - retiredAt >= retireEveryMs) {
+        retiredAt = clock();
+        retireOldPreparations(db, clock(), [...cities, ...autoCities()]);
+      }
     })().finally(() => {
       running = null;
     });
