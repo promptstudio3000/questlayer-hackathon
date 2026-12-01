@@ -1,0 +1,1 @@
+{"id":"g1-rewards-storage-world","script":"scripts/topup-rewards-storage.mjs","args":["--send"],"note":"World publish_day traps in reserve_storage since 15 Nov (balance below the storage + funding reserve); top up from the operator before refreshing the worker key."}

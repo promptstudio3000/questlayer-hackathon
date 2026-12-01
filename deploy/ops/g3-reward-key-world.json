@@ -1,0 +1,1 @@
+{"id":"g3-reward-key-world","script":"scripts/refresh-reward-worker-key.mjs","args":["--account","questlayer-rewards-20261101b.testnet","--key-file",".data/near-operator.json","--allowance-near","8","--min-near","2"],"note":"World reward worker key at 0.10 NEAR (drained by failing publish_day retries); re-add with 8 NEAR after g1."}

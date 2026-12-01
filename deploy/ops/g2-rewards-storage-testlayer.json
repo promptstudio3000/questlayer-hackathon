@@ -1,0 +1,1 @@
+{"id":"g2-rewards-storage-testlayer","script":"scripts/topup-rewards-storage.mjs","args":["--testlayer","--send"],"note":"Test Layer rewards contract is ~2.6 NEAR short of the publication reserve; top up from the operator."}

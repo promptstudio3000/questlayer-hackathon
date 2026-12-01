@@ -1,0 +1,1 @@
+{"id":"g4-reward-key-testlayer","script":"scripts/refresh-reward-worker-key.mjs","args":["--account","questlayer-rewards-tl1112.testnet","--key-file",".data/near-operator.json","--allowance-near","8","--min-near","2"],"note":"Test Layer reward worker key at 0.10 NEAR; re-add with 8 NEAR after g2."}
