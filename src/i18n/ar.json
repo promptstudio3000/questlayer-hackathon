@@ -2235,7 +2235,6 @@
   "Your hit did not land.": "لم تُصب ضربتك.",
   "Your inventory and wallet are still available.": "مخزونك ومحفظتك ما زالا متاحين.",
   "Your keys stay in your wallet. QuestLayer never asks for your recovery phrase.": "تبقى مفاتيحك في محفظتك. لا تطلب QuestLayer عبارة الاسترداد أبدًا.",
-  "Your level and your skill decide this fight. Auras only change how it looks. You get one try per hour, and losing costs nothing.": "مستواك ومهارتك يحسمان هذه المعركة. الهالات تغيّر المظهر فقط. لديك محاولة واحدة كل ساعة، والخسارة لا تكلّف شيئًا.",
   "Your linked Aavegotchi": "Aavegotchi المرتبط بك",
   "Your linked account brings this explorer back on any device.": "حسابك المرتبط يعيد هذا المستكشف على أي جهاز.",
   "Your local text draft was restored. Review it before saving; consent is never restored.": "تمت استعادة مسودة نصك المحلية. راجعها قبل الحفظ؛ لا تُستعاد الموافقة أبدًا.",
@@ -3380,5 +3379,18 @@
   "Write the observation requirement, or untick it.": "اكتب شرط الملاحظة أو ألغِ تحديده.",
   "Your quest title": "عنوان مهمتك",
   "{0} stops": "{0} محطات",
-  "1 stop": "محطة واحدة"
+  "1 stop": "محطة واحدة",
+  "Continent": "القارة",
+  "Face destination": "استدر نحو الوجهة",
+  "Local terrain": "التضاريس المحلية",
+  "Northern Gotchiverse atlas": "أطلس شمال غوتشيفرس",
+  "Open field guide": "افتح الدليل الميداني",
+  "Region": "المنطقة",
+  "Southern frontier": "الحدود الجنوبية",
+  "Start in the Citaadel. Follow the market road to South Beach and sail beyond the equator.": "ابدأ في سيتادل. اتبع طريق السوق إلى ساوث بيتش ثم أبحر عبر خط الاستواء.",
+  "Track region": "تتبع المنطقة",
+  "{0} blocks": "{0} كتل",
+  "Gotchiverse": "Gotchiverse",
+  "The Citaadel": "Citaadel",
+  "Your level and your skill decide this fight. Auras only change how it looks. If it gets away, you can try again in a few minutes — losing costs nothing.": "مستواك ومهارتك يحسمان هذه المعركة. الهالات تغيّر المظهر فقط. إذا هرب، يمكنك المحاولة مجددًا بعد بضع دقائق — والخسارة لا تكلّف شيئًا."
 }

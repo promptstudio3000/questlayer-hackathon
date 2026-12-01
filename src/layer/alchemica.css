@@ -1,0 +1,59 @@
+/* Alchemica HUD, zone welcome and satchel panel (Gotchiverse layer). */
+.alch-chip { display: inline-flex; align-items: center; gap: 5px; min-width: 0; font-size: var(--text-meta); color: var(--text); }
+.alch-chip > i { width: 11px; height: 11px; flex: none; rotate: 45deg; border-radius: 2px; background: var(--alch); box-shadow: 0 0 8px var(--alch); }
+.alch-chip > b { font-variant-numeric: tabular-nums; }
+.alch-chip > small { font-size: 11px; opacity: .72; letter-spacing: .03em; }
+.alch-chip[data-kind=fud] { --alch: #3df06b; } .alch-chip[data-kind=fomo] { --alch: #ff5a3c; }
+.alch-chip[data-kind=alpha] { --alch: #35e6ff; } .alch-chip[data-kind=kek] { --alch: #b65cff; }
+.alch-chip[data-pulse] > i { animation: alch-pulse .5s ease-out; }
+@keyframes alch-pulse { 40% { scale: 1.9; } }
+/* Unified Gotchiverse top-left HUD stack: pouch, hunt hearts, Great Battle chip, errand chip. */
+.gv-hud-stack { position: absolute; z-index: 4; top: calc(152px + env(safe-area-inset-top)); left: 12px; display: flex; flex-direction: column; align-items: flex-start; gap: 6px; max-width: calc(100vw - 24px); pointer-events: none; }
+.gv-hud-stack > * { pointer-events: auto; }
+.layer-screen[data-sheet-open=true] > :is(.gv-hud-stack,.alch-hud,.zone-welcome) { visibility: hidden; pointer-events: none; }
+@media (max-height: 500px) and (min-width: 600px) { .gv-hud-stack { top: calc(64px + env(safe-area-inset-top)); left: 220px; } }
+.alch-hud { position: relative; z-index: 4; display: flex; flex-wrap: wrap; gap: 8px 10px; min-height: 36px; padding: 4px 12px; align-items: center;
+  border: 1px solid var(--control-border); border-radius: 18px; background: var(--surface); cursor: pointer; }
+.alch-hud .alch-chip > small { display: inline; font-size: 10px; font-weight: 700; opacity: .78; }
+/* The chip row is slim; its touch target is not. */
+.alch-hud::after { content: ""; position: absolute; inset: -6px 0; }
+.alch-compass { display: inline-flex; align-items: center; gap: 4px; padding-left: 10px; border-left: 1px solid var(--control-border); font-size: var(--text-meta); font-variant-numeric: tabular-nums; }
+.alch-compass :is(img, .gold-icon) { width: 14px; height: 14px; }
+@media (max-width: 500px) { .gv-hud-stack { max-width: calc(100vw - 122px); } .alch-hud { gap: 4px 7px; padding: 4px 8px; } .alch-hud .alch-chip > small { font-size: 9px; } }
+.zone-welcome { position: absolute; z-index: 5; top: calc(86px + env(safe-area-inset-top)); left: 50%; translate: -50% 0; width: min(440px, calc(100vw - 32px)); padding: 12px 16px 14px; text-align: center; pointer-events: none;
+  border-radius: 18px; border: 1px solid var(--zone); background: color-mix(in srgb, var(--surface) 92%, var(--zone)); box-shadow: 0 8px 28px rgb(20 8 48 / .22); animation: zone-in .45s ease-out; }
+.zone-welcome[data-tier="1"] { --zone: #2fbf71; } .zone-welcome[data-tier="2"] { --zone: #e0a81f; } .zone-welcome[data-tier="3"] { --zone: #e5484d; }
+.zone-welcome > small { display: inline-flex; align-items: center; gap: 4px; font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: color-mix(in srgb, var(--zone) 70%, var(--text)); }
+.zone-welcome > b { display: block; font-size: 20px; line-height: 1.2; }
+.zone-welcome > p { margin: 4px 0 0; font-size: var(--text-meta); opacity: .86; }
+@keyframes zone-in { from { opacity: 0; translate: -50% -10px; } }
+@media (max-width: 700px) { .zone-welcome { top: calc(196px + env(safe-area-inset-top)); } }
+@media (prefers-reduced-motion: reduce) { .zone-welcome, .alch-chip[data-pulse] > i { animation: none; } }
+.alch-panel { display: grid; gap: 10px; margin-bottom: 16px; }
+.alch-wallet { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px; }
+.alch-wallet .alch-chip { flex-direction: column; gap: 2px; padding: 10px 2px 8px; border: 1px solid var(--control-border); border-radius: var(--radius-control); background: var(--surface); }
+.alch-wallet .alch-chip > b { font-size: 16px; }
+.alch-wallet .alch-qgold :is(svg, img, .gold-icon) { width: 16px; height: 16px; }
+.alch-meter { height: 6px; border-radius: 3px; background: var(--control-border); overflow: hidden; }
+.alch-meter > i { display: block; height: 100%; background: linear-gradient(90deg, #3df06b, #35e6ff, #b65cff); }
+.alch-meta, .alch-note { margin: 0; font-size: var(--text-meta); opacity: .82; }
+.alch-note { padding: 8px 10px; border-radius: var(--radius-control); background: color-mix(in srgb, var(--surface) 86%, #b65cff); opacity: 1; }
+.alch-tabs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+.alch-section-title { margin: 12px 0 4px; font-size: 14px; font-weight: 700; opacity: .88; }
+.alch-tier-card { display: grid; gap: 8px; padding: 12px; border: 1px solid var(--control-border); border-radius: var(--radius-control); background: var(--surface); }
+.alch-tier-card > p { margin: 0; }
+.alch-auras { display: flex; flex-wrap: wrap; gap: 6px; }
+.alch-tabs > button { display: flex; flex-direction: column; align-items: center; gap: 2px; min-height: 48px; padding: 6px 2px; font-size: 12px; border: 1px solid var(--control-border); border-radius: var(--radius-control); background: var(--surface); color: inherit; cursor: pointer; }
+.alch-tabs > button[aria-selected=true] { border-color: #8554f2; box-shadow: inset 0 0 0 1px #8554f2; font-weight: 700; }
+.alch-body > p { margin: 0 0 8px; }
+.alch-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.alch-actions > button { min-height: 48px; flex: 1 1 140px; display: inline-flex; align-items: center; justify-content: center; gap: 6px; }
+.alch-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.alch-list > li { display: flex; align-items: center; gap: 10px; padding: 10px 12px; border: 1px solid var(--control-border); border-radius: var(--radius-control); background: var(--surface); }
+.alch-list > li > div { flex: 1; min-width: 0; display: grid; gap: 2px; }
+.alch-list small { font-size: 12px; opacity: .8; }
+.alch-list .alch-cost { opacity: 1; font-weight: 600; }
+.alch-list > li > button { min-height: 44px; min-width: 84px; }
+.alch-done { font-size: 12px; font-weight: 700; color: #2fbf71; }
+.alch-tier { display: inline-block; width: 9px; height: 9px; margin-right: 6px; border-radius: 50%; background: #2fbf71; }
+li[data-tier="2"] .alch-tier { background: #e0a81f; } li[data-tier="3"] .alch-tier { background: #e5484d; }

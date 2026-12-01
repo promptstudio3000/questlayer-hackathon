@@ -2235,7 +2235,6 @@
   "Your hit did not land.": "Tvůj úder nezasáhl.",
   "Your inventory and wallet are still available.": "Inventář a peněženka jsou dál k dispozici.",
   "Your keys stay in your wallet. QuestLayer never asks for your recovery phrase.": "Tvoje klíče zůstávají v peněžence. QuestLayer nikdy nechce tvou obnovovací frázi.",
-  "Your level and your skill decide this fight. Auras only change how it looks. You get one try per hour, and losing costs nothing.": "Tento souboj rozhoduje tvoje úroveň a dovednost. Aury mění jen vzhled. Máš jeden pokus za hodinu a prohra nic nestojí.",
   "Your linked Aavegotchi": "Tvůj propojený Aavegotchi",
   "Your linked account brings this explorer back on any device.": "Propojený účet ti tohoto průzkumníka vrátí na jakémkoli zařízení.",
   "Your local text draft was restored. Review it before saving; consent is never restored.": "Místní koncept textu byl obnoven. Před uložením ho zkontroluj; souhlas se nikdy neobnovuje.",
@@ -3380,5 +3379,18 @@
   "Write the observation requirement, or untick it.": "Napiš požadavek na pozorování, nebo ho odškrtni.",
   "Your quest title": "Název tvého questu",
   "{0} stops": "{0} zastávek",
-  "1 stop": "1 zastávka"
+  "1 stop": "1 zastávka",
+  "{0} blocks": "{0} bloků",
+  "Gotchiverse": "Gotchiverse",
+  "Start in the Citaadel. Follow the market road to South Beach and sail beyond the equator.": "Začni v Citaadelu. Tržní ulice tě dovede do přístavu na South Beach, odkud vyplují výpravy pod rovník.",
+  "The Citaadel": "Citaadel",
+  "Southern frontier": "Jižní pohraničí",
+  "Open field guide": "Otevřít deník",
+  "Face destination": "Otočit se k cíli",
+  "Local terrain": "Okolní terén",
+  "Continent": "Kontinent",
+  "Track region": "Navigovat do oblasti",
+  "Region": "Oblast",
+  "Northern Gotchiverse atlas": "Atlas severního Gotchiversu",
+  "Your level and your skill decide this fight. Auras only change how it looks. If it gets away, you can try again in a few minutes — losing costs nothing.": "Tento souboj rozhoduje tvoje úroveň a dovednost. Aury mění jen vzhled. Když uteče, můžeš to za pár minut zkusit znovu — prohra nic nestojí."
 }

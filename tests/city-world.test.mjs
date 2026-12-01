@@ -144,7 +144,7 @@ test("Auras have no supply cap: chests keep dropping past the old 256 copies", a
   db.close();
 });
 
-test("city windows include four all-day zones one three-hour zone and one one-hour zone", async () => {
+test("city windows preserve historical Nov 2 bounds and widen to 3h/6h for newer days", async () => {
   const db = openDatabase(":memory:"),
     player = createPlayer(db, "Window tester");
   const w = await ensureWorld(db, HOME, true, now),
@@ -153,5 +153,13 @@ test("city windows include four all-day zones one three-hour zone and one one-ho
     .map((z) => (z.closesAt - z.opensAt) / 3600000)
     .sort((a, b) => a - b);
   assert.deepEqual(durations, [1, 3, 24, 24, 24, 24]);
+
+  const later = Date.parse("2026-11-27T12:00:00Z");
+  const w2 = await ensureWorld(db, HOME, true, later),
+    zones2 = worldView(db, w2.id, player).zones;
+  const durations2 = zones2
+    .map((z) => (z.closesAt - z.opensAt) / 3600000)
+    .sort((a, b) => a - b);
+  assert.deepEqual(durations2, [3, 6, 24, 24, 24, 24]);
   db.close();
 });

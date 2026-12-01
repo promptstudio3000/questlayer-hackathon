@@ -42,6 +42,8 @@ export function DemoControls({
   release,
   steer,
   target,
+  movementHint,
+  runLabel,
 }: {
   held: Set<DemoControl>;
   running: boolean;
@@ -51,6 +53,9 @@ export function DemoControls({
   release: () => void;
   /** Joystick vector (x right, y forward, each -1..1); null releases it. */
   steer: (vector: { x: number; y: number } | null) => void;
+  movementHint?: string;
+  /** Optional custom aria-label/title for the run/sprint toggle button. */
+  runLabel?: string;
   /** Distance to the place the explorer was last turned toward. */
   target?: { label: string; meters: number; relative: number } | null;
 }) {
@@ -77,7 +82,7 @@ export function DemoControls({
   }, [open, release]);
   const hint = target
     ? `${target.label} · ${target.meters < 1000 ? `${Math.round(target.meters)} m` : `${(target.meters / 1000).toFixed(1)} km`} ${direction(target.relative)}`
-    : tr("Drag the stick, or use arrows or WASD");
+    : movementHint ?? tr("Drag the stick, or use arrows or WASD");
   if (!open)
     return (
       <>
@@ -172,9 +177,9 @@ export function DemoControls({
       </div>
       <button
         className="demo-run"
-        aria-label={tr("Run")}
+        aria-label={runLabel ?? tr("Run")}
         aria-pressed={run}
-        title={tr("Run on or off (Shift walks)")}
+        title={runLabel ?? tr("Run on or off (Shift walks)")}
         onClick={() => setRun(!run)}
       >
         <PersonSimpleRun size={20} weight={running ? "fill" : "regular"} />

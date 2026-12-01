@@ -1,0 +1,14 @@
+.gv-altar-panel header,.gv-altar-actions,.gv-altar-panel>small {display:flex;align-items:center;gap:10px}
+.gv-altar-panel header svg {color:#845327}
+.gv-altar-panel header h2 {margin:0;font-size:20px}.gv-altar-panel small{font-size:14px}
+.gv-altar-panel p {font-size:16px;line-height:1.45}
+.gv-altar-actions{flex-wrap:wrap}.gv-altar-actions button{min-height:48px;display:inline-flex;gap:7px;align-items:center}
+.gv-altar-panel>small{margin-top:12px}.gv-altar-panel>small svg{width:12px;color:#408077}
+.gv-altar-panel p:empty{display:none}
+.gv-sanctuary-view{position:absolute;inset:0;z-index:80;display:grid;align-items:end;justify-content:center;padding:0 12px max(22px,env(safe-area-inset-bottom));pointer-events:auto}
+.gv-sanctuary-view button{min-height:48px;display:flex;align-items:center;gap:8px;box-shadow:0 3px 12px #29213444}
+.layer-screen[data-sanctuary-view=true]>:not(.layer-stage):not(.gv-sanctuary-view){visibility:hidden}
+
+.gv-altar-link {display:inline-flex;align-items:center;gap:6px;min-height:48px;margin-block:5px;}
+
+.gv-road-links{display:flex;flex-wrap:wrap;gap:8px}

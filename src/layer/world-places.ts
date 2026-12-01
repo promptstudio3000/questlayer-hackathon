@@ -7,7 +7,7 @@ import { outfitById } from "./world";
 import { placeName } from "./place-ui";
 import { tr } from "../i18n";
 
-export function createWorldPlaces(scene: THREE.Scene, demo: boolean, clear: (x: number, z: number) => boolean) {
+export function createWorldPlaces(scene: THREE.Scene, demo: boolean, clear: (x: number, z: number) => boolean, localRealm = false) {
   const root = new THREE.Group(); scene.add(root);
   const purple = new THREE.MeshLambertMaterial({ color: 0x493164 });
   const pale = new THREE.MeshLambertMaterial({ color: 0xdcc9ef });
@@ -24,6 +24,7 @@ export function createWorldPlaces(scene: THREE.Scene, demo: boolean, clear: (x: 
   const guide = createAvatar(outfitById("nebula"), "#ffe3a2");
   const coins: THREE.Mesh[] = [];
   for (const place of WORLD_PLACES) {
+    if (localRealm && place.id !== "nera") continue;
     const group = new THREE.Group(); group.position.set(place.x, 15, place.z);
     group.userData.place = place.id; root.add(group);
     if (place.kind === "guide") {
@@ -59,7 +60,7 @@ export function createWorldPlaces(scene: THREE.Scene, demo: boolean, clear: (x: 
   type DemoActor = { avatar: ReturnType<typeof createAvatar>; tag: THREE.Sprite; points: [number,number][]; offset: number };
   const actors: DemoActor[] = [];
   let labels = true;
-  if (demo) for (const [name, points, offset] of [
+  if (demo && !localRealm) for (const [name, points, offset] of [
     ["Tavi", [[19.5,-9.5],[23.5,-9.5],[23.5,-13.5],[19.5,-13.5]], 0],
     ["Luma", [[-22.5,30.5],[-21.5,32.5]], 2],
     ["Omi", [[1.5,-51.5],[1.5,-57.5]], 4],
@@ -73,7 +74,7 @@ export function createWorldPlaces(scene: THREE.Scene, demo: boolean, clear: (x: 
     setLabelsVisible(value: boolean) { labels=value; },
     setObjective(id: WorldPlaceId | null) {
       const place = WORLD_PLACES.find(place => place.id === id);
-      active.visible = !!place;
+      active.visible = !!place && !localRealm;
       if (place) active.position.set(place.x,15.08,place.z);
     },
     pick(ray: THREE.Raycaster, maximum: number) {

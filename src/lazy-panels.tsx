@@ -46,7 +46,21 @@ let preloaded = false;
 export function preloadPanels() {
   if (preloaded) return;
   preloaded = true;
-  for (const load of loaders) load().catch(() => {});
+  if ((navigator as Navigator & { connection?: { saveData?: boolean } }).connection?.saveData) return;
+  // Stagger idle preloading instead of firing ~50 dynamic imports in one burst.
+  let i = 0;
+  const schedule = (fn: () => void) =>
+    typeof requestIdleCallback === "function"
+      ? requestIdleCallback(fn, { timeout: 2000 })
+      : setTimeout(fn, 250);
+  const next = () => {
+    if (i >= loaders.length) return;
+    const load = loaders[i++];
+    load().catch(() => {}).finally(() => {
+      if (i < loaders.length) setTimeout(() => schedule(next), 180);
+    });
+  };
+  schedule(next);
 }
 
 const adventureResults = () => import("./AdventureResults");

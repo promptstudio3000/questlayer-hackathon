@@ -1,0 +1,27 @@
+/* The Great Battle: the countdown chip in the HUD stack, the card of a settled raid, its block in the games sheet and the war chest in the satchel. */
+.gvb-hud { position: relative; z-index: 4; min-height: 44px; padding: 2px 0; border: 0; background: none; color: #f4eaff; cursor: pointer; }
+.layer-screen[data-sheet-open=true] > .gvb-hud { visibility: hidden; }
+.gvb-chip { display: inline-flex; align-items: center; gap: 6px; min-height: 36px; padding: 4px 12px; border: 1px solid rgb(250 52 243 / .55); border-radius: 999px;
+  background: rgb(22 11 46 / .9); font-size: 13px; font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.gvb-hud[data-phase=open] .gvb-chip { border-color: #ff4f7b; background: linear-gradient(180deg, #8a1f4b, #5b1240); }
+.gvb-hud:focus-visible { outline: none; }
+.gvb-hud:focus-visible .gvb-chip { outline: 2px solid #fff; outline-offset: 2px; }
+.gvb-chip svg { flex: none; }
+.gvb-card { position: fixed; z-index: 28; left: 50%; top: calc(186px + env(safe-area-inset-top)); translate: -50% 0; width: min(380px, calc(100vw - 32px)); max-height: calc(100dvh - 330px); overflow: auto;
+  display: grid; gap: 8px; padding: 14px 16px; border: 1px solid rgb(250 52 243 / .55); border-radius: 18px; background: rgb(22 11 46 / .96); color: #f4eaff; box-shadow: 0 12px 36px rgb(0 0 0 / .45); }
+.gvb-card > h2 { margin: 0; font-size: 20px; line-height: 1.25; }
+.gvb-card > p { margin: 0; font-size: 14px; line-height: 1.4; }
+.gvb-card[data-holds=false] { border-color: rgb(255 79 123 / .7); }
+.gvb-card > button { min-height: 48px; font-size: 16px; }
+@media (max-height: 500px) { .gvb-card { top: calc(12px + env(safe-area-inset-top)); width: min(420px, calc(100vw - 24px)); max-height: calc(100dvh - 24px); padding: 10px 12px; gap: 6px; } .gvb-card > h2 { font-size: 17px; } }
+.gvb-block { display: grid; gap: 8px; padding: 12px; border: 1px solid rgb(250 52 243 / .45); border-radius: var(--radius-control); background: rgb(138 63 240 / .08); }
+.gvb-block > h3 { margin: 0; display: flex; align-items: center; gap: 6px; font-size: 16px; }
+.gvb-block > p { margin: 0; }
+.gvb-block[data-phase=open] { border-color: #ff4f7b; background: rgb(255 79 123 / .08); }
+.gvb-works { list-style: none; display: grid; gap: 6px; margin: 0; padding: 0; font-size: var(--text-meta); }
+.gvb-works > li { display: grid; grid-template-columns: 1fr auto; gap: 2px 8px; }
+.gvb-works > li > small { grid-column: 1 / -1; opacity: .8; }
+.gvb-works b { font-variant-numeric: tabular-nums; }
+.gvb-gifts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; }
+.gvb-gifts > button { min-height: 48px; padding: 4px; font-size: 13px; display: inline-flex; align-items: center; justify-content: center; gap: 4px; white-space: nowrap; }
+@media (max-width: 420px) { .gvb-gifts > button { font-size: 12px; padding: 2px; } .gvb-gifts > button > svg { display: none; } }

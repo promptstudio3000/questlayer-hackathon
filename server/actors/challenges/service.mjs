@@ -22,7 +22,7 @@ import { createDuel, duelStart, duelRound, duelOver, duelVerdict, STANCES, MONST
 export const FORMATS = ["quiz", ...MINIGAMES, "duel"];
 // One try an hour per monster. The Test Layer allows a new try after two
 // minutes, so the guided tour's monster step can always be finished.
-export const ATTEMPT_COOLDOWN_MS = (process.env.QL_LAYER === "test" ? 2 : 60) * 60 * 1000;
+export const ATTEMPT_COOLDOWN_MS = (process.env.QL_LAYER === "test" ? 2 : 5) * 60 * 1000;
 export const CHALLENGE_TTL_MS = 3 * 60 * 1000;
 const NETWORK_SLACK_MS = 400;
 

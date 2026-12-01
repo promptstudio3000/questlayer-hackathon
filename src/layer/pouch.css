@@ -1,0 +1,31 @@
+/* The pouch and the Portal Bank in the satchel, the hearts under the pouch, and the card of a fall (above the touch controls). */
+.bank { display: grid; gap: 10px; }
+.bank > p { margin: 0; }
+.bank-row { display: grid; gap: 6px; }
+.bank-label { display: inline-flex; align-items: center; gap: 5px; font-size: 11px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; opacity: .78; }
+.bank-chips { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; }
+.bank-chips .alch-chip { justify-content: center; min-height: 36px; padding: 6px 4px; border: 1px solid var(--control-border); border-radius: var(--radius-control); background: var(--surface); }
+.bank-chips .alch-chip > b { font-size: 15px; }
+@media (max-width: 440px) { .bank-chips { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+.hunt-hud { position: relative; z-index: 4; display: flex; align-items: center; gap: 8px; min-height: 34px; padding: 2px 12px;
+  border: 1px solid color-mix(in srgb, #e5484d 55%, var(--control-border)); border-radius: 18px; background: var(--surface); pointer-events: none; }
+.hunt-hearts { display: inline-flex; gap: 2px; color: #e5484d; }
+.hunt-hud > small { font-size: var(--text-meta); font-weight: 600; }
+.hunt-hud[data-tell] { border-color: #ff4fa3; box-shadow: 0 0 0 2px rgb(255 79 163 / .35); }
+.hunt-hud[data-tell] > small { color: #c21f72; }
+.hunt-hud[data-flash] { animation: hunt-hit .6s ease-out; background: color-mix(in srgb, var(--surface) 78%, #e5484d); }
+@keyframes hunt-hit { 15% { translate: -4px 0; } 35% { translate: 4px 0; } 55% { translate: -2px 0; } }
+.layer-screen[data-sheet-open=true] > .hunt-hud { visibility: hidden; }
+
+.hunt-fall { position: absolute; z-index: 28; left: 50%; top: 50%; translate: -50% -50%; width: min(400px, calc(100vw - 32px)); max-height: calc(100dvh - 32px); overflow: auto;
+  display: grid; gap: 10px; padding: 18px 18px 16px; border-radius: 18px; border: 1px solid #e5484d; background: var(--surface); color: var(--text);
+  box-shadow: 0 16px 44px rgb(20 8 48 / .34); animation: hunt-in .35s ease-out; }
+.hunt-fall > h2 { margin: 0; font-size: 22px; }
+.hunt-fall > p { margin: 0; }
+.hunt-loot { display: flex; flex-wrap: wrap; gap: 12px; padding: 8px 10px; border-radius: var(--radius-control); background: color-mix(in srgb, var(--surface) 88%, #e5484d); }
+.hunt-loot .alch-chip > b { font-size: 16px; }
+@media (max-height: 500px) and (min-width: 600px) { .hunt-fall { width: min(560px, calc(100vw - 32px)); gap: 6px; padding: 12px 16px; } .hunt-fall > h2 { font-size: 18px; } }
+@keyframes hunt-in { from { opacity: 0; scale: .94; } }
+@media (prefers-reduced-motion: reduce) { .hunt-hud[data-flash], .hunt-fall { animation: none; } }
+.hunt-fall .alch-actions > .primary-button { flex: 2 1 210px; }

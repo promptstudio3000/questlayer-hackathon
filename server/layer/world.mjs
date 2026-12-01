@@ -1,3 +1,13 @@
+import {inFudGlade,forestFloor} from "./daark-trail.mjs";
+import {studyFeatures} from "./northern-habitats.mjs";
+import {researchGround,researchSurface} from "./northern-roads.mjs";
+import {windcutSurface,inWindcut} from "./windcut-reach.mjs";
+import {wardSurface} from "./citaadel-parcels.mjs";
+import { estateSurface, districtsNear, DISTRICT_PITCH, GREAT_PORTAL } from "./realm-estate.mjs";
+import {programSeed, realmColumn, fieldRoad} from "./realm-terrain.mjs";
+import {atlasRegions,soundingRoute,regionAt,EQUATOR_Z,frontierBiome} from "./gotchiverse-world.mjs";
+export {atlasRegions, regionAt, EQUATOR_Z, SOUTH_DOCK, SOUTH_CAMP, fieldSites} from "./gotchiverse-world.mjs";
+export {atlasRoutes} from "./realm-terrain.mjs";
 // Layer world generator (docs/LAYER.md). Pure and deterministic: the browser
 // renders and the server validates from the same function of
 // (layer seed, x, y, z). Only player changes inside plots are stored.
@@ -44,6 +54,10 @@ export const BLOCK = Object.freeze({
   forest: 17,
   bloom: 18,
   cactus: 19,
+  // ID 20 belongs to expedition diamond ore.
+  rampart: 21, ochre: 22, shale: 23, coral: 24, harvest: 25, ember: 26, basalt: 27, marsh: 28, loam: 29,
+  // Alchemica crystals that grow wild in the Gotchiverse.
+  fud: 30, fomo: 31, alpha: 32, kek: 33,
 });
 /** Blocks a player may place on their plot. Order is the palette order. */
 export const BUILD_BLOCKS = Object.freeze([
@@ -192,11 +206,46 @@ function naturalColumn(seed, x, z) {
   return { height, biome };
 }
 
+const estateOpen=new Map();
+/** "street" or "lot" inside a district of the land register that is on sale, else null. */
+function estateGround(x,z){
+  const surface=estateSurface(x,z);
+  if(!surface)return null;
+  const key=Math.floor((x+DISTRICT_PITCH/2)/DISTRICT_PITCH)+":"+Math.floor((z-GREAT_PORTAL.z+DISTRICT_PITCH/2)/DISTRICT_PITCH);
+  let open=estateOpen.get(key);
+  if(open===undefined){open=!!districtsNear(x,z,0)[0]?.open;estateOpen.set(key,open);}
+  return open?surface:null;
+}
 /**
  * Surface column at (x, z): ground height, biome and top block. Settlements
  * are flat at SETTLE_Y with roads, a plaza and plots, blended into the land.
  */
-export function column(seed, x, z) {
+export function column(seed, x, z, localNorth=false) {
+  // The Day half of the local realm is the Night half mirrored across the equator.
+  const nz=localNorth && z>=EQUATOR_Z ? twinBlock(z) : z;
+  const land=baseColumn(seed,x,nz,localNorth);
+  // Districts on sale: their street cross is paved and no old road runs through a lot.
+  // Authored ground (trails, research roads, Lantern Ward, Windcut) keeps its own surface.
+  // The land register knows both halves, so it is asked about the column itself.
+  const estate=localNorth && estateGround(x,z);
+  if(!estate || land.height<SEA_LEVEL || land.top===BLOCK.rampart)return land;
+  if(inFudGlade(x,nz) || researchGround(x+.5,nz+.5) || wardSurface(x,nz) || inWindcut(x,nz))return land;
+  return {...land,top:estate==="street"?BLOCK.path:land.top===BLOCK.path?BLOCK.grass:land.top};
+}
+/** The block row on the other half of the local realm that mirrors row z. */
+export const twinBlock=(z)=>2*EQUATOR_Z-1-z;
+/** A place on the Day half read in the frame of the Night half (regions, zones, charts). */
+export const nightFrameZ=(z)=>z>=EQUATOR_Z?2*EQUATOR_Z-z:z;
+function baseColumn(seed, x, z, localNorth) {
+  if(localNorth && inFudGlade(x,z)){
+    const terrain=forestFloor(x+.5,z+.5,column(seed,x,z,false),BLOCK);
+    const road=researchGround(x+.5,z+.5);
+    return road?researchSurface(terrain,road,BLOCK):terrain;
+  }
+  const study=localNorth && researchGround(x+.5,z+.5);
+  if(study)return researchSurface(column(seed,x,z,false),study,BLOCK);
+  const ward=localNorth && wardSurface(x,z);
+  if(ward)return {height:SETTLE_Y,biome:"settlement",top:BLOCK[ward]};
   const d = settlementDistance(x, z);
   if (d <= SETTLE_HALF) {
     const [dx, dz] = districtOf(x, z),
@@ -214,36 +263,18 @@ export function column(seed, x, z) {
       top: lot ? BLOCK.grass : BLOCK.path,
     };
   }
-  const natural = naturalColumn(seed, x, z);
-  let { height } = natural;
+  const terrain = realmColumn(seed, x, z, BLOCK, fbm, naturalColumn);
   if (d < SETTLE_HALF + SETTLE_BLEND)
-    height = Math.round(
-      lerp(SETTLE_Y, height, smooth((d - SETTLE_HALF) / SETTLE_BLEND)),
-    );
-  const biome = natural.biome;
-  let top;
-  if (height <= SEA_LEVEL + 1 && biome !== "wetland") top = BLOCK.sand;
-  else if (height >= 33) top = BLOCK.snow;
-  else
-    top =
-      biome === "desert"
-        ? BLOCK.sand
-        : biome === "wetland"
-          ? BLOCK.mud
-          : biome === "crag"
-            ? BLOCK.moss
-            : biome === "forest"
-              ? BLOCK.forest
-              : biome === "crystal"
-                ? BLOCK.bloom
-                : BLOCK.grass;
-  return { height, biome, top };
+    terrain.height = Math.round(lerp(SETTLE_Y, terrain.height, smooth((d - SETTLE_HALF) / SETTLE_BLEND)));
+  return localNorth ? windcutSurface(x,z,terrain,BLOCK) : terrain;
 }
 
 /** Natural block (no features) for a known column. */
 export function columnBlock(col, y) {
   if (y <= 0) return BLOCK.stone;
   if (y < col.height - 3) return BLOCK.stone;
+  // City walls are masonry all the way down to the street.
+  if (col.top === BLOCK.rampart && y > SETTLE_Y && y <= col.height) return BLOCK.rampart;
   if (y < col.height)
     return col.top === BLOCK.sand ? BLOCK.sand : col.biome === "crag" ? BLOCK.stone : BLOCK.dirt;
   if (y === col.height) return col.top;
@@ -255,11 +286,17 @@ export function columnBlock(col, y) {
 
 /** Beacons are wilderness landmarks; each region holds at most one. */
 export function regionBeacon(seed, rx, rz) {
+  const expeditionSeed=seed;
+  seed = programSeed(rz*BEACON_REGION + BEACON_REGION/2, seed);
   const h = hash(seed + 404, rx, rz);
   if (h % 100 >= 55) return null;
   const x = rx * BEACON_REGION + 8 + ((h >>> 8) % (BEACON_REGION - 16)),
     z = rz * BEACON_REGION + 8 + ((h >>> 16) % (BEACON_REGION - 16));
   if (settlementDistance(x, z) < SETTLE_HALF + SETTLE_BLEND + 6) return null;
+  if(z>=180 && z<=277 && Math.abs(x)<88){
+    const [,wreck,guard]=soundingRoute(expeditionSeed);
+    if(fieldRoad(expeditionSeed,x,z)<10 || Math.hypot(x+.5-wreck.x,z+.5-wreck.z)<13 || Math.hypot(x+.5-guard.x,z+.5-guard.z)<13)return null;
+  }
   const col = column(seed, x, z);
   if (col.height <= SEA_LEVEL || col.height >= HEIGHT - 10) return null;
   return { id: `s${rx}_${rz}`, x, z, y: col.height + 1, biome: col.biome };
@@ -287,7 +324,14 @@ export function beaconById(seed, id) {
 }
 
 function treeAt(seed, x, z, col) {
-  if (col.biome === "settlement" || col.height <= SEA_LEVEL) return null;
+  if(z>=183 && z<=270 && x>0 && x<80){
+    const [,wreck,guard]=soundingRoute(seed);
+    if(Math.hypot(x+.5-wreck.x,z+.5-wreck.z)<11 || Math.hypot(x+.5-guard.x,z+.5-guard.z)<11 || fieldRoad(seed,x,z)<7)return null;
+  }
+  // The chimes stand in the sunlit clearing east of the ancient tree.
+  if (Math.abs(x + 132) <= 19 && Math.abs(z + 1948) <= 19) return null;
+  if (col.biome === "settlement" || col.height <= SEA_LEVEL || col.top === BLOCK.path || col.top === BLOCK.plank || fieldRoad(seed,x,z)<5) return null;
+  seed = programSeed(z, seed);
   const density =
     col.biome === "forest"
       ? 0.035
@@ -305,19 +349,97 @@ function treeAt(seed, x, z, col) {
   return 3 + (hash(seed + 98, x, z) % 3);
 }
 
+// Wild growth of the Gotchiverse: Alchemica crystal clusters, bushes and boulders.
+// [crystal block (0 = any of the four), crystal chance, bush chance, boulder chance] per cell.
+const SCATTER = {
+  meadow: [0, 0.0006, 0.004, 0.0015], forest: [BLOCK.fud, 0.0022, 0.003, 0.001], tree: [BLOCK.fud, 0.0022, 0.003, 0.001],
+  cave: [BLOCK.fud, 0.003, 0.001, 0.004], glade: [BLOCK.kek, 0.002, 0.002, 0.0006], fields: [0, 0.0004, 0.003, 0.0006],
+  steppe: [0, 0.0006, 0.002, 0.002], river: [BLOCK.alpha, 0.0015, 0.004, 0.0015], lake: [BLOCK.alpha, 0.002, 0.002, 0.001],
+  peak: [BLOCK.alpha, 0.0016, 0, 0.006], pass: [BLOCK.alpha, 0.0016, 0, 0.006], beyond: [BLOCK.kek, 0.003, 0, 0.004],
+  dune: [BLOCK.fomo, 0.0012, 0, 0.002], antenna: [BLOCK.fomo, 0.0012, 0, 0.002], pyramid: [BLOCK.fomo, 0.0012, 0, 0.002],
+  springs: [BLOCK.fomo, 0.003, 0, 0.004], volcano: [BLOCK.fomo, 0.003, 0, 0.004], ruins: [BLOCK.fomo, 0.002, 0.001, 0.004],
+  arena: [BLOCK.kek, 0.001, 0.002, 0.002], cliff: [BLOCK.alpha, 0.0012, 0.001, 0.004], beach: [BLOCK.alpha, 0.0008, 0.001, 0.001],
+  reef: [BLOCK.alpha, 0.002, 0, 0],
+  // Southern frontier belts.
+  wetland: [BLOCK.alpha, 0.002, 0.004, 0.001], crag: [BLOCK.fomo, 0.003, 0, 0.005], desert: [BLOCK.fomo, 0.0015, 0, 0.002],
+  southwood: [BLOCK.fud, 0.0025, 0.004, 0.001],
+};
+const SOUTH_BELTS = ["wetland", "crag", "desert", "southwood"];
+/** Region style of a column: atlas biome in the north, frontier belt in the south. */
+export function styleAt(seed, x, z) {
+  if (z >= EQUATOR_Z) return SOUTH_BELTS[(frontierBiome(seed).id + Math.max(0, Math.floor((z - EQUATOR_Z) / 512))) % 4];
+  return regionAt(x, z)?.biome ?? "meadow";
+}
+function scatterAt(seed, x, z, col, localNorth) {
+  if (!localNorth && z < EQUATOR_Z + 20) return null;
+  if (col.biome === "settlement" || col.height <= SEA_LEVEL || col.height > HEIGHT - 8) return null;
+  if (col.top === BLOCK.path || col.top === BLOCK.plank || col.top === BLOCK.rampart) return null;
+  const s = programSeed(z, seed), r = rand(s + 311, x, z);
+  if (r >= 0.012) return null;
+  const table = SCATTER[styleAt(seed, x, z)];
+  // Keep roads, camps and the encounter aprons clear for walking and the chase camera.
+  if (!table || fieldRoad(seed, x, z) < 10 || settlementDistance(x, z) < SETTLE_HALF + 4) return null;
+  if (z >= 172 && z <= 287 && x > -6 && x < 104) {
+    const [, wreck, guard] = soundingRoute(seed);
+    if (Math.hypot(x + 0.5 - wreck.x, z + 0.5 - wreck.z) < 14 || Math.hypot(x + 0.5 - guard.x, z + 0.5 - guard.z) < 14) return null;
+  }
+  if (Math.abs(x + 132) <= 21 && Math.abs(z + 1948) <= 21) return null;
+  const [crystal, pc, pb, pr] = table;
+  if (r < pc) return { kind: "crystal", block: crystal || BLOCK.fud + (hash(s + 312, x, z) % 4), size: 1 + (hash(s + 313, x, z) % 3) };
+  if (r < pc + pb) return { kind: "bush", block: BLOCK.leaves, size: hash(s + 314, x, z) % 2 };
+  if (r < pc + pb + pr)
+    return { kind: "boulder", block: col.top === BLOCK.basalt || col.top === BLOCK.ember ? BLOCK.basalt : col.biome === "crag" ? BLOCK.shale : BLOCK.stone, size: hash(s + 315, x, z) % 3 };
+  return null;
+}
+const AROUND = [[1, 0], [-1, 0], [0, 1], [0, -1], [1, 1], [-1, -1], [1, -1], [-1, 1]];
+function growScatter(seed, x, z, col, wild, inside, put) {
+  const s = programSeed(z, seed);
+  const stack = (px, pz, tall) => {
+    if (tall <= 0 || !inside(px, pz)) return;
+    const c = px === x && pz === z ? col : column(seed, px, pz);
+    if (c.height <= SEA_LEVEL || c.top === BLOCK.path || c.top === BLOCK.plank || Math.abs(c.height - col.height) > 1) return;
+    for (let y = 0; y < tall; y++) put(px, c.height + 1 + y, pz, wild.block);
+  };
+  if (wild.kind === "crystal") {
+    stack(x, z, wild.size + 1);
+    for (let i = 0; i < 4; i++) if (hash(s + 320 + i, x, z) % 3 === 0) stack(x + AROUND[i][0], z + AROUND[i][1], 1 + (hash(s + 330 + i, x, z) % Math.max(1, wild.size)));
+  } else if (wild.kind === "bush") {
+    stack(x, z, 1 + wild.size);
+    for (let i = 0; i < 4; i++) if (hash(s + 340 + i, x, z) % 4 !== 0) stack(x + AROUND[i][0], z + AROUND[i][1], 1);
+  } else {
+    stack(x, z, wild.size === 2 ? 2 : 1);
+    if (wild.size > 0) for (let i = 0; i < (wild.size === 2 ? 8 : 4); i++) if (hash(s + 350 + i, x, z) % 5 !== 0) stack(x + AROUND[i][0], z + AROUND[i][1], i < 4 && wild.size === 2 && hash(s + 360 + i, x, z) % 2 ? 2 : 1);
+  }
+}
+
 /**
  * Feature blocks (trees, cacti, crystal spires, beacons, the plaza spire)
  * whose voxels fall inside [x0, x1) × [z0, z1). Calls put(x, y, z, block).
  */
-export function forEachFeature(seed, x0, z0, x1, z1, put) {
+export function forEachFeature(seed, x0, z0, x1, z1, put, localNorth=false) {
+  if(localNorth && z1>EQUATOR_Z){
+    // South of the equator the local realm mirrors the north, feature for feature.
+    if(z0<EQUATOR_Z)featuresIn(seed,x0,z0,x1,EQUATOR_Z,put,true);
+    const from=Math.max(z0,EQUATOR_Z);
+    featuresIn(seed,x0,twinBlock(z1-1),x1,twinBlock(from)+1,(x,y,z,block)=>put(x,y,twinBlock(z),block),true);
+    return;
+  }
+  featuresIn(seed,x0,z0,x1,z1,put,localNorth);
+}
+function featuresIn(seed, x0, z0, x1, z1, put, localNorth) {
   const pad = 3;
   for (let x = x0 - pad; x < x1 + pad; x++)
     for (let z = z0 - pad; z < z1 + pad; z++) {
+      if(localNorth && (inWindcut(x,z) || inFudGlade(x,z) || researchGround(x+.5,z+.5)))continue;
       const col = column(seed, x, z);
       const tall = treeAt(seed, x, z, col);
-      if (!tall) continue;
-      const base = col.height + 1;
       const inside = (px, pz) => px >= x0 && px < x1 && pz >= z0 && pz < z1;
+      if (!tall) {
+        const wild = scatterAt(seed, x, z, col, localNorth);
+        if (wild) growScatter(seed, x, z, col, wild, inside, put);
+        continue;
+      }
+      const base = col.height + 1;
       if (col.biome === "desert") {
         if (inside(x, z))
           for (let y = 0; y < tall; y++) put(x, base + y, z, BLOCK.cactus);
@@ -333,7 +455,7 @@ export function forEachFeature(seed, x0, z0, x1, z1, put) {
           for (let oy = tall - 2; oy <= tall + 1; oy++) {
             const r = Math.abs(ox) + Math.abs(oz) + Math.max(0, oy - tall) * 2;
             if (r > (oy >= tall ? 2 : 3)) continue;
-            if ((Math.abs(ox) === 2 || Math.abs(oz) === 2) && hash(seed, x + ox * 7 + oy, z + oz * 7) % 3 === 0)
+            if ((Math.abs(ox) === 2 || Math.abs(oz) === 2) && hash(programSeed(z,seed), x + ox * 7 + oy, z + oz * 7) % 3 === 0)
               continue;
             if (inside(x + ox, z + oz)) put(x + ox, base + oy, z + oz, BLOCK.leaves);
           }
@@ -359,6 +481,8 @@ export function forEachFeature(seed, x0, z0, x1, z1, put) {
         }
       }
   }
+  forEachAtlasFeature(x0,z0,x1,z1,put,localNorth);
+  if(localNorth)studyFeatures(x0,z0,x1,z1,put,researchGround,(x,z)=>column(seed,x,z,true),BLOCK);
   // District plaza beacon.
   const [dx, dz] = districtOf((x0 + x1) / 2, (z0 + z1) / 2);
   const cx = dx * DISTRICT,
@@ -392,3 +516,67 @@ export const OUTFITS = Object.freeze([
   Object.freeze({ id: "ember", suit: "#b8323a", trim: "#ffb36b", visor: "#fff4d6" }),
 ]);
 export const outfitById = (id) => OUTFITS.find((o) => o.id === id) ?? OUTFITS[0];
+
+// Silhouettes that can be approached, climbed or walked through in the real voxel engine.
+// The landmarks are indexed by nearby chunks so a mobile chunk never scans the atlas.
+const landmarks=[
+ ["tree-of-fud","tree",18],["great-portal","portal",19],["genesis-blocks","pyramid",16],
+ ["the-aarena","arena",20],["liquidator-ruins","ruins",17],["broken-line","antenna",18],
+ ["alpha-river-valley","bridge",36],["caaverns","cave",13],["the-infinity-cliffs","cliff",18],
+ ["rofl-reefs","reef",15]
+];
+const landmarkChunks=new Map();
+for(const [id,kind,radius] of landmarks){
+ const site=atlasRegions.find(r=>r.id===id);
+ for(let x=Math.floor((site.x-radius)/CHUNK);x<=Math.floor((site.x+radius)/CHUNK);x++)
+  for(let z=Math.floor((site.z-radius)/CHUNK);z<=Math.floor((site.z+radius)/CHUNK);z++){
+   const key=x+','+z,entries=landmarkChunks.get(key)??[];entries.push({site,kind,radius});landmarkChunks.set(key,entries);
+  }
+}
+function forEachAtlasFeature(x0,z0,x1,z1,put,localNorth){
+ const nearby=new Set();
+ for(let cx=Math.floor(x0/CHUNK);cx<=Math.floor((x1-1)/CHUNK);cx++)
+  for(let cz=Math.floor(z0/CHUNK);cz<=Math.floor((z1-1)/CHUNK);cz++)
+   for(const place of landmarkChunks.get(cx+','+cz)??[])nearby.add(place.site.id);
+ for(const [id,kind,r] of landmarks){
+  if(!nearby.has(id) || (localNorth && kind==="tree"))continue;
+  const s=atlasRegions.find(p=>p.id===id);
+  for(let x=Math.max(x0,s.x-r);x<Math.min(x1,s.x+r+1);x++)
+   for(let z=Math.max(z0,s.z-r);z<Math.min(z1,s.z+r+1);z++){
+    const dx=x-s.x,dz=z-s.z,ax=Math.abs(dx),az=Math.abs(dz),d=Math.hypot(dx,dz);
+    const h=column(0x51a7e,x,z).height;
+    const fill=(a,b,block)=>{for(let y=Math.max(1,a);y<=Math.min(b,HEIGHT-1);y++)put(x,y,z,block);};
+    if(kind==='tree'){
+      if(d<3.8)fill(h+1,32,BLOCK.wood);
+      if(d<16 && d>2 && Math.min(Math.abs(dx-dz),Math.abs(dx+dz),ax,az)<1.7)
+       fill(h+1,h+1+Math.floor((16-d)/4),BLOCK.wood);
+      if(d<17){const crown=Math.floor(39-d*.34+Math.sin(dx*.46)*1.2+Math.cos(dz*.4));
+       fill(crown-3,crown,d<9?BLOCK.leaves:BLOCK.bloom);}
+    }else if(kind==='portal'){
+      // Polished frame with a clear pedestrian opening.
+      if(az<=3&&(ax>=12&&ax<=15))fill(h+1,35,BLOCK.rampart);
+      if(ax<=14&&az<=3)fill(35+Math.floor((14-ax)/3),38+Math.floor((14-ax)/3),BLOCK.crystal);
+    }else if(kind==='pyramid'){
+      const n=Math.max(ax,az);if(n<16)fill(h+1,h+2*Math.ceil((16-n)/3),BLOCK.ochre);
+    }else if(kind==='arena'){
+      if(d>12&&d<20&&ax>2)fill(h+1,h+1+Math.floor((d-12)/2),Math.floor(d)%3===0?BLOCK.rampart:BLOCK.stone);
+    }else if(kind==='ruins'){
+      if(d>9&&d<12&&dx*dz>0)fill(h+1,h+6+Math.floor(Math.sin(dx)*2),BLOCK.shale);
+    }else if(kind==='antenna'){
+      if(az<2&&[0,8,16].includes(ax))fill(h+1,h+12-ax/4,BLOCK.stone);
+      if(ax<6&&az<2)fill(h+9,h+9,BLOCK.crystal);
+    }else if(kind==='bridge'){
+      if(az<4){fill(15,15,BLOCK.plank);if(ax%12<=1&&az>=2)fill(h+1,15,BLOCK.stone);}
+    }else if(kind==='cave'){
+      if(ax<11&&az<12&&(ax>7||az>8||dz<0)){
+       const roof=24+Math.floor((10-ax)/3);if(ax>7||dz< -9)fill(h+1,roof,BLOCK.stone);
+       else fill(roof-2,roof,BLOCK.stone);}
+    }else if(kind==='cliff'){
+      if(ax%5<3&&az<8&&d<18)fill(h+1,h+2+Math.floor((18-d)/3),BLOCK.basalt);
+    }else if(kind==='reef'){
+      if(d<12&&Math.abs(Math.sin(dx*.7)+Math.cos(dz*.8))>.95)
+       fill(h+1,h+2+Math.floor((12-d)/3),BLOCK.coral);
+    }
+   }
+ }
+}

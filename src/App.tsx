@@ -594,7 +594,7 @@ export default function App() {
       .catch(() => undefined);
     return () => controller.abort();
   }, [player?.id]);
-  const creatorPlaces = useCreatorPlaces(player?.id ?? null);
+  const creatorPlaces = useCreatorPlaces(virtualLayer?.localGotchiverse && navigation.tab === "layer" ? null : player?.id ?? null);
   const {
     tab,
     walletView,
@@ -897,6 +897,14 @@ export default function App() {
   const [nativeVisitBusy, setNativeVisitBusy] = useState(false);
   const mainPanel = useRef<HTMLElement>(null);
   const returnToLayer = useRef(false);
+  const localArrival = useRef<string | null>(null);
+  useEffect(() => {
+    if (!player || !virtualLayer?.localGotchiverse || localArrival.current === player.id) return;
+    localArrival.current = player.id;
+    setTab("layer");
+    setSheetExpanded(false);
+    setHudReady(true);
+  }, [virtualLayer, player?.id]);
   const contentScreen = tab !== "explore" || sheetExpanded;
   const tabRef = useRef(tab);
   tabRef.current = tab;
@@ -1176,10 +1184,10 @@ export default function App() {
   }
   // Reload the signs for a new world and whenever an NPC meeting ends.
   useEffect(() => {
-    if (!world?.id || !player || nativePlay) return;
+    if (!world?.id || !player || nativePlay || (virtualLayer?.localGotchiverse && tab === "layer")) return;
     if (!actorOpen) void loadNpcTasks(world.id);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [world?.id, player?.id, nativePlay, actorOpen]);
+  }, [world?.id, player?.id, nativePlay, actorOpen, tab, virtualLayer?.localGotchiverse]);
   // Today's board "Show me": the nearest thing each goal needs.
   async function showGoal(goal: string) {
     setTab("explore");
@@ -4248,7 +4256,7 @@ export default function App() {
       data-area={showProfileTabs ? "profile" : showCommunityTabs ? "community" : undefined}
     >
       <div className="map-stage" inert={!!player && !mapInteractive} aria-hidden={!!player && !mapVisible}>
-      {player ? (
+      {player && !(tab === "layer" && virtualLayer?.localGotchiverse) ? (
         <GameMap
           active={mapInteractive}
           playerTier={
@@ -5805,6 +5813,7 @@ export default function App() {
       )}
       {loaded && !player && !meUnreachable && (
         <Welcome
+          gotchiverse={virtualLayer?.localGotchiverse}
           error={toast?.error ? toast.text : undefined}
           onNear={(name) => connectNear({ signIn: true, name })}
           onEthereum={(name) => connectEthereum({ signIn: true, name })}
@@ -5817,7 +5826,7 @@ export default function App() {
           onRestore={restoreThisDevice}
         />
       )}
-      {introOpen && player && <GameIntro key={player.id} manual={manualIntro === player.id}
+      {introOpen && player && !(virtualLayer?.localGotchiverse && tab === "layer") && <GameIntro key={player.id} manual={manualIntro === player.id}
         onStart={() => { if (manualIntro !== player.id) learning.finishIntro(true); else returnToAdventure(); setManualIntro(null); }}
         onSkip={() => { if (manualIntro !== player.id) learning.finishIntro(false); setManualIntro(null); }} />}
       {discovery && player && !nativePlay && (

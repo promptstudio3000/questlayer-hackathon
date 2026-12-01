@@ -1,0 +1,116 @@
+.gv-chart {
+  position: relative;
+  background: #50586d;
+  overflow: hidden;
+  border-radius: var(--radius-item, 12px);
+  border: 2px solid var(--control-border);
+  width: min(100%, 560px);
+  margin: auto;
+  aspect-ratio: 1;
+  cursor: crosshair;
+}
+.gv-chart img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: fill;
+}
+.gv-chart-name {
+  position: absolute;
+  bottom: 0.4rem;
+  left: 0.4rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: #241831;
+  color: white;
+  border-radius: 0.45rem;
+  padding: 0.25rem 0.6rem;
+  font-weight: 700;
+}
+.gv-map-pin,
+.gv-map-self {
+  position: absolute;
+  transform: translate(-50%, -85%);
+  font-size: 1.2rem;
+  line-height: 0;
+  color: #fcca60;
+  filter: drop-shadow(1px 2px 1px #2d1537);
+}
+.gv-map-self {
+  color: white;
+  transform: translate(-50%, -50%);
+}
+.gv-chart-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  flex-wrap: wrap;
+  margin: 0.6rem 0;
+}
+.gv-chart-controls select,
+.gv-chart-controls button {
+  min-height: 48px;
+  font: inherit;
+}
+.gv-chart-controls button {
+  display: inline-flex;
+  gap: 0.3rem;
+  align-items: center;
+}
+.gv-waypoint-button {
+  display: grid;
+  place-items: center;
+  min-width: 48px;
+  min-height: 48px;
+  background: transparent;
+  color: var(--text);
+  border: 0;
+}
+.layer-screen
+  .ml-objective-panel
+  .sheet-peek-selection:has(.gv-waypoint-button) {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  align-items: center;
+  column-gap: 10px;
+}
+.layer-screen .ml-objective-panel .gv-waypoint-button {
+  width: max-content;
+  padding-inline: 6px;
+  justify-items: center;
+}
+.gv-waypoint-button span {
+  white-space: nowrap;
+  color: var(--text);
+  font-size: 14px;
+  line-height: 1.15;
+}
+.gv-waypoint-button + .compact-selection {
+  min-width: 0;
+}
+
+.gv-map-label {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  font-size: clamp(9px, 2.2vw, 13px);
+  line-height: 1.25;
+  padding: 1px 4px;
+  border-radius: 3px;
+  white-space: nowrap;
+  background: #2b183fba;
+  color: white;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  pointer-events: none;
+  text-shadow: 0 1px 2px #251135;
+}
+.gv-map-pin {
+  z-index: 2;
+}
+.gv-map-self {
+  z-index: 3;
+}
+.ml-preview-note[hidden] {
+  display: none;
+}

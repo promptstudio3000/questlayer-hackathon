@@ -24,7 +24,9 @@ export function Welcome({
   action,
   onPlayer,
   onRestore,
+  gotchiverse = false,
 }: {
+  gotchiverse?: boolean;
   busy: string;
   error?: string;
   onRestore: () => Promise<boolean>;
@@ -83,18 +85,18 @@ export function Welcome({
   return (
     <Dialog label={tr("Welcome to QuestLayer")} open={busy !== "near"} onClose={() => {}}>
       {step === "start" ? (
-        <section className="signin" key="start">
+        <section className={gotchiverse ? "signin gv-welcome" : "signin"} key="start">
           <div className="signin-art" aria-hidden="true">
-            <Ghost />
-            <span className="signin-coin">
+            {gotchiverse ? <img className="gv-welcome-chart" src="/art/gotchiverse/northern-atlas.webp" alt="" /> : <Ghost />}
+            {!gotchiverse && <span className="signin-coin">
               <GameObjectArt kind="coin" size={28} />
-            </span>
+            </span>}
           </div>
           <div className="signin-main">
             <h1 tabIndex={-1} autoFocus>
-              {tr("Your city.")} <em>{tr("Your haunt to explore.")}</em>
+              {gotchiverse ? <>{tr("Gotchiverse")}<br/><em>{tr("The Citaadel")}</em></> : <>{tr("Your city.")} <em>{tr("Your haunt to explore.")}</em></>}
             </h1>
-            <p className="signin-sub">{tr("Walk real streets, open chests and gather QGOLD from a shared treasury.")}</p>
+            <p className="signin-sub">{gotchiverse ? tr("Start in the Citaadel. Follow the market road to South Beach and sail beyond the equator.") : tr("Walk real streets, open chests and gather QGOLD from a shared treasury.")}</p>
             {error && (
               <p className="inline-error" role="alert">
                 {error}
@@ -109,7 +111,7 @@ export function Welcome({
                 minLength={2}
                 maxLength={24}
                 onChange={(e) => setName(e.target.value)}
-                onFocus={preloadGameMap}
+                onFocus={gotchiverse ? undefined : preloadGameMap}
                 autoComplete="nickname"
               />
               <button className="primary-button" type="submit" disabled={!!busy}>
