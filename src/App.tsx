@@ -134,6 +134,7 @@ import { nativeWorldView } from "./native-game-map";
 import type { NearbyExplorer } from "./types";
 import type { PublicLayer } from "./layer/Layer";
 import type { ActorView } from "./actor-types";
+import { actorPositionAt } from "./actor-position";
 import type { ActorFocusMatch } from "./GameMap";
 import type { NpcMapTask } from "./npc-client";
 import "./inventory.css";
@@ -1192,6 +1193,13 @@ export default function App() {
   const actorMissing = useRef(false);
   // Kinds to try next when the first choice is not out (the tour's monster step).
   const actorFallback = useRef<string[] | null>(null);
+  // Go on a far NPC or monster: the dashed route to where it is now, then the
+  // camera on it. Without today's segments there is nothing to route to.
+  function guideToActor(actor: ActorView) {
+    const at = actorPositionAt(actor.segments, Date.now()) ?? actor.arena ?? null;
+    if (at) navigateTo({ lat: at.lat, lng: at.lng, label: actor.name });
+    showActor({ actorId: actor.id });
+  }
   function showActor(match: ActorFocusMatch, missing = false) {
     actorMissing.current = missing;
     setOverview(false);
@@ -4870,7 +4878,7 @@ export default function App() {
                   onZone={(z, questId) => selectZone(z, questId)}
                   onActor={(actor, distanceM) => {
                     if (distanceM <= 35) setActorOpen(actor);
-                    else showActor({ actorId: actor.id });
+                    else guideToActor(actor);
                   }}
                   onPlace={(id) => { setPlaceOpenId(id); setTab("messages"); }}
                   onSpot={() => setTab("places")}
@@ -5880,10 +5888,10 @@ export default function App() {
             if (quest) startQuest(quest, { guideAnyway: true });
           }}
           onShow={() => {
-            const id = actorOpen.id;
+            const actor = actorOpen;
             setActorOpen(null);
             setTab("explore");
-            showActor({ actorId: id });
+            guideToActor(actor);
           }}
           onClose={() => setActorOpen(null)}
           keeperPanel={actorOpen.archetype === "keeper" && stakeProps ? <GameEconomy {...stakeProps} /> : undefined}
