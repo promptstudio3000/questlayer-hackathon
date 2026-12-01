@@ -139,11 +139,14 @@ export async function rewardTransport(
     }
     // Name the method and transaction: a contract panic alone (e.g. a wasm
     // trap) does not say which call failed.
-    assert(
-      !result.status?.Failure,
-      `The native worker transaction failed: ${method} ${result.transaction?.hash || result.transaction_outcome?.id || ""} ${JSON.stringify(result.status?.Failure).slice(0, 160)}`,
-      503,
-    );
+    // The message is built only on failure: JSON.stringify(undefined) has no
+    // .slice, and an eager template turned every successful send into an error.
+    if (result.status?.Failure)
+      assert(
+        false,
+        `The native worker transaction failed: ${method} ${result.transaction?.hash || result.transaction_outcome?.id || ""} ${String(JSON.stringify(result.status.Failure)).slice(0, 160)}`,
+        503,
+      );
     return result.transaction?.hash || result.transaction_outcome?.id;
   };
   // Remaining allowance of the function-call key (yocto string), for health.
