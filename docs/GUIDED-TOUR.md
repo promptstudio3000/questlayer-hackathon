@@ -7,8 +7,9 @@ World service turns it on with `TOUR_ENABLED=1`. Mainnet never runs it.
 
 ## What the explorer sees
 
-Pip, a small lantern spirit, sits in a card in the top-right corner of the map (below the zone chip on
-phones). It offers the tour once; after **Start the tour** each card shows:
+Pip, a small lantern spirit, waits in the top-right corner of the map. The first-steps objective is
+visible while the tour is folded. Select Pip to open the invitation or choose **Not now** to fold it
+again. After **Start the tour** each card shows:
 
 1. what just happened (for a few seconds after a step is done),
 2. the one thing to do next,

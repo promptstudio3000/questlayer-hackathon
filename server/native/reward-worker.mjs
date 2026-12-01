@@ -10,6 +10,7 @@ import {
   rewardMessage,
 } from "./reward-manifest.mjs";
 import { assertTestnetRpc } from "../identity/near.mjs";
+import { isRateLimited, rpcErrorText } from "../near-provider.mjs";
 import { NativeContractReader } from "./reader.mjs";
 import { VAULT_POOLS } from "./vaults.mjs";
 import { NETWORK } from "./network.mjs";
@@ -500,6 +501,56 @@ export async function runRewardWorker(
     ).run(owner);
   }
 }
+// A worker key without allowance, or an RPC that rate-limits us, does not
+// recover on the next 30 s tick. Retrying every tick only burns RPC quota
+// (and every failed send is retried by near-api-js across all endpoints), so
+// the worker pauses with exponential backoff and jitter instead.
+export function chainBackoffKind(error) {
+  const text = `${error?.name || ""} ${error?.type || ""} ${rpcErrorText(error)}`;
+  if (/NotEnoughAllowance|not enough allowance/i.test(text)) return "allowance";
+  if (isRateLimited(error) || /Exceeded \d+ providers/i.test(text)) return "rate-limit";
+  return null;
+}
+const BACKOFF = {
+  allowance: { firstMs: 5 * 60000, maxMs: 60 * 60000 },
+  "rate-limit": { firstMs: 30000, maxMs: 10 * 60000 },
+};
+export function chainBackoffMs(kind, failures, random = Math.random) {
+  const { firstMs, maxMs } = BACKOFF[kind];
+  const ms = Math.min(maxMs, firstMs * 2 ** Math.min(Math.max(failures - 1, 0), 10));
+  // Full window, jittered down to half, so two layers do not retry in step.
+  return Math.round(ms * (0.5 + random() / 2));
+}
+/** Wraps a worker transport so a backoff-worthy failure pauses every send. */
+export function pausingTransport(send, state, clock = Date.now, random = Math.random) {
+  const paused = async (method, args) => {
+    if (clock() < state.until) {
+      const error = new Error(
+        `${method}: worker paused after ${state.kind} until ${new Date(state.until).toISOString()}.`,
+      );
+      error.workerPaused = true;
+      throw error;
+    }
+    try {
+      const result = await send(method, args);
+      state.failures = 0;
+      state.kind = null;
+      return result;
+    } catch (error) {
+      const kind = chainBackoffKind(error);
+      if (kind) {
+        state.failures = state.kind === kind ? state.failures + 1 : 1;
+        state.kind = kind;
+        state.until = clock() + chainBackoffMs(kind, state.failures, random);
+        console.error(
+          `Native reward worker: ${kind}; pausing chain sends until ${new Date(state.until).toISOString()} (attempt ${state.failures}).`,
+        );
+      }
+      throw error;
+    }
+  };
+  return Object.assign(paused, send);
+}
 export function startRewardWorker(
   native,
   { keyPath, intervalMs = 30000, qgoldRate = null } = {},
@@ -509,6 +560,8 @@ export function startRewardWorker(
     send = null,
     allowanceAt = 0,
     timer;
+  // Shared with /api/health (nativeRewards.paused).
+  const pause = (native.workerPause = { kind: null, failures: 0, until: 0 });
   // Every 10 minutes: the key's remaining allowance goes to /api/health
   // (nativeRewards.allowance) and a warning to the journal while it is low.
   async function checkAllowance(send) {
@@ -528,15 +581,28 @@ export function startRewardWorker(
   }
   async function tick() {
     if (stopped || running) return;
+    // Paused for allowance: a refreshed key (scripts/refresh-reward-worker-key.mjs)
+    // resumes the worker at the next allowance check instead of the full backoff.
+    if (Date.now() < pause.until) {
+      if (pause.kind !== "allowance" || !send?.allowance) return;
+      const before = native.workerAllowance?.yocto ?? null;
+      await checkAllowance(send);
+      const after = native.workerAllowance?.yocto ?? null;
+      if (after === null || before === null || BigInt(after) <= BigInt(before)) return;
+      pause.until = 0;
+    }
     const startedAt = Date.now();
     running = (async () => {
       let enteredWorker = false;
       try {
-        send ||= await rewardTransport(
-          native.provider,
-          native.contractId,
-          keyPath,
-          native.config.codeHash,
+        send ||= pausingTransport(
+          await rewardTransport(
+            native.provider,
+            native.contractId,
+            keyPath,
+            native.config.codeHash,
+          ),
+          pause,
         );
         enteredWorker = true;
         await checkAllowance(send);

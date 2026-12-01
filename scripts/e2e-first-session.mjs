@@ -112,6 +112,7 @@ async function startServer() {
       HOST: "127.0.0.1",
       APP_ORIGIN: url,
       DATABASE_PATH: join(dir, "e2e.sqlite"),
+      TOUR_ENABLED: "1",
       DISABLE_RELAYER: "1",
       DISABLE_NATIVE_ATTESTATIONS: "1",
       NEAR_RPC_URL: "http://127.0.0.1:9",
@@ -135,6 +136,7 @@ async function startServer() {
   }
   return {
     url,
+    tourFixture: true,
     stop() {
       child.kill("SIGTERM");
       rmSync(dir, { recursive: true, force: true });
@@ -454,6 +456,34 @@ async function runDevice(name, server) {
     if (await page.locator(".first-session-hint").isVisible())
       assert.match(await page.locator(".first-session-hint").innerText(), /Use the pad|sparkling find/);
     else assert.match(await page.locator(".nearby-open").innerText(), /Open /);
+    if (server.tourFixture) {
+      const pip = page.locator(".tour-helper .tour-avatar");
+      await pip.waitFor();
+      assert.equal(await pip.getAttribute("aria-expanded"), "false", "Pip keeps the first objective visible");
+      assert.equal(await page.getByRole("button", { name: "Start the tour", exact: true }).count(), 0);
+      if (name === "phone-390") {
+        const original = page.viewportSize();
+        for (const [label, width, height] of [
+          ["360", 360, 780], ["390", 390, 844], ["landscape", 844, 390], ["desktop", 1440, 900],
+        ]) {
+          await page.setViewportSize({ width, height });
+          const box = await pip.boundingBox();
+          assert.ok(box && box.width >= 48 && box.height >= 48
+            && box.x >= 0 && box.x + box.width <= width && box.y + box.height <= height, label);
+          await capture(page, `pip-folded-${label}`);
+        }
+        await page.setViewportSize(original);
+      }
+      await pip.press("Enter");
+      assert.equal(await pip.getAttribute("aria-expanded"), "true");
+      const start = await page.getByRole("button", { name: "Start the tour", exact: true }).boundingBox();
+      assert.ok(start && start.height >= 48, "tour start has a 48px target");
+      await capture(page, "pip-invitation");
+      await page.getByRole("button", { name: "Not now", exact: true }).click();
+      assert.equal(await pip.getAttribute("aria-expanded"), "false");
+      assert.ok(await pip.evaluate((button) => button === document.activeElement), "focus returns to Pip");
+      await waitForStep(page, STEP_TITLES.find);
+    }
     await capture(page, "coach-nearest-find");
     await assertNoChainWords(page, "find step");
     await scan(page, "map-coach");

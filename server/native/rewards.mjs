@@ -624,6 +624,15 @@ export class NativeRewards extends NativeContractReader {
             low: this.workerAllowance.low,
           }
         : null,
+      // Chain sends back off after an exhausted allowance or a rate limit.
+      paused:
+        this.workerPause && this.workerPause.until > this.clock()
+          ? {
+              reason: this.workerPause.kind,
+              until: this.workerPause.until,
+              attempts: this.workerPause.failures,
+            }
+          : null,
     };
   }
 }
