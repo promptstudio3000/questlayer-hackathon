@@ -317,7 +317,31 @@ export function publicationArgs(m) {
 }
 // The durable body is the publication intent. A retry must never re-price it
 // from newer funds, a changed CityPack or a replacement worker's defaults.
+// Verified manifests by day id. The reward worker, distribution audit and
+// yield backing re-read every stored day each tick; a body that has not
+// changed is parsed and hashed once. Cached manifests are frozen, so a caller
+// cannot change what the next caller reads.
+const verifiedManifests = new Map();
+const MAX_VERIFIED_MANIFESTS = 512;
+function deepFreeze(value) {
+  if (value && typeof value === "object" && !Object.isFrozen(value)) {
+    Object.freeze(value);
+    for (const v of Object.values(value)) deepFreeze(v);
+  }
+  return value;
+}
 export function storedNativeManifest(row) {
+  const known = verifiedManifests.get(row.id);
+  if (known && known.body === row.body && known.hash === row.hash && known.day === row.day)
+    return known.manifest;
+  const manifest = verifyStoredManifest(row);
+  verifiedManifests.delete(row.id);
+  verifiedManifests.set(row.id, { body: row.body, hash: row.hash, day: row.day, manifest: deepFreeze(manifest) });
+  if (verifiedManifests.size > MAX_VERIFIED_MANIFESTS)
+    verifiedManifests.delete(verifiedManifests.keys().next().value);
+  return manifest;
+}
+function verifyStoredManifest(row) {
   const manifest = JSON.parse(row.body),
     { hash: stored, ...body } = manifest;
   assert(

@@ -61,6 +61,8 @@ export function rpcCacheSettings(env = process.env) {
     concurrency: numberSetting(env.NEAR_RPC_CONCURRENCY, 6),
     // After a 429 every read waits this long before the next upstream call.
     cooldownMs: numberSetting(env.NEAR_RPC_COOLDOWN_MS, 1500),
+    // Upper bound of the doubling pause after consecutive 429s.
+    maxCooldownMs: numberSetting(env.NEAR_RPC_MAX_COOLDOWN_MS, 60_000),
   };
 }
 
@@ -85,6 +87,7 @@ export function cachedNearProvider(provider, options = {}) {
     tokens = s.burst || 1,
     refilledAt = now(),
     pausedUntil = 0,
+    limitedInRow = 0,
     timer = null;
   const stats = { upstream: 0, hits: 0, merged: 0, stale: 0, rateLimited: 0, errors: 0 };
 
@@ -118,10 +121,20 @@ export function cachedNearProvider(provider, options = {}) {
       stats.upstream += 1;
       Promise.resolve()
         .then(job.run)
-        .then(job.resolve, (error) => {
+        .then((value) => {
+          limitedInRow = 0;
+          job.resolve(value);
+        }, (error) => {
           if (isRateLimited(error)) {
             stats.rateLimited += 1;
-            pausedUntil = Math.max(pausedUntil, now() + s.cooldownMs);
+            // Consecutive 429s double the pause (capped), with jitter on top
+            // so the two layers sharing an IP do not retry in step.
+            limitedInRow += 1;
+            const ms = Math.min(
+              s.maxCooldownMs,
+              s.cooldownMs * 2 ** Math.min(limitedInRow - 1, 10),
+            );
+            pausedUntil = Math.max(pausedUntil, now() + Math.round(ms * (1 + (s.random || Math.random)() / 2)));
           }
           job.reject(error);
         })
