@@ -509,11 +509,16 @@ export function chainBackoffKind(error) {
   const text = `${error?.name || ""} ${error?.type || ""} ${rpcErrorText(error)}`;
   if (/NotEnoughAllowance|not enough allowance/i.test(text)) return "allowance";
   if (isRateLimited(error) || /Exceeded \d+ providers/i.test(text)) return "rate-limit";
+  // A transaction that reached the chain and failed still burns its prepaid
+  // gas from the key's allowance (0.01 NEAR per 100 Tgas). Retried every
+  // tick, a failing publish_day emptied an 8 NEAR key in under a day.
+  if (/worker transaction failed|ExecutionError|WebAssembly trap|Smart contract panicked/i.test(text)) return "failed";
   return null;
 }
 const BACKOFF = {
   allowance: { firstMs: 5 * 60000, maxMs: 60 * 60000 },
   "rate-limit": { firstMs: 30000, maxMs: 10 * 60000 },
+  failed: { firstMs: 2 * 60000, maxMs: 30 * 60000 },
 };
 export function chainBackoffMs(kind, failures, random = Math.random) {
   const { firstMs, maxMs } = BACKOFF[kind];

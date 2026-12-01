@@ -18,7 +18,8 @@
 //
 // --key-file is a full-access key of --account (for accounts the deploy made,
 // the operator key). --public-key picks the worker key when the account has more
-// than one function-call key. --min-near (default 2) skips a key that already
+// than one function-call key; with --any-methods it names a service key of the
+// contract that is not a reward worker (creators publisher). --min-near (default 2) skips a key that already
 // has at least that much left, so a rerun does nothing.
 import { readFileSync, statSync } from "node:fs";
 import assert from "node:assert/strict";
@@ -58,9 +59,13 @@ assert.ok(
   keys.some((k) => k.public_key === signerPublic && k.access_key.permission === "FullAccess"),
   `${keyFile} is not a full-access key of ${accountId}.`,
 );
+// --any-methods refreshes another service key on its own contract (for example
+// the creators publisher), named explicitly by --public-key.
+const anyMethods = process.argv.includes("--any-methods");
+assert.ok(!anyMethods || only, "--any-methods needs --public-key.");
 const workers = keys.filter((k) => {
   const p = k.access_key.permission?.FunctionCall;
-  return p && p.receiver_id === accountId && allowedWorkerMethods(p.method_names) && (!only || k.public_key === only);
+  return p && p.receiver_id === accountId && (anyMethods || allowedWorkerMethods(p.method_names)) && (!only || k.public_key === only);
 });
 assert.equal(workers.length, 1, `Expected exactly one reward worker key on ${accountId}, found ${workers.length}; pass --public-key.`);
 const worker = workers[0];

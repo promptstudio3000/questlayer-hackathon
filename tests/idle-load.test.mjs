@@ -40,7 +40,10 @@ test("an exhausted key or a rate limit pauses worker sends with growing, jittere
 
   assert.equal(chainBackoffKind(new Error("Rate limit exceeded, retry after 1 seconds")), "rate-limit");
   assert.equal(chainBackoffKind(new Error("publish_day: Exceeded 3 providers to execute request")), "rate-limit");
-  assert.equal(chainBackoffKind(new Error("Smart contract panicked")), null);
+  assert.equal(chainBackoffKind(new Error("The native worker transaction failed: publish_day abc {\"ActionError\":{}}")), "failed");
+  assert.equal(chainBackoffKind(new Error("WebAssembly trap: An `unreachable` opcode was executed.")), "failed");
+  assert.equal(chainBackoffKind(new Error("Day exists")), null);
+  assert.equal(chainBackoffMs("failed", 20, () => 1), 30 * 60000);
   assert.equal(chainBackoffMs("rate-limit", 1, () => 0), 15000);
   assert.equal(chainBackoffMs("rate-limit", 20, () => 1), 10 * 60000);
   assert.equal(chainBackoffMs("allowance", 20, () => 1), 60 * 60000);
