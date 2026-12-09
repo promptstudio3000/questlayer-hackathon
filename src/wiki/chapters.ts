@@ -697,6 +697,7 @@ export const CHAPTERS: Chapter[] = [
     blocks: [
       { h: "First expedition" },
       { list: [
+        "Where it opens: the plain address starts on the map, Test Layer by default, and GotchiGO stays one pick away in the world menu. The Gotchiverse (MetaLayer) is its own row in the same menu; the address /?gotchiverse opens straight into the Citaadel and shows the Gotchiverse welcome. Switching never removes a layer: all three run side by side on the same server.",
         "Enter from the world picker when the testnet host enables MetaLayer. Start on the public square. Everyone can build on its green areas; the central altar, crossings and walking floor stay protected.",
         "Meet Keeper Nera beside the arrival path. Tap her or open the nearby action to accept the first expedition. Community also opens the board. Follow the cyan beam into Crystal Hollow and dig ten natural diamond blocks with a click or tap. The server checks mining duration, reach, exposed sight line and exclusive extraction. Decorative crystals do not count as ore.",
         "The same resource block disappears for everyone. Natural diamonds renew after fifteen minutes, while dug stone corridors stay open. The backpack shows confirmed resources. Completion is saved once and survives reconnecting.",

@@ -3,7 +3,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { SYNTHETIC_ROW, buildSyntheticRelease } from "./fixtures/auto-city-fixture.mjs";
-import { demoCityFromSearch, demoCityUrl } from "../src/demo-city.ts";
+import { demoCityFromSearch, demoCityUrl, gotchiverseEntry } from "../src/demo-city.ts";
 import { demoCityKey, findDemoCity } from "../server/spatial/demo-city.mjs";
 
 const { dir } = await buildSyntheticRelease({});
@@ -66,4 +66,12 @@ test("an arena world can open in another city; without one it stays the default 
   const plzen = await ensureWorld(db, brno, true, now);
   assert.equal(plzen.cityId, "plzen");
   assert.match(plzen.id, /^demo:arena-city-plzen:/);
+});
+
+test("?gotchiverse opens the Gotchiverse and is never a city name", () => {
+  assert.equal(gotchiverseEntry("?gotchiverse"), true);
+  assert.equal(gotchiverseEntry("?lang=cs&gotchiverse"), true);
+  assert.equal(gotchiverseEntry(""), false);
+  assert.equal(gotchiverseEntry("?newyork"), false);
+  assert.equal(demoCityFromSearch("?gotchiverse"), "");
 });

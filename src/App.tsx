@@ -300,7 +300,7 @@ import { headingTo, metersBetween } from "./map-motion.ts";
 import { TEST_LAYER, locationPermission, rememberMode, shouldStartWithGps } from "./play-here";
 import { advanceGpsFacing, initialGpsFacing } from "./gps-facing";
 import { useDemoWalk } from "./useDemoWalk";
-import { demoCityFromSearch, demoCityUrl, type DemoCity } from "./demo-city";
+import { demoCityFromSearch, demoCityUrl, gotchiverseEntry, type DemoCity } from "./demo-city";
 import { DemoControls } from "./DemoControls";
 import type { MapAction } from "./MapActions";
 import { useHudCard } from "./useHudCard";
@@ -469,7 +469,7 @@ export default function App() {
         try {
           localStorage.removeItem(key);
           if (/[?&]world=1/.test(location.search)) { sessionStorage.setItem(key, "1"); history.replaceState(null, "", location.pathname + location.hash); }
-          else if (g?.defaultTest && g.testLayerUrl && !sessionStorage.getItem(key)) location.replace(g.testLayerUrl);
+          else if (g?.defaultTest && g.testLayerUrl && !sessionStorage.getItem(key)) location.replace(g.testLayerUrl + (gotchiverseEntry() ? "?gotchiverse" : ""));
         } catch {}
         // GotchiGO has no demo: a demo pick remembered from older builds starts GPS instead.
         if (g?.gpsOnly) rememberMode("gps");
@@ -899,7 +899,9 @@ export default function App() {
   const returnToLayer = useRef(false);
   const localArrival = useRef<string | null>(null);
   useEffect(() => {
-    if (!player || !virtualLayer?.localGotchiverse || localArrival.current === player.id) return;
+    // Only the /?gotchiverse address opens straight into the Gotchiverse;
+    // the main address keeps starting on the map (Test Layer or GotchiGO).
+    if (!player || !virtualLayer?.localGotchiverse || !gotchiverseEntry() || localArrival.current === player.id) return;
     localArrival.current = player.id;
     setTab("layer");
     setSheetExpanded(false);
@@ -5813,7 +5815,7 @@ export default function App() {
       )}
       {loaded && !player && !meUnreachable && (
         <Welcome
-          gotchiverse={virtualLayer?.localGotchiverse}
+          gotchiverse={!!virtualLayer?.localGotchiverse && gotchiverseEntry()}
           error={toast?.error ? toast.text : undefined}
           onNear={(name) => connectNear({ signIn: true, name })}
           onEthereum={(name) => connectEthereum({ signIn: true, name })}
