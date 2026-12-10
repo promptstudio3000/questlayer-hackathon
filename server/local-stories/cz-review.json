@@ -1,0 +1,48 @@
+{
+ "release": "cz-a3da2ed3",
+ "review": [
+  {
+   "sourceId": "osm:n11739905500",
+   "name": "Reitenbergerův pramen",
+   "reasons": [
+    "unsourced-number:cs",
+    "unsourced-number:en",
+    "missing-local-text"
+   ]
+  },
+  {
+   "sourceId": "osm:n12959433733",
+   "name": "Zahrada 5 elementů",
+   "reasons": [
+    "unsourced-number:cs",
+    "unsourced-number:en",
+    "missing-local-text"
+   ]
+  },
+  {
+   "sourceId": "osm:n7606644257",
+   "name": "Letecké muzeum Točná",
+   "reasons": [
+    "unsourced-number:cs",
+    "unsourced-number:en",
+    "missing-local-text"
+   ]
+  },
+  {
+   "sourceId": "osm:n9031673144",
+   "name": "NS Srní - způsoby pěstování lesa: Stanoviště 1.",
+   "reasons": [
+    "unsourced-number:cs",
+    "unsourced-number:en",
+    "missing-local-text"
+   ]
+  },
+  {
+   "sourceId": "osm:w422171458",
+   "name": "rozhledna Semenec",
+   "reasons": [
+    "fact-not-in-evidence"
+   ]
+  }
+ ]
+}
