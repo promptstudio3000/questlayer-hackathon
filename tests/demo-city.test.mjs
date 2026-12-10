@@ -47,6 +47,8 @@ test("names match ignoring case, spaces, dashes and diacritics", () => {
   assert.equal(findDemoCity("zurich", { auto }).id, "zurich");
   assert.deepEqual(findDemoCity("zurich", { auto }).center, { lat: 47.37, lng: 8.54 });
   assert.equal(findDemoCity("atlantis", { auto }), null);
+  // Local names reach cities the index keeps in English.
+  assert.equal(findDemoCity("pilsen", { live: cityPack.LIVE_CITIES, auto }).id, "plzen");
   assert.equal(findDemoCity("", { auto }), null);
   // A reviewed city wins over an auto city of the same name.
   assert.equal(findDemoCity("plzen", { live: cityPack.LIVE_CITIES, auto }).id, "plzen");

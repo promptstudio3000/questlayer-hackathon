@@ -419,9 +419,12 @@ export function tier3PoiIndex(quests) {
 export function isStreetWorld(manifest) {
   return !!manifest && !manifest.cityId && !manifest.arena && typeof manifest.region === "string" && !manifest.region.startsWith("city-");
 }
-/** Auto cities (W5, unreviewed map data): POI quests per H3 cell inside the city. */
+/**
+ * Auto cities (W5, unreviewed map data): POI quests per H3 cell inside the
+ * city, in the GPS world and in the Test Layer's city demo ("/?brno") alike.
+ */
 export function isAutoCityWorld(manifest) {
-  return !!manifest && !manifest.arena && !!manifest.cityId && manifest.cityStatus === "auto";
+  return !!manifest && !!manifest.cityId && manifest.cityStatus === "auto";
 }
 /**
  * Reviewed cities (Plzeň), GPS world and city demo alike, keep their own

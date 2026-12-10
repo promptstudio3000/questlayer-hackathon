@@ -29,6 +29,11 @@ towns, the demo cities abroad and the capitals), ignoring case, spaces, dashes a
 wins, then the bigger auto city. An unknown name quietly keeps Plzeň. The address keeps the name, so a reload
 stays in that city, and the Demo switch returns there after Use GPS.
 
+10 Dec 2026: local names reach cities the index keeps in English (`/?praha` = Prague, `/?pilsen`, `/?wien`,
+`/?roma`, ...; list in `server/spatial/demo-city.mjs`). The demo in an auto city now gets POI quests and local
+stories per H3 cell like the GPS world (before only the city's own practice zones showed there); walk the pad
+into another cell to fill it.
+
 - Client: `src/demo-city.ts` reads the name (a value-less key other than `tester`, or `city=`), asks
   `GET /api/demo-city?q=` and sends `city: <id>` with the arena `POST /api/world`.
 - Server: `server/spatial/demo-city.mjs` finds the city; `ensureWorld(..., { arenaCity })` builds that city's

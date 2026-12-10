@@ -96,6 +96,18 @@ test("a second cell of the same auto city gets its own set", { skip: !cellB && "
   db.close();
 });
 
+test("the Test Layer's demo in an auto city gets POI quests too", async () => {
+  const db = openDatabase(":memory:");
+  const poiSource = staticPoiSource(POIS);
+  const demo = await ensureWorld(db, brno, true, now, {
+    poiSource,
+    arenaCity: cityPack.playableCityById("brno"),
+  });
+  assert.ok(demo.arena && demo.cityStatus === "auto");
+  assert.ok(demo.zones.some((z) => z.source === "poi"));
+  db.close();
+});
+
 test("reviewed Plzeň adds POI quests per cell next to its own zones", async () => {
   const db = openDatabase(":memory:");
   const cell = latLngToCell(cityPack.PLZEN.center.lat, cityPack.PLZEN.center.lng, 7);

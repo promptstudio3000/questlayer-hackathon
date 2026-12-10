@@ -20,8 +20,24 @@ export function demoCityKey(text) {
  * auto: auto city index entries ({ id, name, center, population }). Reviewed
  * cities win; between auto cities the bigger one wins (Paris, not a namesake).
  */
+// Local names of cities the index keeps under their English name.
+const ALIASES = {
+  praha: "prague",
+  pilsen: "plzen",
+  wien: "vienna",
+  warszawa: "warsaw",
+  roma: "rome",
+  lisboa: "lisbon",
+  kobenhavn: "copenhagen",
+  bruxelles: "brussels",
+  brussel: "brussels",
+  munchen: "munich",
+  moskva: "moscow",
+};
+
 export function findDemoCity(query, { live = [], auto = [] } = {}) {
-  const key = demoCityKey(query);
+  const typed = demoCityKey(query),
+    key = ALIASES[typed] || typed;
   if (key.length < 2) return null;
   const hit = (c) => demoCityKey(c.id) === key || demoCityKey(c.name) === key;
   const reviewed = live.find((c) => c?.center && hit(c));

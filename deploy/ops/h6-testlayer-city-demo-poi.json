@@ -1,0 +1,6 @@
+{
+  "id": "h6-testlayer-city-demo-poi",
+  "deployTarget": "testlayer",
+  "installKeys": [],
+  "note": "Test Layer at the same release: POI quests + local stories in the city demo of auto cities, /?praha alias."
+}
