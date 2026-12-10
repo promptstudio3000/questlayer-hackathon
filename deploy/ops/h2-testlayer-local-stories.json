@@ -1,0 +1,6 @@
+{
+  "id": "h2-testlayer-local-stories",
+  "deployTarget": "testlayer",
+  "installKeys": [],
+  "note": "Test Layer at the World release with local stories (720 CZ + 125 ES place quests)."
+}
