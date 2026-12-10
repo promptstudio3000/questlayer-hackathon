@@ -39,6 +39,7 @@ export const MAX_POI_CHESTS_PER_CELL = 1;
 export const MIN_POI_GAP_M = 250;
 export const POI_ROTATION_DAYS = 3; // 72 h
 export const HUNT_STOPS = 3;
+export const MAX_STORIES_PER_CELL = 3;
 export const POI_TARGET_RADIUS_M = 40;
 export const POI_XP = Object.freeze({ visit: 40, hunt: 90, chest: 60, clue: CLUE_XP.correct });
 const MAX_CELL_POIS = 2000;
@@ -320,7 +321,7 @@ export function planCellPoiQuests({
       return { ...p, fresh: !recent.has(p.id), key: unit(seed, p.id) ** (1 / weight) };
     })
     // Story places (server/local-stories.mjs) come first among fresh places.
-    .sort((a, b) => b.fresh - a.fresh || !!b.story - !!a.story || b.key - a.key || (a.id < b.id ? -1 : 1));
+    .sort((a, b) => b.fresh - a.fresh || (b.story || 0) - (a.story || 0) || b.key - a.key || (a.id < b.id ? -1 : 1));
   // `avoid`: targets already on the map (an auto city's own zones) keep the gap too.
   const picked = avoid.filter((p) => Number.isFinite(p?.lat) && Number.isFinite(p?.lng));
   const used = new Set();
@@ -349,9 +350,13 @@ export function planCellPoiQuests({
     }
     quests.push({ template: "poi-category-hunt", category, pois: stops });
   }
+  let stories = 0;
   for (const p of ranked) {
     if (quests.length >= MAX_POI_QUESTS_PER_CELL) break;
     if (used.has(p.id) || !spaced(p)) continue;
+    // Stories leave room for other kinds of places (a cell full of wayside crosses reads poorly).
+    if (p.story && stories >= MAX_STORIES_PER_CELL) continue;
+    if (p.story) stories++;
     picked.push(p);
     used.add(p.id);
     quests.push({ template: p.story ? LOCAL_STORY_TEMPLATE : "poi-visit", category: p.category, pois: [p] });

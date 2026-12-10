@@ -1,4 +1,649 @@
 {
- "release": "es-ce74e2e8",
- "review": []
+ "release": "es-02a79f17",
+ "review": [
+  {
+   "sourceId": "osm:n10653198888",
+   "name": "Julián Besteiro",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n11491986727",
+   "name": "José de Espronceda",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n12872733026",
+   "name": "Iglesia Parroquial de Santiago",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n12872733027",
+   "name": "Batalla de Lepanto",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n12879372028",
+   "name": "José Zorrilla y Moral",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n13078243250",
+   "name": "Berruguete",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n13078243251",
+   "name": "Velázquez",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n13094937080",
+   "name": "Vasco Núñez de Balboa",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n13456020801",
+   "name": "Santa Bárbara",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n14185149545",
+   "name": "Lucas Aguirre",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n14253425556",
+   "name": "Plaça de la Vila",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n1443235061",
+   "name": "Monumento a Camilo José Cela",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n1472888246",
+   "name": "Font del Lleó",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n167301842",
+   "name": "Monumento a Claudio Moyano",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n2601286032",
+   "name": "Jaime I El Conquistador, Rey de Aragón",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n2671594325",
+   "name": "Estatua de Emilio Castelar",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n2671594358",
+   "name": "Estatua del Marqués del Duero",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n3135976516",
+   "name": "Monumento a José Martí",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n3391402711",
+   "name": "Pablo Sorozábal",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n3501291711",
+   "name": "Monumento a Sor Juana Inés de la Cruz",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n3746095687",
+   "name": "Antonio Machado",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n3771908450",
+   "name": "Monumento a Pío Baroja",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n3888952211",
+   "name": "Puerta de la Ilustración",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n4215714604",
+   "name": "José Cubero \"Yiyo\"",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n4237264570",
+   "name": "Manuel Alonso Martínez",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n4497804813",
+   "name": "Tras Julia",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n4556079408",
+   "name": "Al Siglo XXI",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n4614672071",
+   "name": "Leonardo Torres Quevedo",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n4736511924",
+   "name": "Jean Jacques Rousseau",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n4748857060",
+   "name": "Jaime Balmes",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n4749165614",
+   "name": "Arturo Duperier Vallesa",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n4749205339",
+   "name": "Alejandro Busuioceanu",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n4749209318",
+   "name": "Alfonso R. Castelao",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n4749288985",
+   "name": "Antigua pasteleria del Pozo",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n4749321060",
+   "name": "Antonio Machado",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n4758257145",
+   "name": "Miguel Moya",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n5028298246",
+   "name": "Imprenta Juan de la Cuesta",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n5028298247",
+   "name": "Imprenta Juan de la Cuesta",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n5324193582",
+   "name": "Rosalía de Castro",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n5383807258",
+   "name": "Juan Pablo II",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n5413364795",
+   "name": "Monument a la Mare",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n56179859",
+   "name": "Monumento a José Calvo Sotelo",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n5996125776",
+   "name": "Vicente Aleixandre",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n6432159130",
+   "name": "Gustavo Adolfo Bécquer",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n6895324291",
+   "name": "Princesa de Yaiza",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n6895353519",
+   "name": "Joaquín Costa",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n7126072956",
+   "name": "Miguel de Cervantes",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n7132247162",
+   "name": "Monumento al Maestro Quiroga",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n7140424206",
+   "name": "Monumento a Miguel Antonio Caro",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n7530023218",
+   "name": "El Madroño",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n8687901969",
+   "name": "Estatua de León Felipe",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n9054511980",
+   "name": "Luis Vives",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n9054511984",
+   "name": "San Isidoro",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n9054512003",
+   "name": "Cervantes",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n9054521318",
+   "name": "Nebrija",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n9054521343",
+   "name": "Lope de Vega",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n9066413375",
+   "name": "Monumento al Mariscal Francisco Solano López",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n9077087045",
+   "name": "El lector",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n926172331",
+   "name": "Monumento a José de San Martín",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n9262368382",
+   "name": "Vecino curioso",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n957056338",
+   "name": "Cabo Luis Noval",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n9988544396",
+   "name": "Clara Campoamor",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:r6345116",
+   "name": "Fuente de Cibeles",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:w1221362062",
+   "name": "Fuente de la Alcachofa",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:w1221366184",
+   "name": "Carlos III",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:w1301942203",
+   "name": "Can Maybé",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:w1341580052",
+   "name": "Diosa Hera",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:w167404725",
+   "name": "Torre de la Manresana",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:w177231726",
+   "name": "Ca l'Orfila",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:w193326003",
+   "name": "Puerta de San Vicente",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:w230016509",
+   "name": "Plaza de la Constitución de El Almendro",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:w23594997",
+   "name": "Estanque del Palacio de Cristal",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:w254145873",
+   "name": "Casa de la Panadería",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:w309764890",
+   "name": "Puente del Álamo Negro",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:w372606356",
+   "name": "Casa de las Cinco Torres",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:w397419577",
+   "name": "Torre de Calaburras",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:w400290510",
+   "name": "Plaza de la Unión Cárcavas-San Antonio",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:w405304975",
+   "name": "Plaza de España",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:w407520398",
+   "name": "Plaza de la Constitución",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:w529956361",
+   "name": "Plaça de la Vila",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:w544205213",
+   "name": "Can Coll",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:w549456545",
+   "name": "Fuente de las Moreras",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:w557832122",
+   "name": "Parc dels Castanyers",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:w558470669",
+   "name": "Estatua de la Paloma",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:w568324257",
+   "name": "Andrés Segovia",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:w575490861",
+   "name": "Los portadores de la antorcha",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:w577857243",
+   "name": "General Martínez Campos",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:w578225232",
+   "name": "Órgano",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:w578225235",
+   "name": "Lugar de Encuentros VI",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:w578225238",
+   "name": "Castilla",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:w722360391",
+   "name": "Monumento a Alfonso XII",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:w927828775",
+   "name": "Estanque Guillermo Pingarrón",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  }
+ ]
 }

@@ -1,6 +1,216 @@
 {
- "release": "cz-249e9bbb",
+ "release": "cz-08278a03",
  "review": [
+  {
+   "sourceId": "osm:n10015597193",
+   "name": "Kormidlo / Globus",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n10020828895",
+   "name": "Orthocerový lůmek. geologická minulost",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n10038641479",
+   "name": "Knížecí pláně - století péče o krajinu",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n10041433959",
+   "name": "Rozhledna Řetězovka",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n10175782592",
+   "name": "Stará sklářská škola",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n10289468984",
+   "name": "Ryba",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n10313542655",
+   "name": "Hlava",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n10560240413",
+   "name": "Svatý Jan pod Skalou",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n10561636973",
+   "name": "Lesní bratrstvo",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n10565007287",
+   "name": "Přírodní památník Lidické stromy",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n10582708428",
+   "name": "Vrch Třešňovka",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n10685741624",
+   "name": "Hrachovina",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n10699154490",
+   "name": "Dudlíkovník",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n1071446384",
+   "name": "Hamerský potok",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n10736596439",
+   "name": "Hornická NS - 4",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n10810672992",
+   "name": "Hostince, hasiči a sport",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n10810736449",
+   "name": "Divadlo a spolky",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n10834175378",
+   "name": "Svatý Jan nad Malší",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n10907480595",
+   "name": "Toulky kolem Březiny - Vápenictví v Březině",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n11118337595",
+   "name": "Lázeňský hájek a ve starých pohlednicích",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n11250471409",
+   "name": "Naučná stezka Kralický Sněžník",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n11518949726",
+   "name": "Botanik František Maloch",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n11534910862",
+   "name": "Poupě",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n11539370816",
+   "name": "Římané byli zde...",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n11599180331",
+   "name": "socha sv. Jana Nepomuckého",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n11645148480",
+   "name": "O vzniku Veselé, historie veselského mostu",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n11672971996",
+   "name": "Rádiová stezka 3",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n11673049631",
+   "name": "Discgolfové hřiště Praha-Čakovice",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n11688612757",
+   "name": "Mineralogická naučná stezka - Granátová skála",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n11717379031",
+   "name": "Život u rybníka",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
   {
    "sourceId": "osm:n11739905500",
    "name": "Reitenbergerův pramen",
@@ -8,6 +218,301 @@
     "unsourced-number:cs",
     "unsourced-number:en",
     "missing-local-text"
+   ],
+   "fallback": "fact"
+  },
+  {
+   "sourceId": "osm:n11750572207",
+   "name": "Starý dvůr v Netlukách",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n11752648443",
+   "name": "Vyhlídka Karla Löwa",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n11762045099",
+   "name": "Brána Špička",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n11773796040",
+   "name": "Nouzová kolonie Písečník - příroda a artefakty",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n11818309781",
+   "name": "Bunkry na území Waltrovky",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n11959692039",
+   "name": "Alej Česko-turecké spolupráce",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n1200250404",
+   "name": "Franz Kafka",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n12007182912",
+   "name": "Hurvínek s pařezem",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n12014815225",
+   "name": "Kaple Nejsvětější Trojice",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n12041279071",
+   "name": "Vila Františka Trmala",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n12061022471",
+   "name": "Rybník Vokovický",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n12105980105",
+   "name": "Lodní telefon",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n12120901520",
+   "name": "Discgolf Štěrboholy",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n12121075161",
+   "name": "DiscGolfPark Chodov",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n12128565252",
+   "name": "Keramické sedačky a stůl",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n12158453669",
+   "name": "Dějiny Lesné",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n12162338642",
+   "name": "Hrázský rybník",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n12277190543",
+   "name": "Elektřina nejen pro zámeček",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n12293754435",
+   "name": "Místní dřeviny",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n12323331673",
+   "name": "NS Toulky Starým Zbirohem - Frantíškov",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n12326910618",
+   "name": "Park Martinská stěna - 6 - uprostřed stromů",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n12334392512",
+   "name": "Stromové bludiště",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n12346107641",
+   "name": "Sluneční Lázně",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n12351553907",
+   "name": "NS Lesní panorama",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n12417555712",
+   "name": "Vesnice z mladší doby bronzové, doby římské a raného středověku",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n12422466957",
+   "name": "Pomník bývalé zahrádkářské kolonii Na Slatinách",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n12474393511",
+   "name": "Rochusberg",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n12531568200",
+   "name": "boží muka",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n12536747592",
+   "name": "Z historie tramvajové dopravy do Hrabové",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n12548721803",
+   "name": "kříž",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n12600707044",
+   "name": "Fakultní Thomayerova nemocnice",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n12623630577",
+   "name": "Janovský mokřad",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n12632646046",
+   "name": "Zvířecí pexeso",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n12633762328",
+   "name": "Svoboda",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n12658286172",
+   "name": "PP Sedlecké skály",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n12662917106",
+   "name": "Revitalizace krajinné zeleně a ovocného sadu Horka",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n12696058704",
+   "name": "kříž",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n12702755492",
+   "name": "Přírodní rezervace Rohová",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n12734112549",
+   "name": "Historie těžby jílovců",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n1280602770",
+   "name": "Prosička",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n12836443003",
+   "name": "Odvaha",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n12841451854",
+   "name": "Vápenka",
+   "reasons": [
+    "no-usable-source-sentence"
    ]
   },
   {
@@ -17,6 +522,994 @@
     "unsourced-number:cs",
     "unsourced-number:en",
     "missing-local-text"
+   ],
+   "fallback": "fact"
+  },
+  {
+   "sourceId": "osm:n13042990171",
+   "name": "Revitalizace Sobínského potoka v Sobíně",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n13050147137",
+   "name": "V hrobech",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n13057017417",
+   "name": "Park Generála Lázaro Cárdenase",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n13082547986",
+   "name": "Zaniklá osada Dašovice",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n13100495118",
+   "name": "Pláně Věžovatá - Boj o českou školu",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n1322690413",
+   "name": "Vokovická třešňovka",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n13357747169",
+   "name": "Vápenka",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n13470617711",
+   "name": "kamenný kříž",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n13470618463",
+   "name": "kamenný kříž",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n13470618518",
+   "name": "kamenný kříž",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n13470619344",
+   "name": "kříž",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n13470620068",
+   "name": "kříž",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n13470620413",
+   "name": "kříž",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n13470622819",
+   "name": "kříž",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n13470623029",
+   "name": "kříž",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n13470624910",
+   "name": "kamenný kříž",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n13470625971",
+   "name": "kříž",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n13470626004",
+   "name": "kříž",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n13470626303",
+   "name": "kříž",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n13470629314",
+   "name": "kříž",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n13470629936",
+   "name": "kříž",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n13470631059",
+   "name": "dřevěný kříž",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n13470631388",
+   "name": "kříž",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n13470679043",
+   "name": "NS Kol-kolem Olomouce 2: Černovírské slatiniště, záplavy",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n13482791883",
+   "name": "Ježovka",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n13511893556",
+   "name": "socha sv. Jana Nepomuckého",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n13544150713",
+   "name": "socha sv. Václava na podstavě",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n13544151390",
+   "name": "socha sv. Jana Nepomuckého",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n13544151445",
+   "name": "socha sv. Jana Nepomuckého",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n13544152628",
+   "name": "socha sv. Jana Nepomuckého",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n13544152653",
+   "name": "socha sv. Jana Nepomuckého",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n13544152779",
+   "name": "socha sv. Prokopa",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n13544152810",
+   "name": "socha sv. Jana Nepomuckého",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n13544153004",
+   "name": "socha sv. Jana Nepomuckého",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n13544153043",
+   "name": "socha sv. Aloise",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n13544153157",
+   "name": "socha sv. Floriána na podstavě",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n1356869643",
+   "name": "mariánský sloup",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n13578082546",
+   "name": "boží muka",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n13578082547",
+   "name": "boží muka",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n13578082815",
+   "name": "boží muka",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n13578083100",
+   "name": "boží muka",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n13644422212",
+   "name": "socha sv. Václava na podstavě",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n13654198981",
+   "name": "Pozorovatelna CO na Hladovém vrchu",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n13725040578",
+   "name": "discgolf",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n13823643924",
+   "name": "Jan a Josef Kohoutovi",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n14022646069",
+   "name": "socha sv. Jana Nepomuckého",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n14045183155",
+   "name": "boží muka",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n14050691662",
+   "name": "boží muka",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n14052181717",
+   "name": "socha sv. Floriána",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n14103276910",
+   "name": "Lyžařský skokanský můstek",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n1469910440",
+   "name": "Muzeum krojů",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n1674696240",
+   "name": "Nad vodárnou",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n1940523409",
+   "name": "Jiránkova vila",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n1989876171",
+   "name": "Valdštejnské domky",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n2205940676",
+   "name": "Rezervace Kamenný rybník",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n2205940692",
+   "name": "U ledárny",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n234542068",
+   "name": "Tolštejn",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n2388499312",
+   "name": "Střekov hrad",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n2592136591",
+   "name": "Rovný",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n2609880470",
+   "name": "Zlatník",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n2638510917",
+   "name": "Střížovický vrch",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n2641575166",
+   "name": "Metasekvoje na Střelnici",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n2641575196",
+   "name": "kříž",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n2705347735",
+   "name": "Hlídková jeskyně",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n2709683640",
+   "name": "Kamenný rybník",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n2821778399",
+   "name": "bývalá Battistova cihelna",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n2829631985",
+   "name": "Jiří Trnka",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n2954646488",
+   "name": "sv. Norbert",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n2954647144",
+   "name": "sv. Anna Samotřetí",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n2966962048",
+   "name": "boží muka",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n2966962093",
+   "name": "kříž",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n296830529",
+   "name": "Divadlo Josefa Kajetána Tyla - Velké divadlo",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n3075691334",
+   "name": "Pastva",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n3075691335",
+   "name": "Třešňovka",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n3139896938",
+   "name": "kříž",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n3222835685",
+   "name": "Věž architektů",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n3296110453",
+   "name": "Raškovice",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n3362203417",
+   "name": "Odpočívající plavec",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n3376440594",
+   "name": "Prostřený stůl",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n3378097581",
+   "name": "Luční potok",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n3493673677",
+   "name": "Rozhledna Panorama",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n3514579058",
+   "name": "Branka",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n3524737106",
+   "name": "Sousoší Nejsvětější Trojice",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n3576703320",
+   "name": "Mariánský sloup",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n3623986355",
+   "name": "boží muka",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n3647877592",
+   "name": "Belvedér",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n3684766043",
+   "name": "sv. Florián",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n3741652636",
+   "name": "Kouzelná flétna: Královna noci",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n3821297971",
+   "name": "Mariánský sloup",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n3846447798",
+   "name": "Výhled na rekultivovanou skládku",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n3846447800",
+   "name": "Soutok",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n3936281878",
+   "name": "Metasekvoje čínská",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n3979838466",
+   "name": "Kosmický věk",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n4138653356",
+   "name": "Skateman",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n4215442822",
+   "name": "Niva Nebušického potoka",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n4261871821",
+   "name": "NS MČ Praha 9 č. 9b: Park Přátelství",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n4301093976",
+   "name": "Na hrázi",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n4313272702",
+   "name": "boží muka",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n4316134951",
+   "name": "kříž",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n4403524895",
+   "name": "Stožecká skála",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n4403850589",
+   "name": "Dům v kožichu",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n4418950063",
+   "name": "Linecká stezka - Březovík - náves",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n4429512305",
+   "name": "zbytky portálu barokní zbrojnice",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n4460951602",
+   "name": "Dobrá voda",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n4539807660",
+   "name": "Dobrá Voda",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n4548257914",
+   "name": "Ještěrka",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n4585938399",
+   "name": "kříž",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n4705019349",
+   "name": "Strojírenství",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n4739651665",
+   "name": "Muž s kamenem",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n4757068727",
+   "name": "Schodiště a jezdecké schodiště v ulici Žofie Podlipské",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n4771747467",
+   "name": "kříž",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n4799904800",
+   "name": "kolo Velkopřevorského mlýna",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n4845999710",
+   "name": "Pomník malíře a skladatele Andrease Hartauera",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n4888058227",
+   "name": "Symbolická vstupní brána",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n4903666023",
+   "name": "Větrací objekt metra",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n4923850533",
+   "name": "Pověst o Fráterce",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n4957143457",
+   "name": "Přírodní divadlo Divoká Šárka",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n5105844883",
+   "name": "kříž",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n5158960216",
+   "name": "Novina, viadukt",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n516323419",
+   "name": "Zábělá - lesovna",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n5305161759",
+   "name": "Werichova chata",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n5315275086",
+   "name": "Hutě",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n538074592",
+   "name": "Sylván",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n5395804720",
+   "name": "Voda v oboře",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n5588647596",
+   "name": "Mariánský sloup",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n6019206042",
+   "name": "Dub v poli",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n6196356000",
+   "name": "Řeporyje u potoka",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n6239570533",
+   "name": "Nový den",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n6256258564",
+   "name": "Díly",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n644947323",
+   "name": "Nový věk",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n6579890314",
+   "name": "Vějíř hraběnky Chotkové",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n6797460411",
+   "name": "Panna Maria Immaculata",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n7041764595",
+   "name": "Aerace Brněnské údolní nádrže",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n7074326814",
+   "name": "Malhošť",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n715954176",
+   "name": "Poutní cesta - Mlynářův kříž",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n7177763258",
+   "name": "Modrásek vičencový se vrací do Prahy",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n7310257892",
+   "name": "Formanská stezka: Kocův mlýn",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n7495001492",
+   "name": "Bývalá osada Práče",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n7579705333",
+   "name": "tramvajový sloup",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n7599913236",
+   "name": "Majestátní skalní věže v údolí řeky Ohře",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n7606638422",
+   "name": "\"Voláme Londýn\"",
+   "reasons": [
+    "no-usable-source-sentence"
    ]
   },
   {
@@ -26,6 +1519,119 @@
     "unsourced-number:cs",
     "unsourced-number:en",
     "missing-local-text"
+   ],
+   "fallback": "fact"
+  },
+  {
+   "sourceId": "osm:n7606644257",
+   "name": "Letecké muzeum Točná",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n7793844865",
+   "name": "Naleziště záhadných konodontů",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n8096597463",
+   "name": "Suchý poldr Čihadla",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n8124501653",
+   "name": "Červená žirafa",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n822940116",
+   "name": "Vítejte 1",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n8274477277",
+   "name": "Kinetická plastika (1930)",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n8407983046",
+   "name": "Sloup s ukazatelem větru",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n8457365796",
+   "name": "Chaloupka U Mnišky",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n8615308756",
+   "name": "Okrouhlík",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n8706509385",
+   "name": "Smírčí kříž",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n8744883914",
+   "name": "NS Dalejského potoka č. 16: Haladova zahrádka",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n8817828934",
+   "name": "Fitness stezka Svěceného č. 4: Rumpál",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n8838000144",
+   "name": "Sáňkařská dráha Gustava Frištenského",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n8954579973",
+   "name": "památník Vintíř",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n9013628948",
+   "name": "NS Černovírské slatiniště č. 2: Když se řekne 'slatiniště'",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n9013911145",
+   "name": "Klášterní hradisko Národní kulturní památka",
+   "reasons": [
+    "no-usable-source-sentence"
    ]
   },
   {
@@ -35,6 +1641,658 @@
     "unsourced-number:cs",
     "unsourced-number:en",
     "missing-local-text"
+   ],
+   "fallback": "fact"
+  },
+  {
+   "sourceId": "osm:n9031673144",
+   "name": "NS Srní - způsoby pěstování lesa: Stanoviště 1.",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n9037997753",
+   "name": "Kde vyrostla prkna, která znamenají svět?",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n9091089197",
+   "name": "Zaniklá vesnice Slavětice",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n9091775292",
+   "name": "Bezobratlí v přírodní rezervaci Šance",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n9103989925",
+   "name": "Möbiovy pásky",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n9132568953",
+   "name": "replika Stonehenge",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n9133263171",
+   "name": "Střed průsečíků extrémních bodů ČR",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n9202004925",
+   "name": "NS Skryjský luh",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n9291096081",
+   "name": "NS Údolím Berounky - 1. Historické plány splavnění řek",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n9410285370",
+   "name": "Vodní hrad Švihov",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n9440396027",
+   "name": "Josef Bryks",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n9654286823",
+   "name": "Heřmanický rybník",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n9787808863",
+   "name": "Čimická zahrada a Čimískova hra",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n9822355159",
+   "name": "Kulturní památka hrad Velešov",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n9856606156",
+   "name": "vápencové lomy v Hejné",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n9941304879",
+   "name": "Jesenický Viklan",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n9970635117",
+   "name": "Vyhlídka na Kalvárii",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:n9990083983",
+   "name": "Čertovo sedlo",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:r12347666",
+   "name": "Radotínský most",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:r1440460",
+   "name": "muzeum",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:r1599940",
+   "name": "Zámek Oslavany",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:r17178119",
+   "name": "park Na Prameništi",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:r17600039",
+   "name": "Malšovická aréna",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:r18220702",
+   "name": "DiscGolf Homolka",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:r18297898",
+   "name": "PP Rybníky V Pouštích",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:r2212241",
+   "name": "národní přírodní rezervace Kaňon Labe",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:r2212277",
+   "name": "národní přírodní rezervace Velká Niva",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:r2327195",
+   "name": "přírodní památka Cholupická bažantnice",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:r2327204",
+   "name": "PP Kusá hora",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:r2327219",
+   "name": "PR Průchodnice",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:r2327573",
+   "name": "PR Křížový vrch",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:r2327622",
+   "name": "PR Opolenec",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:r2331058",
+   "name": "PP Andrejšky",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:r2331142",
+   "name": "PP Čertův kámen",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:r2331196",
+   "name": "PP Farářova louka",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:r2331204",
+   "name": "přírodní památka Granátová skála",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:r2331219",
+   "name": "PP Hofberg",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:r2331224",
+   "name": "PP Horecký kopec",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:r2331243",
+   "name": "PP Hřebenatkový útes",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:r2331333",
+   "name": "přírodní památka Kněživka",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:r2331497",
+   "name": "PP Mrazový klín",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:r2331504",
+   "name": "PP Myšenecká slunce",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:r2331528",
+   "name": "PP Na opukách",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:r2331580",
+   "name": "PP Oleksovické vřesoviště",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:r2331599",
+   "name": "PP Otická sopka",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:r2331608",
+   "name": "PP Panská skála",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:r2331629",
+   "name": "přírodní památka Pitkovická stráň",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:r2331746",
+   "name": "PP Rašelinné jezírko Rosička",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:r2331750",
+   "name": "PP Rotava",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:r2332012",
+   "name": "PP Vysoký kámen",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:r2332014",
+   "name": "PP Vystrkov",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:r2332141",
+   "name": "přírodní rezervace Borkovická blata",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:r2332196",
+   "name": "PR Číčov",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:r2332345",
+   "name": "PR Kozelka",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:r2332428",
+   "name": "přírodní rezervace Na Ivance",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:r2332461",
+   "name": "PR Obřany",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:r2332507",
+   "name": "PR Pod Švancarkou",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:r2332723",
+   "name": "PR Zaječí skok",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:r6545874",
+   "name": "PP Bezděkovský lom",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:r8036495",
+   "name": "Náměstí",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:w1009325163",
+   "name": "K Pitkovicům",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:w1054040289",
+   "name": "PP Bau",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:w109759707",
+   "name": "Lochotínský pavilonek",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:w1106885400",
+   "name": "Historická brána Gambrinus",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:w1240422024",
+   "name": "Pecihrádek",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:w1257177958",
+   "name": "Porucha není na vašem přijímači",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:w1296636044",
+   "name": "cyklostezka Bukovec - Doubravka",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:w1303983147",
+   "name": "Park Houslový klíč",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:w1310789696",
+   "name": "Mariánský sloup",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:w1315724139",
+   "name": "Artušův stůl",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:w1333781930",
+   "name": "Rozhledna Šiška",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:w1360076116",
+   "name": "Venkovní divadlo Habrmannovo nám.",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:w1371145340",
+   "name": "Makovského lávka",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:w1391816901",
+   "name": "PR Doubravka",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:w1432315814",
+   "name": "Faltusův most",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:w1433875935",
+   "name": "Kostelec hl.n.",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:w1448470827",
+   "name": "Keramický obklad výdechu garáží",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:w1459922536",
+   "name": "Rabštejn",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:w174291578",
+   "name": "Kunčický bludný balvan",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:w221033370",
+   "name": "nám. Mikoláše Alše",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:w238503317",
+   "name": "náměstí Družby",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:w256611922",
+   "name": "Maršálkův větrný mlýn",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:w257156250",
+   "name": "Historická stodola",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:w25997521",
+   "name": "Alšovy sady",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:w28020424",
+   "name": "Jížní náměstí",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:w291960509",
+   "name": "kašna",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:w29239092",
+   "name": "Wanieck gallery",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:w30068160",
+   "name": "Lochotínská lávka",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:w32120227",
+   "name": "Věžníkovský palác",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:w350660538",
+   "name": "Lesopark Benátky",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:w36886287",
+   "name": "Novomlýnská vodárenská věž",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:w39400939",
+   "name": "Říčanský hrad",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:w414498338",
+   "name": "Tvrz Královice",
+   "reasons": [
+    "no-usable-source-sentence"
    ]
   },
   {
@@ -42,6 +2300,91 @@
    "name": "rozhledna Semenec",
    "reasons": [
     "fact-not-in-evidence"
+   ],
+   "fallback": "fact"
+  },
+  {
+   "sourceId": "osm:w422171458",
+   "name": "rozhledna Semenec",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:w489127141",
+   "name": "Park Zoologická",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:w50902466",
+   "name": "Cajnerák",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:w521795230",
+   "name": "náměstí Pod Lípou",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:w52331760",
+   "name": "Stříbrné jezero",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:w55988232",
+   "name": "Čimický rybník",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:w62009219",
+   "name": "Dobeška",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:w745851432",
+   "name": "Velískova zahrada",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:w82143641",
+   "name": "Kočičí oči",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:w881407624",
+   "name": "Lánská koněspřežka",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:w962388892",
+   "name": "Rozhledna Velký Lopeník",
+   "reasons": [
+    "no-usable-source-sentence"
+   ]
+  },
+  {
+   "sourceId": "osm:w9702990",
+   "name": "Dešťová usazovací nádrž Libušská",
+   "reasons": [
+    "no-usable-source-sentence"
    ]
   }
  ]

@@ -146,7 +146,7 @@ export type Quest = Point & {
   nearPrize?: {amountYocto:string;amountNear:string;available:boolean;settlementAsset:'QGOLD';manifestHash:string};
   clue?: QuestClue;
   /** A local story (server/local-stories.mjs): the source sentence shown after the visit. */
-  story?: { place: string; reveal: string; revealLang: string; sourceUrl: string | null; publisher: string | null };
+  story?: { place: string; reveal: string; revealLang: string; sourceUrl: string | null; publisher: string | null; tale?: string | null };
   id: string;
   title: string;
   description: string;

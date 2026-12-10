@@ -11,6 +11,7 @@ export function LocalStory({ story }: { story: NonNullable<Quest["story"]> }) {
   const foreign = story.revealLang !== lang;
   return <figure className="local-story">
     <figcaption><BookOpenText aria-hidden="true" />{tr("The story of {0}", { 0: story.place })}</figcaption>
+    {story.tale && <p className="local-story-tale"><span>{tr("Legend")}</span> {story.tale}</p>}
     <blockquote lang={story.revealLang}>{story.reveal}</blockquote>
     <p className="local-story-source">
       {foreign ? tr("From the local source, in {0}.", { 0: story.revealLang === "cs" ? tr("Czech") : story.revealLang === "es" ? tr("Spanish") : tr("English") }) + " " : ""}

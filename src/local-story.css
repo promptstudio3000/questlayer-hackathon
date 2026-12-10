@@ -27,3 +27,16 @@
   color: inherit;
   text-decoration: underline;
 }
+.local-story-tale {
+  margin: 0;
+  font-style: italic;
+  line-height: 1.45;
+}
+.local-story-tale span {
+  font-style: normal;
+  font-weight: 700;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-right: 4px;
+}

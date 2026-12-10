@@ -68,19 +68,20 @@ export const localStoryReleases = () => packs().releases.slice();
 export const allLocalStories = () => [...packs().byId.values()];
 
 /**
- * The cell's POI rows with story places marked (`story: true`) and the story
+ * The cell's POI rows with story places marked (`story`: 1 or 2) and the story
  * places the POI file lacks added as rows, so every story in the cell can be
  * picked. Rows keep the POI file's shape.
  */
 export function withLocalStories(pois, cell) {
   const stories = packs().byCell.get(cell) || [];
   if (!stories.length) return pois;
-  const ids = new Set(stories.map((s) => s.id));
-  const rows = pois.map((p) => (ids.has(p.id) ? { ...p, story: true } : p));
+  // `story` ranks the place: 2 = an editorial story with its own clue, 1 = a fact story.
+  const rank = new Map(stories.map((s) => [s.id, s.kind === "fact" ? 1 : 2]));
+  const rows = pois.map((p) => (rank.has(p.id) ? { ...p, story: rank.get(p.id) } : p));
   const have = new Set(rows.map((p) => p.id));
   for (const s of stories)
     if (!have.has(s.id))
-      rows.push({ id: s.id, category: s.category || "other_named", name: s.name, notability: 0, lat: s.lat, lng: s.lng, wikidata: null, facts: null, story: true });
+      rows.push({ id: s.id, category: s.category || "other_named", name: s.name, notability: 0, lat: s.lat, lng: s.lng, wikidata: null, facts: null, story: rank.get(s.id) });
   return rows;
 }
 
@@ -97,6 +98,8 @@ export function localStoryText(id, lang = "en") {
     story: {
       place: s.name,
       reveal: s.reveal?.[revealLang] || "",
+      // A short legend written for the place (no new facts); English or Czech.
+      tale: s.tale?.[lang] || s.tale?.en || null,
       revealLang,
       sourceUrl: s.source?.url || null,
       publisher: s.source?.publisher || null,

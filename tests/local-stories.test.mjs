@@ -54,7 +54,7 @@ test("story places are marked in the cell and missing ones are added", (t) => {
   setLocalStoryPacks([PACK]);
   t.after(() => setLocalStoryPacks(null));
   const rows = withLocalStories(POIS, cell);
-  assert.equal(rows.find((p) => p.id === STORY.id).story, true);
+  assert.equal(rows.find((p) => p.id === STORY.id).story, 2, "an editorial story ranks above a fact story");
   assert.equal(rows.find((p) => p.id === EXTRA.id).name, "Hidden spring");
   assert.equal(rows.length, POIS.length + 1);
   assert.equal(withLocalStories(POIS, latLngToCell(49.74, 13.37, 7)), POIS, "a cell without stories is unchanged");
@@ -128,4 +128,16 @@ test("a story cell gets its stories even without the POI file", async (t) => {
   } finally {
     db.close();
   }
+});
+
+test("a cell shows at most three stories, editorial ones first, and a tale when written", (t) => {
+  const facts = POIS.slice(40, 46).map((p, i) => ({ ...STORY, id: p.id, lat: p.lat, lng: p.lng, kind: "fact", name: `Cross ${i}` }));
+  setLocalStoryPacks([{ country: "CZ", lang: "cs", stories: [{ ...STORY, tale: { en: "They say the plums still dry here." } }, ...facts] }]);
+  t.after(() => setLocalStoryPacks(null));
+  const plan = planCellPoiQuests({ cell, day: "2026-11-02", pois: withLocalStories(POIS, cell) });
+  const stories = plan.quests.filter((q) => q.template === LOCAL_STORY_TEMPLATE);
+  assert.equal(stories.length, 3);
+  assert.equal(stories[0].pois[0].id, STORY.id, "the editorial story is picked first");
+  assert.equal(localStoryText(STORY.id, "cs").story.tale, "They say the plums still dry here.");
+  assert.equal(localStoryText(facts[0].id, "en").story.tale, null);
 });
