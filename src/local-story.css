@@ -1,0 +1,29 @@
+/* Local story: the source sentence after the visit (server/local-stories.mjs). */
+.local-story {
+  margin: 8px 0 12px;
+  padding: 12px;
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--accent, #7b2ff7) 8%, var(--panel, #fff));
+  display: grid;
+  gap: 6px;
+}
+.local-story figcaption {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 700;
+}
+.local-story blockquote {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.45;
+}
+.local-story-source {
+  margin: 0;
+  font-size: 12px;
+  color: var(--muted, #6b6577);
+}
+.local-story-source a {
+  color: inherit;
+  text-decoration: underline;
+}

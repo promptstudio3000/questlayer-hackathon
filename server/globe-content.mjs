@@ -6,9 +6,13 @@
 // carry the headline number, because what other players made matters more
 // than what the game generated. Playable cities (reviewed live cities and
 // auto cities, including the demo cities abroad) fill the rest of the world.
+// Local stories (server/local-stories.mjs) count as quests too: each is a
+// reviewed place quest a player finds when walking there.
 //
 // Public, aggregate only: one spot per quest start or city centre, rounded to
 // 0.01 degrees (about 1 km), no titles, authors or ids. Cached in memory.
+
+import { allLocalStories } from "./local-stories.mjs";
 
 const ROUND = 100;
 export const GLOBE_CACHE_MS = 5 * 60_000;
@@ -81,11 +85,13 @@ export function createGlobeContent({ db, cities, clock = Date.now }) {
     const now = clock();
     if (cached && now - at < GLOBE_CACHE_MS) return cached;
     const quests = playerQuestStarts(db),
-      spots = globeSpots({ quests, cities: cities() });
+      stories = allLocalStories(),
+      spots = globeSpots({ quests: [...quests, ...stories], cities: cities() });
     cached = {
       spots,
       totals: {
         playerQuests: quests.length,
+        localStories: stories.length,
         cities: spots.reduce((n, s) => n + s[3], 0),
       },
       generatedAt: now,

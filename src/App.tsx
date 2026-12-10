@@ -305,7 +305,7 @@ import { DemoControls } from "./DemoControls";
 import type { MapAction } from "./MapActions";
 import { useHudCard } from "./useHudCard";
 import { registerChainTrades } from "./chain-trades-registry";
-import { tr } from "./i18n";
+import { lang as uiLang, tr } from "./i18n";
 
 type Tab =
   | "layer"
@@ -1538,6 +1538,7 @@ export default function App() {
         ...(asArena && demoCity.current ? { city: demoCity.current.id } : {}),
         near: explore ? latest.current.position : location,
         ...(explore ? { explore } : {}),
+        lang: uiLang,
       });
       if (
         worldReads.current.isCurrent(token, worldContext("replace")) &&
@@ -1595,7 +1596,7 @@ export default function App() {
       // Only the coins around the player (docs/PERFORMANCE-BUDGET.md).
       const nearAt = `${state.position.lat.toFixed(5)},${state.position.lng.toFixed(5)}`;
       const w = await api<World>(
-        `/world?id=${encodeURIComponent(state.world.id)}&near=${nearAt}`,
+        `/world?id=${encodeURIComponent(state.world.id)}&near=${nearAt}&lang=${uiLang}`,
       );
       if (
         worldReads.current.isCurrent(token, worldContext("refresh")) &&
@@ -5834,6 +5835,7 @@ export default function App() {
       {discovery && player && !nativePlay && (
         <AdventureResultDialog
           results={adventureResults}
+          quest={world?.quests.find((q) => q.id === adventureResults.selection?.result?.questId)}
           intent={rewardIntent}
           note={rewardNote}
           player={player}

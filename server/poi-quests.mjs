@@ -22,6 +22,7 @@ import { atomic } from "./database.mjs";
 import { localDateBounds, shiftDate } from "./spatial/calendar.mjs";
 import { poiQuestActivity } from "./quest-templates.mjs";
 import { flavourText } from "./ai/flavour.mjs";
+import { LOCAL_STORY_TEMPLATE, localStoryText, withLocalStories } from "./local-stories.mjs";
 import { DEFAULT_LAYER } from "./worlds/registry.mjs";
 import { TEST_LAYER } from "./native/network.mjs";
 import { CLUE_XP, MAX_CLUES_PER_CELL, buildLandmarkClue, clueReady } from "./landmark-clue.mjs";
@@ -318,7 +319,8 @@ export function planCellPoiQuests({
       const weight = 1 + Math.min(50, p.notability || 0) / 100;
       return { ...p, fresh: !recent.has(p.id), key: unit(seed, p.id) ** (1 / weight) };
     })
-    .sort((a, b) => b.fresh - a.fresh || b.key - a.key || (a.id < b.id ? -1 : 1));
+    // Story places (server/local-stories.mjs) come first among fresh places.
+    .sort((a, b) => b.fresh - a.fresh || !!b.story - !!a.story || b.key - a.key || (a.id < b.id ? -1 : 1));
   // `avoid`: targets already on the map (an auto city's own zones) keep the gap too.
   const picked = avoid.filter((p) => Number.isFinite(p?.lat) && Number.isFinite(p?.lng));
   const used = new Set();
@@ -329,14 +331,14 @@ export function planCellPoiQuests({
   // Hunts first, so they get room: categories in ranked order, freshest first.
   const categories = [];
   for (const p of ranked)
-    if (!HUNT_EXCLUDED.has(p.category) && !categories.includes(p.category)) categories.push(p.category);
+    if (!p.story && !HUNT_EXCLUDED.has(p.category) && !categories.includes(p.category)) categories.push(p.category);
   for (const category of categories) {
     if (quests.length >= MAX_POI_HUNTS_PER_CELL) break;
     // Keep room for at least two single visits.
     if (ranked.length - used.size < HUNT_STOPS + 2) break;
     const stops = [];
     for (const p of ranked) {
-      if (p.category !== category || used.has(p.id) || !spaced(p, stops)) continue;
+      if (p.story || p.category !== category || used.has(p.id) || !spaced(p, stops)) continue;
       stops.push(p);
       if (stops.length === HUNT_STOPS) break;
     }
@@ -352,7 +354,7 @@ export function planCellPoiQuests({
     if (used.has(p.id) || !spaced(p)) continue;
     picked.push(p);
     used.add(p.id);
-    quests.push({ template: "poi-visit", category: p.category, pois: [p] });
+    quests.push({ template: p.story ? LOCAL_STORY_TEMPLATE : "poi-visit", category: p.category, pois: [p] });
   }
   // The chest goes to the most notable single visit (ties: plan order).
   let chest = -1;
@@ -404,7 +406,7 @@ export function tier3PoiIndex(quests) {
   if (quests.length < 3) return -1;
   for (let i = quests.length - 1; i >= 0; i--) {
     const q = quests[i];
-    if (!q.chest && q.template !== "poi-category-hunt" && q.template !== "landmark-clue") return i;
+    if (!q.chest && q.template === "poi-visit") return i;
   }
   return -1;
 }
@@ -489,13 +491,19 @@ export function materializePoiQuests(db, manifest, { source = defaultPoiSource()
   const key = street ? `poi-quests:${manifest.id}` : `poi-quests:${manifest.id}:${target}`;
   const done = (m) => (street ? !!m.poiQuests : !!m.poiQuests?.cells?.[target]);
   if (done(manifest)) return manifest;
-  if (!source || !source.available()) return manifest;
+  // Without the POI file a cell still gets its local stories (server/local-stories.mjs).
+  const available = !!source && source.available();
+  if (!available && !withLocalStories([], target).length) return manifest;
   if (db.prepare("SELECT 1 FROM daily_jobs WHERE job_key=?").get(key)) {
     const row = db.prepare("SELECT manifest FROM worlds WHERE id=?").get(manifest.id);
     return row ? JSON.parse(row.manifest) : manifest;
   }
-  const pois = source.cellPois(target);
-  if (!Array.isArray(pois)) return manifest;
+  let filePois = available ? source.cellPois(target) : [];
+  if (!Array.isArray(filePois)) {
+    if (!withLocalStories([], target).length) return manifest;
+    filePois = [];
+  }
+  const pois = withLocalStories(filePois, target);
   return atomic(db, () => {
     const row = db.prepare("SELECT manifest FROM worlds WHERE id=?").get(manifest.id);
     if (!row) return manifest;
@@ -509,7 +517,7 @@ export function materializePoiQuests(db, manifest, { source = defaultPoiSource()
       pois,
       recent: recentPoiIds(db, current, target),
       avoid: (current.zones || []).flatMap((z) => (z.targets?.length ? z.targets : [z])),
-      pool: [...pois, ...((typeof source.cluePool === "function" && source.cluePool(target)) || [])],
+      pool: [...pois, ...((typeof source?.cluePool === "function" && source.cluePool(target)) || [])],
       nowYear: new Date(now).getUTCFullYear(),
     });
     const { opensAt, closesAt } = playWindow(current.day, current.timezone);
@@ -523,7 +531,8 @@ export function materializePoiQuests(db, manifest, { source = defaultPoiSource()
         first = q.pois[0],
         targets = q.pois.map((p) => ({ lat: p.lat, lng: p.lng }));
       const hunt = q.template === "poi-category-hunt",
-        clue = q.template === "landmark-clue";
+        clue = q.template === "landmark-clue",
+        story = q.template === LOCAL_STORY_TEMPLATE;
       const name = hunt
         ? `${label(q.category, true)[0].toUpperCase()}${label(q.category, true).slice(1)} hunt`
         : first.name || `${label(q.category)[0].toUpperCase()}${label(q.category).slice(1)}`;
@@ -557,16 +566,20 @@ export function materializePoiQuests(db, manifest, { source = defaultPoiSource()
           ? `Chest at ${name}`
           : clue
             ? `Clue at ${name}`
-            : `Visit ${name}`;
+            : story
+              ? localStoryText(first.id, "en")?.title || `Story at ${name}`
+              : `Visit ${name}`;
       const objective = hunt
         ? `Visit ${HUNT_STOPS} ${label(q.category, true)} in this area today, in any order.`
         : q.chest
           ? `Reach the chest next to ${name} and open it. It holds a cosmetic Aura.`
           : clue
             ? `Reach the marked public spot next to ${name}, then answer one question about it. The answer comes from Wikidata.`
-            : `Reach the marked public spot next to ${name} and confirm your visit.`;
+            : story
+              ? `Reach ${name}, look for the clue on the spot and confirm your visit to hear its story.`
+              : `Reach the marked public spot next to ${name} and confirm your visit.`;
       const activity = poiQuestActivity(
-        q.chest ? "cosmetic-chest" : q.template,
+        q.chest ? "cosmetic-chest" : story ? "poi-visit" : q.template,
         targets,
         { objective, policy: POI_QUEST_POLICY },
       );
@@ -618,7 +631,7 @@ export function materializePoiQuests(db, manifest, { source = defaultPoiSource()
       current.poiQuests = {
         policy: POI_QUEST_POLICY,
         layerId,
-        source: source.version?.() || null,
+        source: source?.version?.() || null,
         status: zones.length ? "ready" : "empty",
         count: zones.length,
         ...(zones.length ? {} : { notice: EMPTY_NOTICE }),
@@ -630,7 +643,7 @@ export function materializePoiQuests(db, manifest, { source = defaultPoiSource()
       current.poiQuests = {
         policy: POI_QUEST_POLICY,
         layerId,
-        source: source.version?.() || null,
+        source: source?.version?.() || null,
         status: count ? "ready" : "empty",
         count,
         cells,
@@ -689,6 +702,8 @@ export function poiQuestText(db, quest, meta, { lang = "en", layerId = DEFAULT_L
   // description could give the answer away.
   if (!poi || quest.kind === "chest" || poi.template === "landmark-clue" || !Array.isArray(poi.ids) || !poi.ids.length)
     return null;
+  // A local story carries its own reviewed text and the source sentence.
+  if (poi.template === LOCAL_STORY_TEMPLATE) return localStoryText(poi.ids[0], lang);
   try {
     const text = flavourText(db, {
       poi: { id: poi.ids[0], category: poi.category, name: poi.names?.[0] || null },

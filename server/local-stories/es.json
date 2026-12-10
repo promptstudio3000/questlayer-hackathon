@@ -1,0 +1,3012 @@
+{
+ "release": "es-ce74e2e8",
+ "schema": "questlayer.local-stories/1",
+ "country": "ES",
+ "lang": "es",
+ "source": {
+  "file": "pilot.sqlite",
+  "sha256": "3130e49f8a07aa9bc5d4e5f3680ac0b4194b7ec1c382977668fdc4e050090a6a"
+ },
+ "stories": [
+  {
+   "id": "osm:n10221735192",
+   "name": "Luz y sombra I - juego de sombras IV",
+   "category": "sculpture",
+   "mechanic": "decode",
+   "lat": 41.522582,
+   "lng": 2.181511,
+   "areaId": "ES:municipality:08260",
+   "title": {
+    "es": "Luz y sombra I - juego de sombras IV",
+    "en": "Light and Shadow I - Shadow Game IV"
+   },
+   "clue": {
+    "es": "Busca la escultura al extrem nord del parc, al costat sud d’un caminet que va cap a ponent.",
+    "en": "Find the sculpture at the northern end of the park, on the south side of a path heading west."
+   },
+   "reveal": {
+    "es": "A llevant hi ha el Passeig de Can Taió, que delimita el parc per llevant."
+   },
+   "source": {
+    "url": "https://patrimonicultural.diba.cat/element/luz-y-sombra-i-juego-de-sombras-iv",
+    "publisher": "Diputació de Barcelona, Oficina de Patrimoni Cultural"
+   }
+  },
+  {
+   "id": "osm:n10230653151",
+   "name": "Familia de Pie",
+   "category": "sculpture",
+   "mechanic": "compare",
+   "lat": 36.732929,
+   "lng": -4.426794,
+   "areaId": "ES:neighborhood:29067:109",
+   "title": {
+    "es": "La Familia de Pie y sus Secretos",
+    "en": "The Family of Foot and Its Secrets"
+   },
+   "clue": {
+    "es": "Mira a través de un hueco de la escultura. Inclina un poco la cabeza. ¿Qué cambia en la pequeña escena que queda enmarcada?",
+    "en": "Look through a gap in the sculpture. Tilt your head slightly. What changes in the small scene that remains framed?"
+   },
+   "reveal": {
+    "es": "El material que parece piedra contiene un armazón metálico, fibra de vidrio, resina y áridos."
+   },
+   "source": {
+    "url": "https://www.realacademiasantelmo.org/AnuarioSanTelmo_2025.pdf#page=78",
+    "publisher": "Real Academia de Bellas Artes de San Telmo, técnica de la obra"
+   }
+  },
+  {
+   "id": "osm:n10676956242",
+   "name": "Prensa de Aceite de La Esperanza",
+   "category": "memorial",
+   "mechanic": "predict",
+   "lat": 36.714611,
+   "lng": -4.442866,
+   "areaId": "ES:neighborhood:29067:135",
+   "title": {
+    "es": "La Prensa de Aceite de La Esperanza",
+    "en": "The Olive Oil Press of La Esperanza"
+   },
+   "clue": {
+    "es": "Mira los dientes de las ruedas metálicas que engranan en la prensa.",
+    "en": "Spot the teeth of the metal wheels that mesh in the press."
+   },
+   "reveal": {
+    "es": "La prensa de aceite salió de la fundición malagueña La Esperanza del barrio de Huelin."
+   },
+   "source": {
+    "url": "https://commons.wikimedia.org/wiki/File:Old_Gear_Oil_Press_02.jpg",
+    "publisher": "Fotografía geolocalizada y descripción directa de la máquina"
+   }
+  },
+  {
+   "id": "osm:n11375566947",
+   "name": "Monumento al Caballo",
+   "category": "sculpture",
+   "mechanic": "trace",
+   "lat": 36.693724,
+   "lng": -6.130161,
+   "areaId": "ES:neighborhood:11020:1920",
+   "title": {
+    "es": "El Juego de las Crines",
+    "en": "The Hair Game"
+   },
+   "clue": {
+    "es": "Mira cómo se entrelazan las crines de los caballos.",
+    "en": "Look how the horses' manes are intertwined."
+   },
+   "reveal": {
+    "es": "Antonio Navarro Santafé prefirió unir las figuras por las crines para representar a los caballos en libertad."
+   },
+   "source": {
+    "url": "https://navarrosantafe143041742.wordpress.com/2018/11/18/33-monumento-al-caballo-jerez-de-la-frontera/",
+    "publisher": "Artist’s archive and recorded explanation of the interlocked manes"
+   }
+  },
+  {
+   "id": "osm:n11729835690",
+   "name": "Placa a Juan Medina Hijo",
+   "category": "memorial",
+   "mechanic": "imagine",
+   "lat": 36.741452,
+   "lng": -4.420733,
+   "areaId": "ES:neighborhood:29067:86",
+   "title": {
+    "es": "Los platillos de Juan Medina Hijo",
+    "en": "The Plates of Juan Medina Hijo"
+   },
+   "clue": {
+    "es": "Mira los dedos de Juan Medina Hijo y busca los dos discos que marcan el ritmo de la fiesta.",
+    "en": "Look at Juan Medina Hijo's hands and find the two discs that mark the rhythm of the festival."
+   },
+   "reveal": {
+    "es": "Los platillos marcan el compás de la fiesta de verdiales que muchos vecinos trajeron de los Montes de Málaga."
+   },
+   "source": {
+    "url": "https://fiestadeverdiales.com/wp-content/uploads/2023/03/La-Caracola-no-3.-Diciembre-2022.pdf#page=2",
+    "publisher": "La Caracola, local verdiales association press, unveiling and makers"
+   }
+  },
+  {
+   "id": "osm:n11917411148",
+   "name": "Mirador Era de la Cruz",
+   "category": "viewpoint",
+   "mechanic": "compare",
+   "lat": 36.831788,
+   "lng": -3.575647,
+   "areaId": "ES:municipality:18906",
+   "title": {
+    "es": "La Era de la Cruz",
+    "en": "The Mill of the Cross"
+   },
+   "clue": {
+    "es": "Mira el suelo junto a la cruz de mármol. ¿Qué dos materiales encuentras bajo tus pies?",
+    "en": "Look at the ground next to the marble cross. What two materials do you find under your feet?"
+   },
+   "reveal": {
+    "es": "Antes de convertirse en zona de juegos, aquí se trillaba el cereal para separar el grano."
+   },
+   "source": {
+    "url": "https://turismomediterraneo.com/los-guajares/",
+    "publisher": "Turismo Mediterráneo, local article on the exact named era and the regional use of threshing floors"
+   }
+  },
+  {
+   "id": "osm:n12260542448",
+   "name": "La Fuente Libro",
+   "category": "artwork",
+   "mechanic": "identify",
+   "lat": 36.985135,
+   "lng": -3.153374,
+   "areaId": "ES:municipality:18904",
+   "title": {
+    "es": "El libro de Pío",
+    "en": "The Book of Pío"
+   },
+   "clue": {
+    "es": "Mira la portada del libro azul. ¿Qué lugar encontrarías también en un mapa?",
+    "en": "Look at the cover of the blue book. What place would you also find on a map?"
+   },
+   "reveal": {
+    "es": "La portada reproduce el estudio que Pío Navarro hizo sobre Mecina Bombarón."
+   },
+   "source": {
+    "url": "https://www.alpujarradelasierra.es/instalaciones/la-fuente-libro",
+    "publisher": "Ayuntamiento de Alpujarra de la Sierra, exact source coordinates, cover photo and book identification"
+   }
+  },
+  {
+   "id": "osm:n12514011815",
+   "name": "Pocillo de los Enamorados",
+   "category": "artwork",
+   "mechanic": "imagine",
+   "lat": 36.963168,
+   "lng": -3.055622,
+   "areaId": "ES:municipality:18182",
+   "title": {
+    "es": "El corazón que esperaba",
+    "en": "The Heart That Waited"
+   },
+   "clue": {
+    "es": "Elige uno de los corazones del pocillo para una postal. ¿Qué escribirías a alguien que lleva años esperando tu regreso?",
+    "en": "Choose one of the hearts on the pocillo for a postcard. What would you write to someone who has been waiting for your return for years?"
+   },
+   "reveal": {
+    "es": "La Senda del Amor se inspira en el regreso de Ulises al hogar donde le esperaba Penélope."
+   },
+   "source": {
+    "url": "https://www.escapadarural.com/blog/escapada-romantica-san-valentin-las-rutas-del-amor/",
+    "publisher": "Turismo Ugíjar photograph and local route description"
+   }
+  },
+  {
+   "id": "osm:n1398702971",
+   "name": "Fuente de la Gaseosa",
+   "category": "fountain",
+   "mechanic": "decode",
+   "lat": 36.930789,
+   "lng": -3.308978,
+   "areaId": "ES:municipality:18901",
+   "title": {
+    "es": "La Gaseosa y el gas",
+    "en": "La Gaseosa and the Gas"
+   },
+   "clue": {
+    "es": "Encuentra el caño con azulejos. ¿Qué prometería el nombre La Gaseosa?",
+    "en": "Find the pipe with tiles. What would the name La Gaseosa promise?"
+   },
+   "reveal": {
+    "es": "El agua del manantial tiene gas carbónico de forma natural."
+   },
+   "source": {
+    "url": "https://www.alpujarradegranada.com/_files/ugd/bf7ccb_1e2589d79b054181af2fc1cf265523ee.pdf#page=12",
+    "publisher": "ADR Alpujarra field guide, exact named spout photo and natural carbonation"
+   }
+  },
+  {
+   "id": "osm:n14349266808",
+   "name": "Fuente Árabe",
+   "category": "monument",
+   "mechanic": "decode",
+   "lat": 36.82818,
+   "lng": -4.228742,
+   "areaId": "ES:municipality:29050",
+   "title": {
+    "es": "La Fuente Árabe",
+    "en": "The Arab Spring"
+   },
+   "clue": {
+    "es": "Mira la casita blanca con arco. A este manantial le decían Aina Alcaharia. ¿Qué palabra de ese nombre crees que significa «fuente»?",
+    "en": "Look at the white house with an arch. This spring was called Aina Alcaharia. What word from that name do you think means «spring»?"
+   },
+   "reveal": {
+    "es": "Aina Alcaharia significa Fuente de la Alquería y en el casco llegaron a contarse doce manantiales."
+   },
+   "source": {
+    "url": "https://axarquiacostadelsol.es/punto-de-interes/fuente-arabe",
+    "publisher": "APTA Axarquía and Ayuntamiento visitor registry, historic name, location and number of town springs"
+   }
+  },
+  {
+   "id": "osm:n1550994745",
+   "name": "Mirador de la Resinera",
+   "category": "viewpoint",
+   "mechanic": "match",
+   "lat": 36.935713,
+   "lng": -3.86309,
+   "areaId": "ES:municipality:18020",
+   "title": {
+    "es": "La chimenea y el árbol",
+    "en": "The Chimney and the Tree"
+   },
+   "clue": {
+    "es": "Mira hacia el valle desde el mirador. ¿Qué árbol da su resina a la fábrica?",
+    "en": "Look down at the valley from the viewpoint. What tree provides the resin for the factory?"
+   },
+   "reveal": {
+    "es": "La fábrica de la Resinera convertía la resina de los pinos en aguarrás."
+   },
+   "source": {
+    "url": "https://www.juntadeandalucia.es/medioambiente/portal/web/ventanadelvisitante/detalle-buscador-mapa/-/asset_publisher/Jlbxh2qB3NwR/content/la-resinera/255035",
+    "publisher": "Junta de Andalucía, exact public lookout and directly visible chimney"
+   }
+  },
+  {
+   "id": "osm:n2662887469",
+   "name": "Monumento al Minero, Alquife",
+   "category": "sculpture",
+   "mechanic": "identify",
+   "lat": 37.178341,
+   "lng": -3.114678,
+   "areaId": "ES:municipality:18018",
+   "title": {
+    "es": "¿Qué transporta la vagoneta?",
+    "en": "What does the cart carry?"
+   },
+   "clue": {
+    "es": "Observa la carga de la vagoneta de la escultura. ¿Qué transportaba el minero?",
+    "en": "Look at the cart's load. What did the miner transport?"
+   },
+   "reveal": {
+    "es": "El mineral de hierro de Alquife se llevaba hasta el puerto de Almería."
+   },
+   "source": {
+    "url": "https://alquife.es/municipio/historia-de-la-ciudad/",
+    "publisher": "Ayuntamiento de Alquife, monument and local iron industry"
+   }
+  },
+  {
+   "id": "osm:n3020434493",
+   "name": "Fuente del Vino de Cádiar",
+   "category": "monument",
+   "mechanic": "match",
+   "lat": 36.944302,
+   "lng": -3.1802,
+   "areaId": "ES:municipality:18035",
+   "title": {
+    "es": "Los Cuatro Amigos de la Fuente",
+    "en": "The Four Friends of the Fountain"
+   },
+   "clue": {
+    "es": "Cuenta los pilares de la Fuente del Vino. Si cada uno representara a alguien del pueblo, ¿cuántas personas recordarían?",
+    "en": "Count the pillars of the Wine Fountain. If each one represented someone from the town, how many people would be remembered?"
+   },
+   "reveal": {
+    "es": "Cada uno de los cuatro pilares recuerda a uno de los amigos que fundaron la fuente."
+   },
+   "source": {
+    "url": "https://cadiar.es/cadiar/lugares-de-interes-cadiar/#:~:text=La%20Fuente%20del%20Vino",
+    "publisher": "Ayuntamiento de Cádiar, exact sculptural description and geolocated map link"
+   }
+  },
+  {
+   "id": "osm:n323557352",
+   "name": "Estatua sentada de Fray Leopoldo en la plaza",
+   "category": "artwork",
+   "mechanic": "identify",
+   "lat": 36.632686,
+   "lng": -5.202782,
+   "areaId": "ES:municipality:29014",
+   "title": {
+    "es": "La figura de bronce y la vara",
+    "en": "The Bronze Figure and the Stick"
+   },
+   "clue": {
+    "es": "Mira la figura sentada. ¿Qué oficio se asocia con una vara y un pastor?",
+    "en": "Look at the seated figure. What occupation is associated with a stick and a shepherd?"
+   },
+   "reveal": {
+    "es": "Venancio Sánchez retrató el antiguo oficio de pastor de fray Leopoldo."
+   },
+   "source": {
+    "url": "https://www.diocesismalaga.es/cms/media/pdfs/1422.pdf#page=1",
+    "publisher": "Diócesis de Málaga, exact statue photo and sculptor’s intent"
+   }
+  },
+  {
+   "id": "osm:n3845209735",
+   "name": "Mirador sobre las Canteras Romanas de Cartagena",
+   "category": "viewpoint",
+   "mechanic": "trace",
+   "lat": 37.614835,
+   "lng": -1.043457,
+   "areaId": "ES:municipality:30016",
+   "title": {
+    "es": "El Mirador de las Canteras",
+    "en": "The Viewpoint of the Quarries"
+   },
+   "clue": {
+    "es": "Sigue una capa clara de arenisca desde el mirador de la calle Amazonas.",
+    "en": "Follow a layer of light-colored sandstone from the Amazonas Street viewpoint."
+   },
+   "reveal": {
+    "es": "La arenisca amarilla de Canteras se usó para construir parte del Teatro Romano de Cartagena."
+   },
+   "source": {
+    "url": "https://urbanismo.cartagena.es/medionatural/Areas/385/Itinerario%20geol%C3%B3gico%20%20Canteras%20romanas%20Cartagena.pdf#page=8",
+    "publisher": "Ayuntamiento de Cartagena, itinerario geológico, parada 3"
+   }
+  },
+  {
+   "id": "osm:n4416317692",
+   "name": "Rótulo de la Sobrina de las Trejas",
+   "category": "other_named",
+   "mechanic": "predict",
+   "lat": 36.45665,
+   "lng": -5.927676,
+   "areaId": "ES:municipality:11023",
+   "title": {
+    "es": "El Aroma de la Sobrina",
+    "en": "The Aroma of the Niece"
+   },
+   "clue": {
+    "es": "Busca el rótulo de la Sobrina de las Trejas. ¿Qué especia dirías que se cuela en su alfajor de miel: cilantro o pimienta negra?",
+    "en": "Find the sign of the Sobrina de las Trejas. What spice would you say is used in her honey cake: cilantro or black pepper?"
+   },
+   "reveal": {
+    "es": "Cilantro tostado y molido."
+   },
+   "source": {
+    "url": "https://www.iaph.es/paisajes-culturales-conocimientos-tradicionales-cambio-climatico/atlas/alfajores-en-medina-sidonia/",
+    "publisher": "IAPH · Atlas del patrimonio inmaterial"
+   }
+  },
+  {
+   "id": "osm:n4439327984",
+   "name": "Mirador de Jerez del Marquesado",
+   "category": "viewpoint",
+   "mechanic": "compare",
+   "lat": 37.196835,
+   "lng": -3.167805,
+   "areaId": "ES:municipality:18108",
+   "title": {
+    "es": "Los montículos de Alquife",
+    "en": "The Mining Mounds of Alquife"
+   },
+   "clue": {
+    "es": "Mira los montículos mineros al fondo. ¿Cuál de los dos metales acabó en pesetas?",
+    "en": "Look at the mining mounds in the distance. Which of the two metals ended up in pesetas?"
+   },
+   "reveal": {
+    "es": "De la mina cercana de Santa Constanza salió cobre para acuñar pesetas."
+   },
+   "source": {
+    "url": "https://www.juntadeandalucia.es/medioambiente/contenidoExterno/rutasysenderosSierraNevada/tramo21--2.html",
+    "publisher": "Junta de Andalucía, exact public lookout and two named mining landscapes"
+   }
+  },
+  {
+   "id": "osm:n4482282022",
+   "name": "Baños de Aldeire",
+   "category": "other_named",
+   "mechanic": "predict",
+   "lat": 37.161335,
+   "lng": -3.073639,
+   "areaId": "ES:municipality:18010",
+   "title": {
+    "es": "Los Baños del Tiempo",
+    "en": "The Baths of Time"
+   },
+   "clue": {
+    "es": "Mira la pendiente de la calle del Baño entre el caserío y el río de los Molinos. ¿Qué encontrarías si caminara hacia el río?",
+    "en": "Look at the slope of the street of the Bath between the village and the Molinos River. What would you find if you walked toward the river?"
+   },
+   "reveal": {
+    "es": "Los baños nazaríes estaban en la antigua entrada de Aldeire y funcionaron hasta 1566."
+   },
+   "source": {
+    "url": "https://aldeire.es/banos-arabes/",
+    "publisher": "Ayuntamiento de Aldeire, proyecto de rehabilitación"
+   }
+  },
+  {
+   "id": "osm:n4609441009",
+   "name": "Mirador de Fuente Paloma",
+   "category": "viewpoint",
+   "mechanic": "decode",
+   "lat": 37.029246,
+   "lng": -2.994763,
+   "areaId": "ES:municipality:04020",
+   "title": {
+    "es": "El balcón de las costas africanas",
+    "en": "The Balcony of African Shores"
+   },
+   "clue": {
+    "es": "Busca la placa de azulejos en el mirador de Fuente Paloma. ¿Qué continente aparece escrito en el texto?",
+    "en": "Find the ceramic plaque at Mirador de Fuente Paloma. What continent is written in the text?"
+   },
+   "reveal": {
+    "es": "Francisco Villaespesa imaginó la Alpujarra como un balcón que mira a las costas de África."
+   },
+   "source": {
+    "url": "https://andorreandoporelmundo.com/2021/02/que-visitar-ver-y-hacer-en-bayarcal-almeria/",
+    "publisher": "Original location photographs and transcription of the exact Bayárcal ceramic plaque"
+   }
+  },
+  {
+   "id": "osm:n4749177170",
+   "name": "Agustín de Foxá",
+   "category": "memorial",
+   "mechanic": "reconstruct",
+   "lat": 40.418501,
+   "lng": -3.678565,
+   "areaId": "ES:neighborhood:28079:034",
+   "title": {
+    "es": "El Escudo de la Memoria",
+    "en": "The Memorial Shield"
+   },
+   "clue": {
+    "es": "Busca el escudo en bronce sobre el texto conmemorativo.",
+    "en": "Look for the bronze shield above the commemorative text."
+   },
+   "reveal": {
+    "es": "Un escudo en bronce de la Sociedad General de Autores (SGAE), que fue la promotora, se coloca por encima del texto conmemorativo."
+   },
+   "source": {
+    "url": "https://patrimonioypaisaje.madrid.es/sites/v/index.jsp?vgnextchannel=8fac3cb702aa4510VgnVCM1000008a4a900aRCRD&vgnextoid=82b8091d1b9c4510091d1b9c45102e085a0aRCRD",
+    "publisher": "Ayuntamiento de Madrid"
+   }
+  },
+  {
+   "id": "osm:n5383807279",
+   "name": "Carlos Lezcano",
+   "category": "memorial",
+   "mechanic": "reconstruct",
+   "lat": 40.414494,
+   "lng": -3.710929,
+   "areaId": "ES:neighborhood:28079:011",
+   "title": {
+    "es": "Lápida de Carlos Lezcano",
+    "en": "Carlos Lezcano's Tombstone"
+   },
+   "clue": {
+    "es": "Busca la lápida en la casa donde vivió, cerca de la plaza de la Catedral.",
+    "en": "Find the tombstone in the house where he lived, near the Cathedral Square."
+   },
+   "reveal": {
+    "es": "En octubre de 1971 se realizó en el Museo de Arte Contemporáneo una exposición antológica de su obra.Lápida instalada en la casa donde vivió, patrocinada por el Ayuntamiento de Madrid en el quincuagésimo cuarto aniversario de su muerte."
+   },
+   "source": {
+    "url": "https://patrimonioypaisaje.madrid.es/sites/v/index.jsp?vgnextchannel=8fac3cb702aa4510VgnVCM1000008a4a900aRCRD&vgnextoid=0ca8091d1b9c4510091d1b9c45102e085a0aRCRD",
+    "publisher": "Ayuntamiento de Madrid"
+   }
+  },
+  {
+   "id": "osm:n5581891769",
+   "name": "Placa de la reconstrucción en Santa Cruz del Comercio",
+   "category": "monument",
+   "mechanic": "decode",
+   "lat": 37.060499,
+   "lng": -3.976531,
+   "areaId": "ES:municipality:18174",
+   "title": {
+    "es": "La placa de la caridad",
+    "en": "The Charity Plaque"
+   },
+   "clue": {
+    "es": "Busca la palabra CARIDAD en la placa del Ayuntamiento. ¿Qué palabra añadiría el pueblo?",
+    "en": "Look for the word CARIDAD on the town hall plaque. What word would the town add?"
+   },
+   "reveal": {
+    "es": "El pueblo tomó el nombre Santa Cruz del Comercio en agradecimiento a los comerciantes de Madrid que ayudaron a reconstruirlo."
+   },
+   "source": {
+    "url": "https://www.juntadeandalucia.es/sites/default/files/inline-files/2023/07/02%20Listado%20GR_0.pdf#page=233",
+    "publisher": "Junta de Andalucía, inventario GR-SCC-001"
+   }
+  },
+  {
+   "id": "osm:n5810941407",
+   "name": "Monumento a Pedro Antonio de Alarcón",
+   "category": "memorial",
+   "mechanic": "imagine",
+   "lat": 37.18508,
+   "lng": -3.606286,
+   "areaId": "ES:neighborhood:18087:doctores-plaza-de-toros",
+   "title": {
+    "es": "Alarcón y el Baile",
+    "en": "Alarcón and the Dance"
+   },
+   "clue": {
+    "es": "Busca a Alarcón con el libro abierto. Si una página se volviera baile, ¿empezaría con una vuelta o con un zapateado?",
+    "en": "Find Alarcón with the book open. If a page turned into a dance, would it start with a turn or a tap?"
+   },
+   "reveal": {
+    "es": "Manuel de Falla convirtió la novela El sombrero de tres picos de Alarcón en un ballet con trajes diseñados por Picasso."
+   },
+   "source": {
+    "url": "https://www.manueldefalla.com/es/obras/obras-escenicas/el-sombrero-de-tres-picos",
+    "publisher": "Fundación Archivo Manuel de Falla, original work record matched to the municipal avenue bronze and eyewitness field description"
+   }
+  },
+  {
+   "id": "osm:n6374572400",
+   "name": "Monumento a Relampaguito",
+   "category": "sculpture",
+   "mechanic": "predict",
+   "lat": 36.846269,
+   "lng": -2.461747,
+   "areaId": "ES:neighborhood:04013:1663",
+   "title": {
+    "es": "El Relámpago y la Pausa",
+    "en": "The Flash and the Break"
+   },
+   "clue": {
+    "es": "Busca a Relampaguito junto a la puerta grande. Imagina que tienes un asiento dentro. ¿Qué merienda llevarías para compartir?",
+    "en": "Find Relampaguito by the main gate. Imagine you have a seat inside. What snack would you bring to share?"
+   },
+   "reveal": {
+    "es": "Durante la feria se hace una pausa entre el tercer y el cuarto toro para que el público meriende."
+   },
+   "source": {
+    "url": "https://almeriaciudad.es/actualidad/almeria-2019-y-el-foro-3-taurinos-3-ponen-en-valor-la-merienda-de-los-toros-como-recurso",
+    "publisher": "Ayuntamiento de Almería, local snack tradition; location independently documented by inauguration report"
+   }
+  },
+  {
+   "id": "osm:n6463060085",
+   "name": "Museo Ramón Gaya",
+   "category": "museum",
+   "mechanic": "match",
+   "lat": 37.985209,
+   "lng": -1.132577,
+   "areaId": "ES:neighborhood:30030:22",
+   "title": {
+    "es": "Las Rejas de la Paloma",
+    "en": "The Dove's Grille"
+   },
+   "clue": {
+    "es": "Mira las rejas que sobresalen de la fachada de la Casa Palarea. ¿Qué forma te recuerdan?",
+    "en": "Look at the grilles that protrude from the façade of the Casa Palarea. What shape do they remind you of?"
+   },
+   "reveal": {
+    "es": "La Casa Palarea conservó sus rejas curvas y se convirtió en museo para albergar las obras donadas por Ramón Gaya e Isabel Verdejo."
+   },
+   "source": {
+    "url": "https://www.turismodemurcia.es/es/ruta-del-museo-de-la-ciudad-al-almudi",
+    "publisher": "Turismo de Murcia, ruta municipal de arquitectura y museos"
+   }
+  },
+  {
+   "id": "osm:n6524123450",
+   "name": "Fernando Quiñones",
+   "category": "memorial",
+   "mechanic": "trace",
+   "lat": 36.52863,
+   "lng": -6.30536,
+   "areaId": "ES:neighborhood:11012:1591",
+   "title": {
+    "es": "El escritor de bronce y la promesa de La Caleta",
+    "en": "The Bronze Writer and the Promise of La Caleta"
+   },
+   "clue": {
+    "es": "Mira hacia donde mira el escritor de bronce. ¿Qué lugar le enseñarías a alguien que llega por primera vez?",
+    "en": "Look where the bronze writer is looking. What place would you show someone arriving for the first time?"
+   },
+   "reveal": {
+    "es": "Fernando Quiñones escribió sobre Cádiz y llegó a ofrecerle la ciudad como regalo a su mujer Nadia."
+   },
+   "source": {
+    "url": "https://www.lavozdelsur.es/cultura/hitos-cadiz/escultura-fernando-quinones-en-cadiz_345556_102.html",
+    "publisher": "Original current field photos by Hitos Cádiz; corroborated by municipal culture and municipal consortium"
+   }
+  },
+  {
+   "id": "osm:n6711184277",
+   "name": "Monumento Homenaje a Manuel Cano",
+   "category": "memorial",
+   "mechanic": "trace",
+   "lat": 37.177447,
+   "lng": -3.612142,
+   "areaId": "ES:neighborhood:18087:camino-de-ronda",
+   "title": {
+    "es": "La Guitarra de Manuel Cano",
+    "en": "Manuel Cano's Guitar"
+   },
+   "clue": {
+    "es": "Mira el contorno de guitarra en hierro forjado sobre el pedestal.",
+    "en": "Find the outline of a guitar made of forged iron on the pedestal."
+   },
+   "reveal": {
+    "es": "El artesano granadino Antonio Salazar forjó la figura y Manuel Cano fue el primer catedrático de guitarra flamenca."
+   },
+   "source": {
+    "url": "https://www.granada.org/inet/patrimonio.nsf/a5dfb6f709999416c12577b20034c0e3/2c185bce32a4f14ac12577ab0025c28f!OpenDocument",
+    "publisher": "Ayuntamiento de Granada, Inventario General de Bienes y Derechos, pieza 3.0.1548.11"
+   }
+  },
+  {
+   "id": "osm:n6733525635",
+   "name": "54. Plaza Altamira",
+   "category": "fountain",
+   "mechanic": "imagine",
+   "lat": 36.84193,
+   "lng": -2.45592,
+   "areaId": "ES:neighborhood:04013:1650",
+   "title": {
+    "es": "La Silueta del Animal",
+    "en": "The Silhouette of the Animal"
+   },
+   "clue": {
+    "es": "Mira las formas en el metal curvo. ¿Qué animal se esconde allí?",
+    "en": "Look at the shapes on the curved metal. What animal is hiding there?"
+   },
+   "reveal": {
+    "es": "Aprovecharon los relieves naturales de la roca."
+   },
+   "source": {
+    "url": "https://w3.ual.es/Universidad/GabPrensa/dossier2009/febrero2009/DOSSIER%20DE%20PRENSA%2007%20FEB%20Y%2008%20FEB.pdf#page=11",
+    "publisher": "Universidad de Almería · archivo de prensa con la inauguración"
+   }
+  },
+  {
+   "id": "osm:n6747325313",
+   "name": "l'Acollidora",
+   "category": "sculpture",
+   "mechanic": "decode",
+   "lat": 41.360352,
+   "lng": 2.101824,
+   "areaId": "ES:municipality:08101",
+   "title": {
+    "es": "La Escultura del Tarannà",
+    "en": "The Tarannà Sculpture"
+   },
+   "clue": {
+    "es": "Busca l'escultura de bronze damunt un pilar quadrat al centre de la Rambla Just Oliveras.",
+    "en": "Find the bronze sculpture on a square pillar at the center of Rambla Just Oliveras."
+   },
+   "reveal": {
+    "es": "Escultura de bronze damunt un pilar de secció quadrangular situada al bell mig de la Rambla Just Oliveras, a l'alçada del carrer de la Casa Nova."
+   },
+   "source": {
+    "url": "https://patrimonicultural.diba.cat/element/lacollidora",
+    "publisher": "Diputació de Barcelona, Oficina de Patrimoni Cultural"
+   }
+  },
+  {
+   "id": "osm:n6858846682",
+   "name": "Casa del Poeta",
+   "category": "museum",
+   "mechanic": "sequence",
+   "lat": 36.839048,
+   "lng": -2.468096,
+   "areaId": "ES:neighborhood:04013:1669",
+   "title": {
+    "es": "La casa que conecta la oscuridad con la luz",
+    "en": "The House That Connects Darkness to Light"
+   },
+   "clue": {
+    "es": "Mira hacia abajo desde la calle: los pequeños vanos enrejados junto al zócalo de la Casa del Poeta.",
+    "en": "Look down from the street: the small latticed openings next to the base of the Casa del Poeta."
+   },
+   "reveal": {
+    "es": "José Ángel Valente concibió su casa de Almería como un tránsito simbólico del sótano oscuro a la luz de la azotea."
+   },
+   "source": {
+    "url": "https://turismoalmeria.com/interes/casa-del-poeta-jose-angel-valente",
+    "publisher": "Turismo Costa de Almería y Camina del Ayuntamiento de Almería"
+   }
+  },
+  {
+   "id": "osm:n7238438456",
+   "name": "Museo Etnográfico Carlos Soriano",
+   "category": "museum",
+   "mechanic": "identify",
+   "lat": 38.076496,
+   "lng": -1.243901,
+   "areaId": "ES:municipality:30027",
+   "title": {
+    "es": "La Campana de la Ley",
+    "en": "The Bell of the Law"
+   },
+   "clue": {
+    "es": "Busca el hueco con una campana sobre la fachada. ¿Qué edificio de la colonia indica: una escuela, una ermita o un almacén?",
+    "en": "Find the gap with a bell on the facade. Which building of the colony indicates: a school, a chapel or a warehouse?"
+   },
+   "reveal": {
+    "es": "La ley exigía construir una ermita."
+   },
+   "source": {
+    "url": "https://www.regmurcia.com/servlet/s.Sl?r=CeAP-660-PORTADA_CENTRO_AMPLIADO&sit=a%2C267%2Cc%2C522%2Cm%2C1075",
+    "publisher": "Región de Murcia Digital · Casa de Don Carlos Soriano"
+   }
+  },
+  {
+   "id": "osm:n7991436458",
+   "name": "Homenaje al Abanderado de Pinos del Valle",
+   "category": "sculpture",
+   "mechanic": "imagine",
+   "lat": 36.913206,
+   "lng": -3.553272,
+   "areaId": "ES:municipality:18910",
+   "title": {
+    "es": "La bandera que gira",
+    "en": "The Rotating Flag"
+   },
+   "clue": {
+    "es": "Mira la curva de la bandera de la estatua. Imagina que vuelve a moverse. ¿Por dónde seguiría su giro?",
+    "en": "Look at the curve of the flag on the statue. Imagine it moves again. Which way would it continue to turn?"
+   },
+   "reveal": {
+    "es": "En Pinos del Valle los abanderados hacen girar la bandera durante las fiestas de San Roque."
+   },
+   "source": {
+    "url": "https://www.adurcal.com/enlaces/mancomunidad/guia/pinar/abanderado/index.htm",
+    "publisher": "Mancomunidad gallery of Pilar Soto’s exact outdoor sculpture"
+   }
+  },
+  {
+   "id": "osm:n8205418873",
+   "name": "Plaza de la Candela, Casa Consistorial",
+   "category": "other_named",
+   "mechanic": "estimate",
+   "lat": 37.627641,
+   "lng": -7.024288,
+   "areaId": "ES:municipality:21075",
+   "title": {
+    "es": "La Candela que dura más de dos semanas",
+    "en": "The Candle That Lasts More Than Two Weeks"
+   },
+   "clue": {
+    "es": "Mira el espacio abierto frente al Ayuntamiento. ¿Dura unas horas o más de dos semanas?",
+    "en": "Look at the open space in front of the Town Hall. Does it last a few hours or more than two weeks?"
+   },
+   "reveal": {
+    "es": "La Candela de San Sebastián es una hoguera de madera de encina que los vecinos pueden mantener más de 15 días."
+   },
+   "source": {
+    "url": "https://www.diphuelva.es/servicios/municipios?idMuni=25651",
+    "publisher": "Diputación de Huelva, municipal inventory of local celebrations"
+   }
+  },
+  {
+   "id": "osm:n8540945624",
+   "name": "Fuente Grande",
+   "category": "fountain",
+   "mechanic": "reconstruct",
+   "lat": 36.901217,
+   "lng": -5.168139,
+   "areaId": "ES:municipality:11002",
+   "title": {
+    "es": "¿Quién llenaba el estanque?",
+    "en": "Who filled the pool?"
+   },
+   "clue": {
+    "es": "Mira el gran estanque rectangular y piensa: ¿dónde detendrían los aguadores?",
+    "en": "Look at the large rectangular pool and imagine: where would the water carriers stop?"
+   },
+   "reveal": {
+    "es": "Aguadores; quienes recorrían las calles de Alcalá."
+   },
+   "source": {
+    "url": "https://www.alcaladelvalle.es/images/Documentacion/AF_REVISTA_ALCALA_2019_1-24-29.pdf#page=5",
+    "publisher": "Ayuntamiento de Alcalá del Valle, Revista de la Feria de San Roque (Manuel Jiménez Pulido)"
+   }
+  },
+  {
+   "id": "osm:n8932402591",
+   "name": "Fuente de las Mercedes",
+   "category": "monument",
+   "mechanic": "sequence",
+   "lat": 37.47021,
+   "lng": -2.218589,
+   "areaId": "ES:municipality:04070",
+   "title": {
+    "es": "El lavadero de las Mercedes",
+    "en": "The Lavatory of the Mercedes"
+   },
+   "clue": {
+    "es": "Mira el lavadero junto a los caños. ¿Adónde crees que mandaban el agua después?",
+    "en": "Look at the lavatory next to the pipes. Where do you think the water was sent next?"
+   },
+   "reveal": {
+    "es": "El agua pasaba por el lavadero antes de acumularse en una balsa para el riego."
+   },
+   "source": {
+    "url": "https://andaluciarustica.com/oria.htm#fuente-de-las-mercedes-de-la-rambla-de-oria",
+    "publisher": "Andalucía Rústica, local site photograph and account of the double use for washing and irrigation"
+   }
+  },
+  {
+   "id": "osm:n9139679146",
+   "name": "Placa a la Colonia Santa Inés",
+   "category": "memorial",
+   "mechanic": "identify",
+   "lat": 36.725357,
+   "lng": -4.4681,
+   "areaId": "ES:neighborhood:29067:244",
+   "title": {
+    "es": "La Biblioteca y el Barrio Obrero",
+    "en": "The Library and the Working-Class Neighborhood"
+   },
+   "clue": {
+    "es": "Mira la placa azul: ¿qué se fabricaba en Santa Inés?",
+    "en": "Look at the blue plaque: What was made in Santa Inés?"
+   },
+   "reveal": {
+    "es": "El edificio de la biblioteca abrió como Casa de Socorro para el barrio obrero de Santa Inés."
+   },
+   "source": {
+    "url": "https://bibliotecas.malaga.eu/es/nuestras-bibliotecas/biblioteca-jose-maria-hinojosa-colonia-santa-ines/",
+    "publisher": "Ayuntamiento de Málaga, municipal library operator and historical use paired with exact municipal plaque photograph"
+   }
+  },
+  {
+   "id": "osm:n9567052873",
+   "name": "Monumento a Agustín Lara",
+   "category": "sculpture",
+   "mechanic": "predict",
+   "lat": 37.163781,
+   "lng": -3.596425,
+   "areaId": "ES:neighborhood:18087:zaidin-vergeles",
+   "title": {
+    "es": "¿Conocía Granada antes de escribirla?",
+    "en": "Did He Know Granada Before Writing About It?"
+   },
+   "clue": {
+    "es": "Mira el teclado y el brazo levantado de Agustín Lara. ¿Crees que ya conocía Granada cuando escribió la canción sobre la ciudad?",
+    "en": "Look at the keyboard and raised arm of Agustín Lara. Do you think he already knew Granada when he wrote the song about the city?"
+   },
+   "reveal": {
+    "es": "Agustín Lara escribió su canción Granada en México mucho antes de visitar la ciudad."
+   },
+   "source": {
+    "url": "https://www.granada.org/inet/patrimonio.nsf/wwtod/CF8082F5DB43A9DEC12577AB0025C291",
+    "publisher": "Ayuntamiento de Granada, monument and keyboard, checked alongside 1954 press archive and GranadaiMedia"
+   }
+  },
+  {
+   "id": "osm:n9593051417",
+   "name": "Félix Lope de Vega Carpio",
+   "category": "memorial",
+   "mechanic": "compare",
+   "lat": 40.41959,
+   "lng": -3.711475,
+   "areaId": "ES:neighborhood:28079:011",
+   "title": {
+    "es": "El poeta de la lengua",
+    "en": "The Poet of the Language"
+   },
+   "clue": {
+    "es": "Busca el nombre completo del poeta en la placa de piedra, compara con el dato del año de nacimiento.",
+    "en": "Find the full name of the poet on the stone plaque, compare with the birth year data."
+   },
+   "reveal": {
+    "es": "Félix Lope de Vega y Carpio (1562 -1635) es uno de los máximos representantes de la lengua española de todos los tiempos."
+   },
+   "source": {
+    "url": "https://patrimonioypaisaje.madrid.es/sites/v/index.jsp?vgnextchannel=8fac3cb702aa4510VgnVCM1000008a4a900aRCRD&vgnextoid=6408091d1b9c4510091d1b9c45102e085a0aRCRD",
+    "publisher": "Ayuntamiento de Madrid"
+   }
+  },
+  {
+   "id": "osm:n961000741",
+   "name": "Teatre Joventut",
+   "category": "music_venue",
+   "mechanic": "trace",
+   "lat": 41.37259,
+   "lng": 2.117863,
+   "areaId": "ES:municipality:08101",
+   "title": {
+    "es": "El Lloc del Cinema",
+    "en": "The Place of the Cinema"
+   },
+   "clue": {
+    "es": "Observa la simetria de la façana i busca la tribuna al primer pis.",
+    "en": "Look at the symmetry of the façade and find the balcony on the first floor."
+   },
+   "reveal": {
+    "es": "Construït amb un clar llenguatge racionalista amb la simetria marcada, en façana, per una rotonda o tribuna en el primer pis, línies senzilles i rectes i el parament completament llis i sense ornamentacions."
+   },
+   "source": {
+    "url": "https://patrimonicultural.diba.cat/element/teatre-joventut",
+    "publisher": "Diputació de Barcelona, Oficina de Patrimoni Cultural"
+   }
+  },
+  {
+   "id": "osm:n9644167117",
+   "name": "Puente Romano de la Molina",
+   "category": "other_named",
+   "mechanic": "decode",
+   "lat": 36.882553,
+   "lng": -4.850893,
+   "areaId": "ES:municipality:29018",
+   "title": {
+    "es": "El Puente de la Molina",
+    "en": "The Bridge of La Molina"
+   },
+   "clue": {
+    "es": "Observa los tres arcos de piedra del Puente de la Molina. ¿Qué detalle sería clave en un escudo?",
+    "en": "Look at the three stone arches of the Molina Bridge. What detail would be key in a coat of arms?"
+   },
+   "reveal": {
+    "es": "En el escudo de Ardales este puente aparece entre los castillos de Ardales y Turón."
+   },
+   "source": {
+    "url": "https://www.juntadeandalucia.es/export/drupaljda/libro_simbolos_andalucia_3edicion.pdf#page=484",
+    "publisher": "Junta de Andalucía, authoritative symbolism matched to provincial bridge survey"
+   }
+  },
+  {
+   "id": "osm:n9792457475",
+   "name": "Museo Minero, antiguo lavadero de El Granado",
+   "category": "museum",
+   "mechanic": "reconstruct",
+   "lat": 37.521871,
+   "lng": -7.418239,
+   "areaId": "ES:municipality:21037",
+   "title": {
+    "es": "La historia en el arco",
+    "en": "The History in the Arch"
+   },
+   "clue": {
+    "es": "Mira la fachada con vanos de arcos y imagina el viaje del mineral.",
+    "en": "Look at the facade with arched openings and imagine the journey of the mineral."
+   },
+   "reveal": {
+    "es": "Antiguo lavadero, habilitado como espacio expositivo sobre la minería."
+   },
+   "source": {
+    "url": "https://www.juntadeandalucia.es/sites/default/files/inline-files/2022/09/02%20Listado%20HU.pdf#page=90",
+    "publisher": "Junta de Andalucía, Estado del Patrimonio Edificatorio y Urbano de Huelva"
+   }
+  },
+  {
+   "id": "osm:r16394624",
+   "name": "Castañar de Huéneja, Área Recreativa Los Castaños",
+   "category": "picnic_site",
+   "mechanic": "estimate",
+   "lat": 37.162958,
+   "lng": -2.952231,
+   "areaId": "ES:municipality:18097",
+   "title": {
+    "es": "El Tronco de los Sueños",
+    "en": "The Trunk of Dreams"
+   },
+   "clue": {
+    "es": "Mira los castaños desde el sendero. Elige un tronco y calcula cuántas personas, con los brazos abiertos, harían falta para rodearlo.",
+    "en": "Look at the chestnuts from the path. Choose a trunk and estimate how many people, with arms outstretched, would be needed to encircle it."
+   },
+   "reveal": {
+    "es": "Según la guía del parque algunos castaños de Huéneja necesitan cinco o seis personas para rodear el tronco."
+   },
+   "source": {
+    "url": "https://www.juntadeandalucia.es/medioambiente/contenidoExterno/rutasysenderosSierraNevada/sendero-5.html",
+    "publisher": "Parque Nacional de Sierra Nevada, itinerario oficial Molinos de Isfalada"
+   }
+  },
+  {
+   "id": "osm:r20199727",
+   "name": "Plaza de la Iglesia de Murtas",
+   "category": "memorial",
+   "mechanic": "reconstruct",
+   "lat": 36.887172,
+   "lng": -3.108395,
+   "areaId": "ES:municipality:18141",
+   "title": {
+    "es": "La Plaza de la Iglesia y el Pueblo Trovo",
+    "en": "The Church Plaza and the Trovo Town"
+   },
+   "clue": {
+    "es": "Mira la plaza y elige algo que veas. Piensa en una palabra que rime con eso. Ya tienes el comienzo de un verso.",
+    "en": "Look at the plaza and choose something you see. Think of a word that rhymes with it. You now have the start of a verse."
+   },
+   "reveal": {
+    "es": "En esta plaza se celebró el reconocimiento de Murtas como Pueblo Trovo con versos improvisados."
+   },
+   "source": {
+    "url": "https://mecenazgo.ugr.es/murtas-se-convierte-en-pueblo-trovo-una-celebracion-por-la-cultura-oral-y-la-identidad-alpujarrena/",
+    "publisher": "Universidad de Granada, event co-organizer and oral poetry chair"
+   }
+  },
+  {
+   "id": "osm:r8055574",
+   "name": "Plaza de las Flores",
+   "category": "plaza",
+   "mechanic": "imagine",
+   "lat": 36.530975,
+   "lng": -6.297246,
+   "areaId": "ES:neighborhood:11012:1614",
+   "title": {
+    "es": "La Escalinata del Carnaval",
+    "en": "The Carnival Staircase"
+   },
+   "clue": {
+    "es": "Mira la escalinata de Correos. ¿Dónde te pondrías a cantar para que te viera toda la plaza?",
+    "en": "Look at the Correos staircase. Where would you stand to be seen by the whole square?"
+   },
+   "reveal": {
+    "es": "En el Carnaval de Cádiz, las agrupaciones callejeras cantan desde la escalinata de Correos."
+   },
+   "source": {
+    "url": "https://www.juntadeandalucia.es/boja/2019/240/43.html",
+    "publisher": "Junta de Andalucía, Carnival heritage decree, section 4 public performance sites"
+   }
+  },
+  {
+   "id": "osm:r8910078",
+   "name": "Monumento de Bernardo Caro, Plaza de España",
+   "category": "artwork",
+   "mechanic": "decode",
+   "lat": 37.029144,
+   "lng": -4.33803,
+   "areaId": "ES:municipality:29097",
+   "title": {
+    "es": "Las velas de la separación",
+    "en": "The Candles of Separation"
+   },
+   "clue": {
+    "es": "Busca las dos fechas de la placa en la escultura. ¿Cuántas velas llevaría una tarta para el aniversario que celebraron aquí?",
+    "en": "Find the two dates on the plaque of the sculpture. How many candles would a cake have for the anniversary celebrated here?"
+   },
+   "reveal": {
+    "es": "Bernardo Caro dedicó la obra al pueblo de sus padres por 150 años de separación de Archidona."
+   },
+   "source": {
+    "url": "https://lasfuentesdemipueblo.blogspot.com/2023/11/villanueva-del-trabuco-3-fuente-de-la.html",
+    "publisher": "Local photo essay of the original monument, its plaque and Caro’s family"
+   }
+  },
+  {
+   "id": "osm:w1000454404",
+   "name": "Plaza de la Coronación",
+   "category": "plaza",
+   "mechanic": "compare",
+   "lat": 37.360357,
+   "lng": -6.394947,
+   "areaId": "ES:municipality:21030",
+   "title": {
+    "es": "La Torre de la Iglesia",
+    "en": "The Church Tower"
+   },
+   "clue": {
+    "es": "Mira hacia arriba y compara los cuerpos de la torre. ¿Qué forma se repite?",
+    "en": "Look up and compare the bodies of the tower. What shape repeats?"
+   },
+   "reveal": {
+    "es": "Se inspira en el prototipo de la Giralda."
+   },
+   "source": {
+    "url": "https://www.chucena.es/es/turismo/monumentos/edificios-religiosos/",
+    "publisher": "Ayuntamiento de Chucena"
+   }
+  },
+  {
+   "id": "osm:w1005571872",
+   "name": "Plaza Cruz de Humilladero",
+   "category": "plaza",
+   "mechanic": "predict",
+   "lat": 36.711853,
+   "lng": -4.440861,
+   "areaId": "ES:neighborhood:29067:140",
+   "title": {
+    "es": "La Cruz de los Escalones",
+    "en": "The Staircase Cross"
+   },
+   "clue": {
+    "es": "Cuenta los bloques escalonados que forman la base de la cruz en la glorieta. ¿Qué figura te sugieren?",
+    "en": "Count the stepped blocks that form the base of the cross in the glorieta. What figure do they suggest?"
+   },
+   "reveal": {
+    "es": "La cruz marcaba el cruce de los antiguos caminos de Cártama y Churriana y lleva el escudo de los frailes mínimos."
+   },
+   "source": {
+    "url": "https://www.emasa.es/fuente/fuente-de-la-cruz-de-humilladero/",
+    "publisher": "EMASA, ficha y foto de la fuente municipal"
+   }
+  },
+  {
+   "id": "osm:w1067505362",
+   "name": "Plaza de la Constitución",
+   "category": "plaza",
+   "mechanic": "identify",
+   "lat": 37.091977,
+   "lng": -3.634691,
+   "areaId": "ES:municipality:18149",
+   "title": {
+    "es": "La figura rojiza",
+    "en": "The Red Figure"
+   },
+   "clue": {
+    "es": "Busca junto a la fuente la figura rojiza que alza un brazo.",
+    "en": "Find the red figure raising an arm next to the fountain."
+   },
+   "reveal": {
+    "es": "Miguel Ruiz Jiménez modelaba de niño en el taller de su padre y reprodujo los jarrones de la Alhambra."
+   },
+   "source": {
+    "url": "https://www.bibliotecaspublicas.es/otura/Servicios/Interes-local.html",
+    "publisher": "Biblioteca Pública de Otura, ficha del Monumento a la Constitución y fotografía original"
+   }
+  },
+  {
+   "id": "osm:w1118889516",
+   "name": "Plaza de Abastos de Alosno",
+   "category": "market",
+   "mechanic": "reconstruct",
+   "lat": 37.54831,
+   "lng": -7.114615,
+   "areaId": "ES:municipality:21006",
+   "title": {
+    "es": "El mercado de ladrillo visto",
+    "en": "The Bricks and the Shape"
+   },
+   "clue": {
+    "es": "Mira cómo se eleva el edificio con secciones en obra de ladrillo visto.",
+    "en": "Spot how the building rises with sections in exposed brickwork."
+   },
+   "reveal": {
+    "es": "Edificio de planta trapezoidal, una altura y patio central con un pabellón, construido en 1895."
+   },
+   "source": {
+    "url": "https://www.juntadeandalucia.es/sites/default/files/inline-files/2022/09/02%20Listado%20HU.pdf#page=20",
+    "publisher": "Junta de Andalucía, Estado del Patrimonio Edificatorio y Urbano de Huelva"
+   }
+  },
+  {
+   "id": "osm:w1119653705",
+   "name": "Molino del Santo",
+   "category": "other_named",
+   "mechanic": "trace",
+   "lat": 37.516958,
+   "lng": -7.417509,
+   "areaId": "ES:municipality:21037",
+   "title": {
+    "es": "El Final del Paseo El Santo",
+    "en": "The End of Paseo El Santo"
+   },
+   "clue": {
+    "es": "Encuentra el antiguo molino de viento que marca el final del Paseo El Santo.",
+    "en": "Find the old windmill that marks the end of Paseo El Santo."
+   },
+   "reveal": {
+    "es": "Con el embellecimiento de la rotonda en esta entrada y la renovación de su iluminación se pretende hacer atractiva la entrada al municipio."
+   },
+   "source": {
+    "url": "https://www.beturia.es/es/proyectos-y-actividades/turismo-y-medio-ambiente/tursos-y-plan-turistico/",
+    "publisher": "Mancomunidad de Municipios Beturia, Plan Turístico"
+   }
+  },
+  {
+   "id": "osm:w1131617895",
+   "name": "Hospital de la Caridad",
+   "category": "historic_building",
+   "mechanic": "trace",
+   "lat": 37.59333,
+   "lng": -0.853569,
+   "areaId": "ES:municipality:30041",
+   "title": {
+    "es": "La Historia en los Ladrillos",
+    "en": "The History in the Bricks"
+   },
+   "clue": {
+    "es": "Mira las hileras de ladrillo en las esquinas y bajo el cornico.",
+    "en": "Spot the rows of bricks at the corners and below the cornice."
+   },
+   "reveal": {
+    "es": "Portmán's archaeological museum was a charity hospital to care for sick or injured miners. The Society of Hospital Charity ran the hospital and Sisters of Charity staffed it."
+   },
+   "source": {
+    "url": "https://destinoportman.com/recursos/museo-arqueologico/",
+    "publisher": "Ayuntamiento de La Unión / Destino Portmán"
+   }
+  },
+  {
+   "id": "osm:w118349018",
+   "name": "Parque de los Cinco Continentes",
+   "category": "park",
+   "mechanic": "compare",
+   "lat": 36.517866,
+   "lng": -6.278947,
+   "areaId": "ES:neighborhood:11012:1611",
+   "title": {
+    "es": "Jardín de los Cinco Continentes",
+    "en": "Garden of the Five Continents"
+   },
+   "clue": {
+    "es": "Mira las palmeras y los árboles anchos del jardín. ¿Cuántos tipos diferentes ves?",
+    "en": "Look at the fan-shaped palms and the wide-crowned trees in the garden. How many different types do you see?"
+   },
+   "reveal": {
+    "es": "El Ayuntamiento reunió plantas de cinco continentes para un jardín en la mediana de la avenida."
+   },
+   "source": {
+    "url": "https://josecelestinomutis.cadiz.es/es/portfolio/parque-de-los-cinco-continentes/",
+    "publisher": "Ayuntamiento de Cádiz, plano e inventario botánico de la Delegación de Parques y Jardines"
+   }
+  },
+  {
+   "id": "osm:w1200600892",
+   "name": "Plaza Escritor Francisco de Quevedo",
+   "category": "plaza",
+   "mechanic": "imagine",
+   "lat": 37.969052,
+   "lng": -1.210223,
+   "areaId": "ES:municipality:30005",
+   "title": {
+    "es": "El sueño, derecho a la educación",
+    "en": "The Dream, Right to Education"
+   },
+   "clue": {
+    "es": "Mira la almohada improvisada del niño y la bombilla. Usa las dos pistas para inventar un título de tres palabras para su sueño.",
+    "en": "Look at the improvised pillow of the child and the lamp. Use the two clues to invent a three-word title for his dream."
+   },
+   "reveal": {
+    "es": "El mural de Dan Ferrer se titula El sueño, derecho a la educación. Alcantarilla dedicó su festival a los derechos de la infancia."
+   },
+   "source": {
+    "url": "https://streetartcities.com/markers/39979",
+    "publisher": "Ruta municipal de grafiti de Alcantarilla y registro fotográfico de Street Art Cities"
+   }
+  },
+  {
+   "id": "osm:w1226926663",
+   "name": "Fuente del Dolmen, Montecorto",
+   "category": "artwork",
+   "mechanic": "reconstruct",
+   "lat": 36.81548,
+   "lng": -5.297306,
+   "areaId": "ES:municipality:29903",
+   "title": {
+    "es": "La losa y las piedras",
+    "en": "The Stone and the Stones"
+   },
+   "clue": {
+    "es": "Busca la losa entre las piedras verticales. ¿Qué piedras sostendrían mejor la losa?",
+    "en": "Find the horizontal stone among the vertical stones. What stones would best support the stone?"
+   },
+   "reveal": {
+    "es": "La Fuente del Dolmen se construyó en 2006 para recordar el agua y el pasado neolítico local."
+   },
+   "source": {
+    "url": "https://lugaresdemalaga.com/pueblo/montecorto.html#t-fuente-del-dolmen",
+    "publisher": "Field survey of Montecorto, four photos of the exact 2006 monument and plaza"
+   }
+  },
+  {
+   "id": "osm:w1296333007",
+   "name": "Calle Real de Armilla · vía única",
+   "category": "other_named",
+   "mechanic": "reconstruct",
+   "lat": 37.144428,
+   "lng": -3.624729,
+   "areaId": "ES:municipality:18021",
+   "title": {
+    "es": "¿Una vía o dos?",
+    "en": "One Track or Two?"
+   },
+   "clue": {
+    "es": "Mira la vía entre las fachadas. Mueve los índices en sentidos opuestos e imagina cómo pasarían dos tranvías.",
+    "en": "Look at the road between the facades. Move your fingers in opposite directions and imagine how two trams would pass."
+   },
+   "reveal": {
+    "es": "Se proyectó una sola vía en la calle Real de Armilla por el poco espacio entre las fachadas."
+   },
+   "source": {
+    "url": "https://quickclick.es/rop/pdf/publico/2020/2020_julio_agosto_3622.pdf#page=89",
+    "publisher": "Revista de Obras Públicas, descripción técnica del proyecto del Metro de Granada"
+   }
+  },
+  {
+   "id": "osm:w1365713268",
+   "name": "Puente Verde",
+   "category": "bridge",
+   "mechanic": "compare",
+   "lat": 37.16724,
+   "lng": -3.58945,
+   "areaId": "ES:neighborhood:18087:carretera-de-la-sierra",
+   "title": {
+    "es": "El otro puente",
+    "en": "The Other Bridge"
+   },
+   "clue": {
+    "es": "Mira los puentes de piedra. ¿Cuál de ellos podría haber sido pintado de verde?",
+    "en": "Look at the stone bridges. Which one could have been painted green?"
+   },
+   "reveal": {
+    "es": "Existió otro primitivo de madera, pintado de dicho color."
+   },
+   "source": {
+    "url": "https://elpais.com/diario/1985/07/30/cultura/491522407_850215.html",
+    "publisher": "Francisco Terrón, reporting the city conservation works"
+   }
+  },
+  {
+   "id": "osm:w1371927898",
+   "name": "Cal Mosso",
+   "category": "castle",
+   "mechanic": "compare",
+   "lat": 41.594727,
+   "lng": 2.406749,
+   "areaId": "ES:municipality:08075",
+   "title": {
+    "es": "El portal de pedra",
+    "en": "The Stone Portal"
+   },
+   "clue": {
+    "es": "Observa el portal d'accés d'arc rebaixat, compara el tipus de pedra amb el marxapeu.",
+    "en": "Observe the access portal with a lowered arch, compare the type of stone with the base."
+   },
+   "reveal": {
+    "es": "La façana principal, orientada al carrer, presenta un portal d'accés d'arc rebaixat, amb els brancals bastits amb carreus de pedra i marxapeu de pedra monolític."
+   },
+   "source": {
+    "url": "https://patrimonicultural.diba.cat/element/cal-mosso",
+    "publisher": "Diputació de Barcelona, Oficina de Patrimoni Cultural"
+   }
+  },
+  {
+   "id": "osm:w1417918411",
+   "name": "Plaza de las Petaqueras",
+   "category": "other_named",
+   "mechanic": "estimate",
+   "lat": 36.680502,
+   "lng": -5.443666,
+   "areaId": "ES:municipality:11038",
+   "title": {
+    "es": "Puntadas por centímetro",
+    "en": "Stitches per centimeter"
+   },
+   "clue": {
+    "es": "Busca los delantales en el retrato antiguo. Separa dos dedos un centímetro e imagina cuántas puntadas te cabrían ahí.",
+    "en": "Find the aprons in the old portrait. Separate two fingers one centimeter and imagine how many stitches would fit there."
+   },
+   "reveal": {
+    "es": "Algunas petacas de cuero de Ubrique tenían hasta once puntadas por centímetro."
+   },
+   "source": {
+    "url": "https://manuelcabelloyesperanzaizquierdo.blogspot.com/2026/05/la-plaza-de-las-petaqueras.html",
+    "publisher": "Esperanza Cabello Izquierdo, Calles de Ubrique, reportaje original con fotos del sitio"
+   }
+  },
+  {
+   "id": "osm:w1426270325",
+   "name": "Safareig públic",
+   "category": "ruins",
+   "mechanic": "predict",
+   "lat": 41.208279,
+   "lng": 1.671505,
+   "areaId": "ES:municipality:08074",
+   "title": {
+    "es": "Placa de 1858",
+    "en": "1858 Plaque"
+   },
+   "clue": {
+    "es": "Busca la placa commemorativa al mur de paredat al centre del poble, al carrer del Raval.",
+    "en": "Look for the commemorative plaque on the stonewalled wall at the center of town, on Raval Street."
+   },
+   "reveal": {
+    "es": "Els safareigs de Cubelles s'ubiquen al centre del poble, al carrer del Raval."
+   },
+   "source": {
+    "url": "https://patrimonicultural.diba.cat/element/safareig-public-6",
+    "publisher": "Diputació de Barcelona, Oficina de Patrimoni Cultural"
+   }
+  },
+  {
+   "id": "osm:w146455926",
+   "name": "Monumento al café asiático",
+   "category": "monument",
+   "mechanic": "decode",
+   "lat": 37.718978,
+   "lng": -1.047809,
+   "areaId": "ES:district:30016:diputacion-16",
+   "title": {
+    "es": "La Copa Gigante del Café Asiático",
+    "en": "The Giant Coffee Cup of the Asian Café"
+   },
+   "clue": {
+    "es": "Observa los granos de acero en la silueta de una copa gigante de la Avenida de la Constitución. ¿Qué olor elegirías?",
+    "en": "Look at the steel grains in the silhouette of a giant coffee cup on Constitution Avenue. What scent would you choose?"
+   },
+   "reveal": {
+    "es": "Pedrín popularizó el café asiático y usó vapor y canela cuando se estropeó el filtro de la cafetera."
+   },
+   "source": {
+    "url": "https://www.cartagena.es/detalle_noticias.asp?id=83794&pagina=1",
+    "publisher": "Ayuntamiento de Cartagena, inauguración y fotografía del vaso junto a Bar Pedrín"
+   }
+  },
+  {
+   "id": "osm:w148517115",
+   "name": "Plaza de Nuestro Padre Jesús Despojado",
+   "category": "plaza",
+   "mechanic": "match",
+   "lat": 37.168193,
+   "lng": -3.599515,
+   "areaId": "ES:neighborhood:18087:figares",
+   "title": {
+    "es": "El secreto de los granos",
+    "en": "The Secret of the Grains"
+   },
+   "clue": {
+    "es": "Busca HARINAS en el frontón de ladrillo.",
+    "en": "Find HARINAS on the curved brick fronton."
+   },
+   "reveal": {
+    "es": "La fábrica de harinas El Capitán molía el trigo con cilindros según el sistema austrohúngaro."
+   },
+   "source": {
+    "url": "https://ojs.ehu.eus/index.php/HC/article/download/4713/4499#page=30",
+    "publisher": "Andrés Sánchez Picón, Historia Contemporánea, Euskal Herriko Unibertsitatea"
+   }
+  },
+  {
+   "id": "osm:w148686263",
+   "name": "Plaza Virgen de Loreto",
+   "category": "park",
+   "mechanic": "decode",
+   "lat": 36.50524,
+   "lng": -6.270811,
+   "areaId": "ES:neighborhood:11012:1622",
+   "title": {
+    "es": "El busto que une",
+    "en": "The Bust That Unites"
+   },
+   "clue": {
+    "es": "Busca la palabra Loreto en la base oscura del busto. ¿Quién se puso de acuerdo para que esta figura llegara a la plaza?",
+    "en": "Look for the word Loreto on the dark base of the bust. Who came together to bring this figure to the plaza?"
+   },
+   "reveal": {
+    "es": "Los vecinos de Loreto impulsaron la instalación del busto organizando una colecta popular y sorteos."
+   },
+   "source": {
+    "url": "https://www.lavozdelsur.es/cultura/hitos-cadiz/monumento-a-fermin-salvochea-y-alvarez-plaza-virgen-de-loreto-cadiz.html",
+    "publisher": "Luis Rossi, local research into the bust and 2026 photos of its exact inscription"
+   }
+  },
+  {
+   "id": "osm:w1495511653",
+   "name": "Lavadero público · Calle Real",
+   "category": "historic_building",
+   "mechanic": "imagine",
+   "lat": 37.148343,
+   "lng": -3.645124,
+   "areaId": "ES:municipality:18062",
+   "title": {
+    "es": "Las columnas que sirven a los animales",
+    "en": "The Columns That Serve the Animals"
+   },
+   "clue": {
+    "es": "Busca las columnas blancas del lavadero y la pila visible entre ellas. ¿Qué más hacía allí?",
+    "en": "Find the white columns of the laundry and the visible basin between them. What else happened there?"
+   },
+   "reveal": {
+    "es": "En el lavadero se lavaba la ropa, y delante se daba de beber a los animales que llevaban los agricultores camino de la Vega."
+   },
+   "source": {
+    "url": "https://cienpatas.blogspot.com/2024/02/la-vega-paisajes-y-el-agua.html",
+    "publisher": "Asociación Ciempiés y CEIP Escultor César Molina, visita escolar de campo"
+   }
+  },
+  {
+   "id": "osm:w1517786680",
+   "name": "Panel de la Piedra Labrá, Chercos",
+   "category": "other_named",
+   "mechanic": "match",
+   "lat": 37.268665,
+   "lng": -2.264654,
+   "areaId": "ES:municipality:04036",
+   "title": {
+    "es": "El emblema de Chercos",
+    "en": "The Emblem of Chercos"
+   },
+   "clue": {
+    "es": "Mira el panel de la Piedra Labrá. ¿Qué figura está dentro de otra?",
+    "en": "Look at the Panel of the Carved Stone. What figure is inside another?"
+   },
+   "reveal": {
+    "es": "Chercos adoptó el grabado de la Indala como emblema del pueblo."
+   },
+   "source": {
+    "url": "https://turismoalmanzora.com/wp-content/uploads/guia-de-senderos-del-valle-del-almanzora-2025c.pdf#page=15",
+    "publisher": "Municipal trail guide, exact signed Piedra Labrá spur"
+   }
+  },
+  {
+   "id": "osm:w1527206652",
+   "name": "Antigua estación del tranvía de Pinos Genil",
+   "category": "other_named",
+   "mechanic": "compare",
+   "lat": 37.162789,
+   "lng": -3.502666,
+   "areaId": "ES:municipality:18157",
+   "title": {
+    "es": "La estación y la escuela",
+    "en": "The Station and the School"
+   },
+   "clue": {
+    "es": "Mira las torretas de la estación. ¿Cuál de ellas recuerda a Berta Wilhelmi?",
+    "en": "Look at the towers of the station. Which one remembers Berta Wilhelmi?"
+   },
+   "reveal": {
+    "es": "El centro recuerda a Berta Wilhelmi, que creó una escuela mixta y la sopa escolar en el pueblo."
+   },
+   "source": {
+    "url": "https://pinosgenilturismo.com/berta-wilhelmi/",
+    "publisher": "Pinos Genil municipal tourism and museum, Berta Wilhelmi and the school soup"
+   }
+  },
+  {
+   "id": "osm:w1545471288",
+   "name": "Tinao de Calle Callejón",
+   "category": "other_named",
+   "mechanic": "trace",
+   "lat": 36.922847,
+   "lng": -3.408221,
+   "areaId": "ES:municipality:18043",
+   "title": {
+    "es": "La Calle que Sube",
+    "en": "The Street That Rises"
+   },
+   "clue": {
+    "es": "Mira bajo el arco de piedra. ¿Dónde se une la casa con la calle?",
+    "en": "Look under the stone arch. Where does the house connect with the street?"
+   },
+   "reveal": {
+    "es": "El planeamiento local protege esta forma tradicional de prolongar la casa sobre la calle."
+   },
+   "source": {
+    "url": "https://www.juntadeandalucia.es/boja/2025/212/52",
+    "publisher": "Carataunas municipal planning adopted by Junta de Andalucía, art. 10.59 on the public street and tinaos"
+   }
+  },
+  {
+   "id": "osm:w1579449513",
+   "name": "Exterior del Castillo de Láchar",
+   "category": "other_named",
+   "mechanic": "predict",
+   "lat": 37.196211,
+   "lng": -3.835491,
+   "areaId": "ES:municipality:18115",
+   "title": {
+    "es": "Torres de Láchar: ¿Pintarías esas almenas?",
+    "en": "Láchar Towers: Would You Paint Those Notches?"
+   },
+   "clue": {
+    "es": "Mira las torres redondas y encuadra una con las manos. Si pintaras Láchar, ¿te quedarías con esas almenas?",
+    "en": "Look at the round towers and frame one with your hands. If you were painting Láchar, would you include those notches?"
+   },
+   "reveal": {
+    "es": "Durante su visita de 1917 Joaquín Sorolla pintó la capilla de la finca de Láchar."
+   },
+   "source": {
+    "url": "https://lachar.es/municipio/historia-de-la-ciudad/",
+    "publisher": "Municipality of Láchar, Sorolla’s visit and the named museum painting"
+   }
+  },
+  {
+   "id": "osm:w203524334",
+   "name": "Plaza de las Mascaranas",
+   "category": "plaza",
+   "mechanic": "match",
+   "lat": 36.878475,
+   "lng": -2.441474,
+   "areaId": "ES:municipality:04052",
+   "title": {
+    "es": "Los ojos del ayuntamiento",
+    "en": "The Eyes of the Town Hall"
+   },
+   "clue": {
+    "es": "Mira hacia arriba: ¿qué forma tienen los huecos del edificio que se alza sobre la plaza?",
+    "en": "Look up: what shape do the openings of the building that rises over the square have?"
+   },
+   "reveal": {
+    "es": "El cortijo de Hermann Fischer se construyó cuando se extendía el cultivo de la uva de embarque en Almería y ahora es el ayuntamiento."
+   },
+   "source": {
+    "url": "https://www.diariodealmeria.es/provincia/huercal_de_almeria/cambio-plaza-huercal-almeria-cerca_0_2003988360.html",
+    "publisher": "Diario de Almería, original local report about the square, farmhouse and grape exports"
+   }
+  },
+  {
+   "id": "osm:w215031740",
+   "name": "Puente de San Rafael",
+   "category": "bridge",
+   "mechanic": "imagine",
+   "lat": 37.595295,
+   "lng": -6.844931,
+   "areaId": "ES:municipality:21017",
+   "title": {
+    "es": "El puente y el precio",
+    "en": "The Bridge and the Price"
+   },
+   "clue": {
+    "es": "Imagina el detalle más pequeño del puente que podría caber en una moneda conmemorativa.",
+    "en": "Imagine the smallest detail of the bridge that could fit on a commemorative coin."
+   },
+   "reveal": {
+    "es": "Que Calañas pagó 100.186 maravedís, y como promotora de la obra, ofreció y pagó además 22.000 reales del sobrante de sus arbitrios."
+   },
+   "source": {
+    "url": "https://www.calanas.es/export/sites/calanas/es/.galleries/documentos-noticias/2016/Noviembre-2016/RUTA-SOTIEL-CORONADA.pdf#page=2",
+    "publisher": "Área de Turismo del Ayuntamiento de Calañas, Ruta Sotiel Coronada"
+   }
+  },
+  {
+   "id": "osm:w228845280",
+   "name": "Plaza María José Berenguel Rodríguez",
+   "category": "other_named",
+   "mechanic": "compare",
+   "lat": 36.856474,
+   "lng": -2.446579,
+   "areaId": "ES:neighborhood:04013:1677",
+   "title": {
+    "es": "El banco del barrio",
+    "en": "The Neighborhood Bench"
+   },
+   "clue": {
+    "es": "Compara los bancos de la plaza ajardinada dedicada a María José Berenguel Rodríguez.",
+    "en": "Compare the benches of the garden plaza dedicated to María José Berenguel Rodríguez."
+   },
+   "reveal": {
+    "es": "Pepa representó durante años al vecindario de Torrecárdenas al frente de la asociación La Torre."
+   },
+   "source": {
+    "url": "https://www.interalmeria.tv/2024/01/15/el-ayuntamiento-premia-el-teson-y-la-lucha-vecinal-de-maria-jose-berenguel-con-una-plaza-con-su-nombre-en-torrecardenas/",
+    "publisher": "Interalmería municipal broadcaster, opening and the honouree at the plaque"
+   }
+  },
+  {
+   "id": "osm:w236563040",
+   "name": "Monumento a la Gente de las Corchas",
+   "category": "artwork",
+   "mechanic": "sequence",
+   "lat": 36.460702,
+   "lng": -5.723488,
+   "areaId": "ES:municipality:11001",
+   "title": {
+    "es": "El Camino del Corcho",
+    "en": "The Path of the Cork"
+   },
+   "clue": {
+    "es": "Busca al animal entre los dos trabajadores. ¿En qué orden hicieron su trabajo?",
+    "en": "Find the animal between the two workers. What order did they follow in their work?"
+   },
+   "reveal": {
+    "es": "Los arrieros transportaban las planchas de corcho en mulos."
+   },
+   "source": {
+    "url": "https://www.dipucadiz.es/alcala-de-los-gazules/Comienzan-las-obras-de-la-fuente-dedicada-los-corcheros-y-arrieros-de-Alcala-de-los-Gazules-financiada-por-Diputacion",
+    "publisher": "Diputación de Cádiz · Monumento a los corcheros y arrieros"
+   }
+  },
+  {
+   "id": "osm:w242346309",
+   "name": "Plaza de Don Carmelo · réplica de la torre",
+   "category": "plaza",
+   "mechanic": "reconstruct",
+   "lat": 36.660479,
+   "lng": -4.562891,
+   "areaId": "ES:municipality:29007",
+   "title": {
+    "es": "La torrecita de piedra",
+    "en": "The Stone Tower"
+   },
+   "clue": {
+    "es": "Mira la corona almenada y los tres escudos en su base.",
+    "en": "Look at the corona almenada and the three shields on its base."
+   },
+   "reveal": {
+    "es": "Los operarios reconstruyeron la torre a partir de fotos antiguas y entrevistas con familiares de los albañiles originales."
+   },
+   "source": {
+    "url": "https://alhaurindelatorre.es/el-ayuntamiento-embellece-el-casco-antiguo-para-reforzar-su-imagen-de-pueblo-andaluz/",
+    "publisher": "Ayuntamiento de Alhaurín de la Torre"
+   }
+  },
+  {
+   "id": "osm:w244870481",
+   "name": "Plaza Constitución, antigua Posada de la Estrella",
+   "category": "other_named",
+   "mechanic": "compare",
+   "lat": 36.948059,
+   "lng": -3.823205,
+   "areaId": "ES:municipality:18107",
+   "title": {
+    "es": "La Posada de la Estrella",
+    "en": "The Star Inn"
+   },
+   "clue": {
+    "es": "Mira hacia la plaza Constitución y compara su altura con la calle Vista Alegre.",
+    "en": "Look at the Plaza Constitución and compare its height with the street Vista Alegre."
+   },
+   "reveal": {
+    "es": "La Posada de la Estrella tenía entrada superior por la plaza y entrada inferior por la calle Vista Alegre."
+   },
+   "source": {
+    "url": "https://alhama.com/digital/comarca/jayena/8095-historia-de-jayena-la-posada-de-la-estrella",
+    "publisher": "Local researcher documents the original inn through nineteenth-century municipal records and photos"
+   }
+  },
+  {
+   "id": "osm:w259067538",
+   "name": "Casa de Campo de los Marqueses de Larios",
+   "category": "castle",
+   "mechanic": "imagine",
+   "lat": 36.339943,
+   "lng": -5.321335,
+   "areaId": "ES:municipality:11903",
+   "title": {
+    "es": "¿Qué era la Casita de Campo?",
+    "en": "What was the Casita de Campo?"
+   },
+   "clue": {
+    "es": "Observa la entrada desde Calle Larga e imagina: ¿qué le faltaba a este lugar para ser una casa?",
+    "en": "Look at the entrance from Calle Larga and imagine: what was missing for this place to become a house?"
+   },
+   "reveal": {
+    "es": "Acondicionado para acoger la Casa Consistorial."
+   },
+   "source": {
+    "url": "https://lalinea.es/hidalgo-y-abellan-representan-a-la-linea-en-la-inauguracion-del-nuevo-ayuntamiento-de-san-martin-del-tesorillo/",
+    "publisher": "Ayuntamiento de La Línea de la Concepción, publicación oficial de la inauguración"
+   }
+  },
+  {
+   "id": "osm:w27234405",
+   "name": "Las calles de los pájaros, Avión y Canario",
+   "category": "other_named",
+   "mechanic": "identify",
+   "lat": 36.849873,
+   "lng": -2.448619,
+   "areaId": "ES:neighborhood:04013:1706",
+   "title": {
+    "es": "El cruce de los pájaros",
+    "en": "The Cross of the Birds"
+   },
+   "clue": {
+    "es": "Mira las calles Avión y Canario. ¿Qué tienen en común?",
+    "en": "Look at the streets Avión and Canario. What do they have in common?"
+   },
+   "reveal": {
+    "es": "Muchas calles de San Luis llevan nombres de aves y el avión común es un ave que construye nidos de barro."
+   },
+   "source": {
+    "url": "https://www.almeriaciudad.es/actualidad/el-dispositivo-de-limpieza-intensiva-sobre-el-barrio-de-san-luis-alcanza-este-domingo",
+    "publisher": "Ayuntamiento de Almería, callejero del dispositivo de San Luis"
+   }
+  },
+  {
+   "id": "osm:w274929891",
+   "name": "Museo Salzillo",
+   "category": "museum",
+   "mechanic": "reconstruct",
+   "lat": 37.986642,
+   "lng": -1.138652,
+   "areaId": "ES:neighborhood:30030:11",
+   "title": {
+    "es": "¿Dónde está la verdadera cara del museo?",
+    "en": "Where is the real face of the museum?"
+   },
+   "clue": {
+    "es": "Mira la portada de piedra del museo junto a la iglesia de Jesús. ¿Cuál parece más antigua?",
+    "en": "Look at the stone façade of the museum next to the church of Jesús. Which one seems older?"
+   },
+   "reveal": {
+    "es": "La portada renacentista del Palacio Riquelme en la calle Jabonerías se trasladó al Museo Salzillo."
+   },
+   "source": {
+    "url": "https://www.museosalzillo.es/museo/edificio/",
+    "publisher": "Museo Salzillo, edificio y fotografías"
+   }
+  },
+  {
+   "id": "osm:w283389497",
+   "name": "Plaza de la Constitución de Jete",
+   "category": "memorial",
+   "mechanic": "imagine",
+   "lat": 36.795396,
+   "lng": -3.669637,
+   "areaId": "ES:municipality:18109",
+   "title": {
+    "es": "El segundo lugar del chirimoya",
+    "en": "The Second Place of the Chirimoya"
+   },
+   "clue": {
+    "es": "Mira los bancos junto a los parterres. ¿Cuál parece más cercano al plato ganador?",
+    "en": "Look at the benches next to the flowerbeds. Which one seems closest to the winning dish?"
+   },
+   "reveal": {
+    "es": "En el concurso de la plaza premiaron un plato de chirimoya que parecía un mango."
+   },
+   "source": {
+    "url": "https://www.crchirimoya.com/wp-content/uploads/2024/01/I-Concurso-de-Recetas-para-la-web.pdf#page=6",
+    "publisher": "Consejo Regulador de la DOP Chirimoya and Ayuntamiento de Jete, organizer report and photographs"
+   }
+  },
+  {
+   "id": "osm:w28990817",
+   "name": "Plaza de España de Ciudad Jardín, Almería",
+   "category": "other_named",
+   "mechanic": "compare",
+   "lat": 36.832082,
+   "lng": -2.454934,
+   "areaId": "ES:neighborhood:04013:1645",
+   "title": {
+    "es": "El paseo que conecta",
+    "en": "The Walk That Connects"
+   },
+   "clue": {
+    "es": "Sigue con la vista el paseo largo de la plaza hasta la iglesia. Imagina que solo puedes añadir una cosa al barrio. ¿Qué elegirías?",
+    "en": "Follow the long walk of the plaza toward the church. Imagine you can only add one thing to the neighborhood. What would you choose?"
+   },
+   "reveal": {
+    "es": "Guillermo Langle proyectó Ciudad Jardín con los servicios de un pueblo, incluidos mercado, escuela e iglesia."
+   },
+   "source": {
+    "url": "https://www.iaph.es/revistaph/index.php/revistaph/article/download/2902/2902#page=2",
+    "publisher": "IAPH architectural research based on the original municipal plan"
+   }
+  },
+  {
+   "id": "osm:w348528070",
+   "name": "Mercado de El Carmen",
+   "category": "market",
+   "mechanic": "predict",
+   "lat": 36.714019,
+   "lng": -4.42998,
+   "areaId": "ES:neighborhood:29067:153",
+   "title": {
+    "es": "¿Por qué se llama El Perchel?",
+    "en": "Why is it called El Perchel?"
+   },
+   "clue": {
+    "es": "Mira el nombre del mercado en la fachada exterior. ¿Cómo se secaba el pescado antes de la nevera?",
+    "en": "Look at the market name on the outside. How was fish dried before refrigeration?"
+   },
+   "reveal": {
+    "es": "El Perchel debe su nombre a las perchas donde se colgaba el pescado para secarlo."
+   },
+   "source": {
+    "url": "https://mercadosmunicipalesyviapublica.malaga.eu/mercados-municipales/mercados-municipales/sgnoticia/Mercado-de-El-Carmen/",
+    "publisher": "Municipal market operator, identifies current market, gallery and drying history"
+   }
+  },
+  {
+   "id": "osm:w355625136",
+   "name": "Plaza de Mina",
+   "category": "park",
+   "mechanic": "reconstruct",
+   "lat": 36.535219,
+   "lng": -6.296988,
+   "areaId": "ES:neighborhood:11012:1635",
+   "title": {
+    "es": "La historia del escenario",
+    "en": "The History of the Stage"
+   },
+   "clue": {
+    "es": "Sigue el recorrido del centro del parque. ¿Qué estructura podría haber sido un escenario?",
+    "en": "Follow the path of the park's center. What structure could have been a stage?"
+   },
+   "reveal": {
+    "es": "A bandstand was built for music and was remodelled over time."
+   },
+   "source": {
+    "url": "https://josecelestinomutis.cadiz.es/en/portfolio/plaza-de-mina-2/",
+    "publisher": "Ayuntamiento de Cádiz"
+   }
+  },
+  {
+   "id": "osm:w382255355",
+   "name": "La Plazoleta, busto de Diego del Gastor",
+   "category": "artwork",
+   "mechanic": "predict",
+   "lat": 36.797047,
+   "lng": -5.139926,
+   "areaId": "ES:municipality:29020",
+   "title": {
+    "es": "¿Dónde nació el artista?",
+    "en": "Where was the artist born?"
+   },
+   "clue": {
+    "es": "Busca el busto de Diego del Gastor en La Plazoleta. Si solo conocieras su nombre artístico, ¿dónde dirías que nació?",
+    "en": "Find the bust of Diego del Gastor in La Plazoleta. If you only knew his artistic name, where would you guess he was born?"
+   },
+   "reveal": {
+    "es": "El guitarrista nació en Arriate y se crio en El Gastor, de donde tomó su nombre artístico."
+   },
+   "source": {
+    "url": "https://rinconflamencoarriate.com/nuestra-historia",
+    "publisher": "AC Rincón Flamenco, commissioning association and musician history"
+   }
+  },
+  {
+   "id": "osm:w39723988",
+   "name": "Portada del Hospital de Mujeres",
+   "category": "monument",
+   "mechanic": "compare",
+   "lat": 36.531616,
+   "lng": -6.29954,
+   "areaId": "ES:neighborhood:11012:1603",
+   "title": {
+    "es": "¿Quién mira quién?",
+    "en": "Who's Watching Who?"
+   },
+   "clue": {
+    "es": "Mira la puerta grande desde Rosario Cepeda. ¿Queda centrada en la fachada o en la calle?",
+    "en": "Look at the main entrance from Rosario Cepeda. Is it centered on the façade or the street?"
+   },
+   "reveal": {
+    "es": "La portada del Hospital de Mujeres se puso frente a la calle Rosario Cepeda para que se viera desde ella."
+   },
+   "source": {
+    "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2003-23506",
+    "publisher": "Decreto 308/2003 de declaración del Hospital de Mujeres, descripción de fachada"
+   }
+  },
+  {
+   "id": "osm:w401638553",
+   "name": "Palacio de Villapanés",
+   "category": "historic_building",
+   "mechanic": "estimate",
+   "lat": 36.678482,
+   "lng": -6.134432,
+   "areaId": "ES:neighborhood:11020:1918",
+   "title": {
+    "es": "La biblioteca que se perdió en el mar",
+    "en": "The Library That Was Lost at Sea"
+   },
+   "clue": {
+    "es": "Imagina que tienes que sacar la biblioteca por la gran portada de piedra. ¿Cuántas cajas harían falta?",
+    "en": "Imagine you have to take the library out through the large stone entrance. How many boxes would be needed?"
+   },
+   "reveal": {
+    "es": "Su gran biblioteca salió por mar hacia Génova y se cree que se perdió en un naufragio."
+   },
+   "source": {
+    "url": "https://idus.us.es/server/api/core/bitstreams/fc2d3ecf-a660-4a4c-bf6e-3900a6d529dd/content#page=5",
+    "publisher": "Universidad de Sevilla field study of the building and family library, plus national monument declaration"
+   }
+  },
+  {
+   "id": "osm:w405166344",
+   "name": "Plaza de Andalucía",
+   "category": "plaza",
+   "mechanic": "imagine",
+   "lat": 37.388119,
+   "lng": -6.429713,
+   "areaId": "ES:municipality:21047",
+   "title": {
+    "es": "El mercado de 1929",
+    "en": "The 1929 Market"
+   },
+   "clue": {
+    "es": "Mira cómo se combinan huecos, arcos, molduras, remates y azulejería ornamental.",
+    "en": "Spot how the gaps, arches, moldings, carvings, and ornamental tiles are combined."
+   },
+   "reveal": {
+    "es": "Enfrente del Ayuntamiento, construido en 1929 y reformado para nuevos usos."
+   },
+   "source": {
+    "url": "https://www.juntadeandalucia.es/sites/default/files/inline-files/2022/09/02%20Listado%20HU.pdf#page=152",
+    "publisher": "Junta de Andalucía, Estado del Patrimonio Edificatorio y Urbano de Huelva"
+   }
+  },
+  {
+   "id": "osm:w405333413",
+   "name": "Antiguo Ayuntamiento de Villalba del Alcor",
+   "category": "library",
+   "mechanic": "match",
+   "lat": 37.397208,
+   "lng": -6.476868,
+   "areaId": "ES:municipality:21074",
+   "title": {
+    "es": "La Biblioteca que fue Sala de Plenos",
+    "en": "The Library That Was a Council Chamber"
+   },
+   "clue": {
+    "es": "Mira hacia la Plaza de la Constitución y busca el edificio que hoy alberga la biblioteca municipal.",
+    "en": "Look toward Plaza de la Constitución and find the building that now houses the municipal library."
+   },
+   "reveal": {
+    "es": "Hoy ocupa la biblioteca municipal y que antes era el salón de Plenos del municipio."
+   },
+   "source": {
+    "url": "https://www.villalbadelalcor.es/es/turismo/monumentos/edificios-civiles/",
+    "publisher": "Ayuntamiento de Villalba del Alcor, Edificios Civiles"
+   }
+  },
+  {
+   "id": "osm:w408928259",
+   "name": "Plaza de Nuestra Señora de la Soledad",
+   "category": "plaza",
+   "mechanic": "imagine",
+   "lat": 37.275861,
+   "lng": -6.84131,
+   "areaId": "ES:municipality:21050",
+   "title": {
+    "es": "La silla vacía",
+    "en": "The Empty Chair"
+   },
+   "clue": {
+    "es": "Encuentra una pequeña silla vacía bajo el árbol de metal.",
+    "en": "Find a small empty chair under the metal tree."
+   },
+   "reveal": {
+    "es": "La miga alude a las antiguas guarderías en las que un maestro o maestra daba clase a los más pequeños."
+   },
+   "source": {
+    "url": "https://www.moguer.es/es/turismo/moguer-juanramoniano/museo-platero-escultura/",
+    "publisher": "Ayuntamiento de Moguer"
+   }
+  },
+  {
+   "id": "osm:w416550303",
+   "name": "Biblioteca Pública Municipal de Escacena del Campo",
+   "category": "library",
+   "mechanic": "imagine",
+   "lat": 37.409903,
+   "lng": -6.389051,
+   "areaId": "ES:municipality:21032",
+   "title": {
+    "es": "La Biblioteca que fue una casa",
+    "en": "The Library That Was Once a House"
+   },
+   "clue": {
+    "es": "Mira hacia el Ayuntamiento y busca una puerta que no se usa.",
+    "en": "Look toward the Town Hall and find a door that isn't used."
+   },
+   "reveal": {
+    "es": "Alberga la Biblioteca, locales para asociaciones, radio municipal."
+   },
+   "source": {
+    "url": "https://www.juntadeandalucia.es/sites/default/files/inline-files/2022/09/02%20Listado%20HU.pdf#page=95",
+    "publisher": "Junta de Andalucía, Estado del Patrimonio Edificatorio y Urbano de Huelva"
+   }
+  },
+  {
+   "id": "osm:w416550306",
+   "name": "Mercado de Abastos de Escacena del Campo",
+   "category": "market",
+   "mechanic": "predict",
+   "lat": 37.409808,
+   "lng": -6.390723,
+   "areaId": "ES:municipality:21032",
+   "title": {
+    "es": "El paso de luz entre calles",
+    "en": "The Light Passage"
+   },
+   "clue": {
+    "es": "Busca el pasaje peatonal entre dos calles y observa cómo entra la luz.",
+    "en": "Find the pedestrian passage between two streets and observe how light enters."
+   },
+   "reveal": {
+    "es": "Entrada de luz sobre los puestos mediante una fila alta de ventanas."
+   },
+   "source": {
+    "url": "https://www.juntadeandalucia.es/sites/default/files/inline-files/2022/09/02%20Listado%20HU.pdf#page=96",
+    "publisher": "Junta de Andalucía, Estado del Patrimonio Edificatorio y Urbano de Huelva"
+   }
+  },
+  {
+   "id": "osm:w44377384",
+   "name": "Aljibe de Balsapintada – Plaza de la Balsa",
+   "category": "other_named",
+   "mechanic": "predict",
+   "lat": 37.754825,
+   "lng": -1.105397,
+   "areaId": "ES:municipality:30021",
+   "title": {
+    "es": "La puerta del agua compartida",
+    "en": "The Door of Shared Water"
+   },
+   "clue": {
+    "es": "Busca la puertecita de metal bajo cuatro faldones inclinados.",
+    "en": "Find the little metal door under four slanted folds."
+   },
+   "reveal": {
+    "es": "La cisterna se llenaba con agua de lluvia y la compartían los vecinos que no tenían aljibe propio."
+   },
+   "source": {
+    "url": "https://www.borm.es/services/anuncio/ano/2011/numero/10957/pdf",
+    "publisher": "Región de Murcia, legal inventory with surveyed coordinates, construction and use"
+   }
+  },
+  {
+   "id": "osm:w444288469",
+   "name": "Plaza de la Constitución de Partaloa, campanario",
+   "category": "plaza",
+   "mechanic": "sequence",
+   "lat": 37.406057,
+   "lng": -2.226241,
+   "areaId": "ES:municipality:04072",
+   "title": {
+    "es": "La Campana en el Hueco",
+    "en": "The Bell in the Arch"
+   },
+   "clue": {
+    "es": "Busca la campana en el hueco arqueado de la torre.",
+    "en": "Find the bell in the arched opening of the tower."
+   },
+   "reveal": {
+    "es": "Tras el terremoto, la iglesia nueva de Partaloa conservó la campana de la iglesia anterior."
+   },
+   "source": {
+    "url": "https://turismoalmeria.com/interes/iglesia-de-san-antonio-de-padua",
+    "publisher": "Costa de Almería provincial tourism documentation and photo of visible bell"
+   }
+  },
+  {
+   "id": "osm:w445293839",
+   "name": "Plaza de San José frente a la Casa Grande de Bentarique",
+   "category": "memorial",
+   "mechanic": "predict",
+   "lat": 36.98752,
+   "lng": -2.619925,
+   "areaId": "ES:municipality:04028",
+   "title": {
+    "es": "La trampilla que miraba a la plaza",
+    "en": "The Trapdoor That Watched the Square"
+   },
+   "clue": {
+    "es": "Observa la puerta y el balcón de la Casa Grande. ¿Cómo sabrías quién llama sin bajar?",
+    "en": "Look at the door and balcony of the Casa Grande. How would you know who's knocking without going down?"
+   },
+   "reveal": {
+    "es": "Una trampilla permitía ver desde arriba quién llamaba a la puerta."
+   },
+   "source": {
+    "url": "https://alpujarraalmeriense.wordpress.com/2018/05/29/bentarique/#:~:text=CASA%20SE%C3%91ORIAL",
+    "publisher": "Local Alpujarra heritage publication, Casa Grande photo and documented entrance construction"
+   }
+  },
+  {
+   "id": "osm:w445927827",
+   "name": "Plaza de Abastos de Los Ángeles",
+   "category": "market",
+   "mechanic": "reconstruct",
+   "lat": 36.848324,
+   "lng": -2.459514,
+   "areaId": "ES:neighborhood:04013:1689",
+   "title": {
+    "es": "El Mercado de Los Ángeles",
+    "en": "The Los Ángeles Market"
+   },
+   "clue": {
+    "es": "Mira desde fuera las puertas del Mercado de Los Ángeles. Si tu puesto cupiera sobre una sola caja de madera, ¿qué venderías?",
+    "en": "Look at the doors of the Los Ángeles Market from outside. If your stall could fit on a single wooden box, what would you sell?"
+   },
+   "reveal": {
+    "es": "Antes del mercado municipal, los vendedores de Los Ángeles montaban sus puestos sobre cajas de madera en la calle Campo Verde."
+   },
+   "source": {
+    "url": "https://www.lavozdealmeria.com/almeria/tal-como-eramos/481914/barrio-angeles-mercado.html",
+    "publisher": "La Voz de Almería local archive, original photographs and wooden-box stalls paired with municipal records of the exterior"
+   }
+  },
+  {
+   "id": "osm:w446409244",
+   "name": "Vista del Puente Romano de Cacín",
+   "category": "other_named",
+   "mechanic": "trace",
+   "lat": 37.02817,
+   "lng": -3.915743,
+   "areaId": "ES:municipality:18034",
+   "title": {
+    "es": "Arco de los huecos",
+    "en": "Arch of the Holes"
+   },
+   "clue": {
+    "es": "Mira el arco grande del puente. ¿Dónde hay huecos en la piedra que lo soporta?",
+    "en": "Look at the big arch of the bridge. Where are the holes in the stone that support it?"
+   },
+   "reveal": {
+    "es": "José Perals dejó huecos bajo el tablero del puente de Cacín para aligerar la estructura."
+   },
+   "source": {
+    "url": "https://revistaseug.ugr.es/index.php/quiroga/article/download/28487/28011#page=11",
+    "publisher": "University of Granada original archival investigation and design drawing"
+   }
+  },
+  {
+   "id": "osm:w451648741",
+   "name": "Plaza del Consumo",
+   "category": "plaza",
+   "mechanic": "predict",
+   "lat": 37.323839,
+   "lng": -6.68026,
+   "areaId": "ES:municipality:21014",
+   "title": {
+    "es": "El corazón de la plaza",
+    "en": "The Heart of the Plaza"
+   },
+   "clue": {
+    "es": "Busca el vértice de una manzana triangular donde convergen varias calles.",
+    "en": "Find the vertex of a triangular block where several streets converge."
+   },
+   "reveal": {
+    "es": "Estratégicamente situada para su función primitiva de oficina del impuesto de “consumos”"
+   },
+   "source": {
+    "url": "https://www.juntadeandalucia.es/sites/default/files/inline-files/2022/09/02%20Listado%20HU.pdf#page=49",
+    "publisher": "Junta de Andalucía, Estado del Patrimonio Edificatorio y Urbano de Huelva"
+   }
+  },
+  {
+   "id": "osm:w458696130",
+   "name": "Parque Maite Defruc",
+   "category": "monument",
+   "mechanic": "reconstruct",
+   "lat": 37.714118,
+   "lng": -0.997954,
+   "areaId": "ES:district:30016:diputacion-15",
+   "title": {
+    "es": "El Torso de Maite Defruc",
+    "en": "Maite Defruc's Torso"
+   },
+   "clue": {
+    "es": "Mira el torso blanco sin cabeza sobre un pedestal con placa. ¿Qué postura describe con una sola palabra?",
+    "en": "Find the white torso without a head on a pedestal with a plaque. What single word describes its posture?"
+   },
+   "reveal": {
+    "es": "El parque de Pozo Estrecho muestra una reproducción de un torso de la escultora Maite Defruc."
+   },
+   "source": {
+    "url": "https://www.cartagena.es/detalle_noticias.asp?id=71743",
+    "publisher": "Ayuntamiento de Cartagena, nomenclátor y descripción de la reproducción"
+   }
+  },
+  {
+   "id": "osm:w459102140",
+   "name": "Parque Los Madroños",
+   "category": "park",
+   "mechanic": "trace",
+   "lat": 37.151919,
+   "lng": -3.56064,
+   "areaId": "ES:municipality:18101",
+   "title": {
+    "es": "Los madroños brillantes",
+    "en": "The Shiny Madroños"
+   },
+   "clue": {
+    "es": "Busca dos madroños de hojas brillantes junto al sendero.",
+    "en": "Look for two madroños with shiny leaves next to the path."
+   },
+   "reveal": {
+    "es": "Operación Encina y el ayuntamiento plantaron madroños para ayudar a las abejas en los meses fríos."
+   },
+   "source": {
+    "url": "https://operacionencina.wixsite.com/operacionencina/post/el-parque-de-los-madro%C3%B1os",
+    "publisher": "Operación Encina, relato y fotografía original de la cofundadora Beatriz Sánchez"
+   }
+  },
+  {
+   "id": "osm:w480206823",
+   "name": "Plaza Magone, San José del Valle",
+   "category": "artwork",
+   "mechanic": "decode",
+   "lat": 36.604915,
+   "lng": -5.798643,
+   "areaId": "ES:municipality:11902",
+   "title": {
+    "es": "La Escultura de Magone",
+    "en": "The Sculpture of Magone"
+   },
+   "clue": {
+    "es": "Busca las letras recortadas en la escultura y léelas de arriba abajo. ¿De qué actividad del pueblo crees que viene ese nombre?",
+    "en": "Look for the cut letters on the sculpture and read them from top to bottom. What activity of the town do you think this name comes from?"
+   },
+   "reveal": {
+    "es": "La plaza Magone debe su nombre a los campamentos urbanos de los salesianos."
+   },
+   "source": {
+    "url": "https://www.salesianos.edu/nueva-plaza-en-san-jos-del-valle-para-reconocer-los-campamentos-salesianos/",
+    "publisher": "Salesianos SMX, sculpture donor and opening photo of the cutout letters"
+   }
+  },
+  {
+   "id": "osm:w486975350",
+   "name": "Plaza de las Jacarandas",
+   "category": "park",
+   "mechanic": "identify",
+   "lat": 37.259548,
+   "lng": -6.940631,
+   "areaId": "ES:municipality:21041",
+   "title": {
+    "es": "La Moni con su abanico abierto",
+    "en": "La Moni with Her Open Fan"
+   },
+   "clue": {
+    "es": "Desde la plaza, busca el objeto abierto que la figura lleva en las manos. ¿Qué llevaría al escenario?",
+    "en": "From the plaza, look for the open object the figure is holding. What would you carry on stage?"
+   },
+   "reveal": {
+    "es": "Guillermo Navarro Barba representó a Antonio Herrera y su personaje escénico La Moni en una sola figura."
+   },
+   "source": {
+    "url": "https://www.canalsur.es/noticias/andalucia/escultura-moni-huelva-fundicion_1_1335234.html",
+    "publisher": "Canal Sur interviews the makers and shows the costume and the fan"
+   }
+  },
+  {
+   "id": "osm:w487806046",
+   "name": "Torreta de los Cuatro Vientos",
+   "category": "landmark_tower",
+   "mechanic": "predict",
+   "lat": 36.524913,
+   "lng": -5.861143,
+   "areaId": "ES:municipality:11025",
+   "title": {
+    "es": "La torre que no terminó",
+    "en": "The Tower That Never Finished"
+   },
+   "clue": {
+    "es": "Busca la estructura que se queda y imagina cómo se podría haber terminado.",
+    "en": "Look for the structure that remains and imagine how it could have been completed."
+   },
+   "reveal": {
+    "es": "Hasta la población para su abastecimiento. Esta obra fue la única que quedó inconclusa."
+   },
+   "source": {
+    "url": "https://www.turismodelajanda.es/images/GUIAS/CULTURA/GUIACULTURALA_JANDA.pdf#page=36",
+    "publisher": "Mancomunidad de Municipios de La Janda a Diputación de Cádiz, Guía Cultural de La Janda"
+   }
+  },
+  {
+   "id": "osm:w495458904",
+   "name": "Villa Cele-María",
+   "category": "historic_building",
+   "mechanic": "match",
+   "lat": 36.722048,
+   "lng": -4.4006,
+   "areaId": "ES:neighborhood:29067:51",
+   "title": {
+    "es": "Azulejos de la fábrica",
+    "en": "Tiles from the factory"
+   },
+   "clue": {
+    "es": "Mira entre los ladrillos de Villa Cele-María. ¿De qué color son los azulejos?",
+    "en": "Look between the bricks of Villa Cele-María. What color are the tiles?"
+   },
+   "reveal": {
+    "es": "Los azulejos salieron de la propia fábrica de José María de Sancha, que diseñó la villa para vivir en ella."
+   },
+   "source": {
+    "url": "https://urbanismo.malaga.eu/modificacionpgou2008/catalogos/05-CATALOGO%20EP-AD_Zona%20A%20pag%2046%20a%2060.pdf#page=11",
+    "publisher": "Ayuntamiento de Málaga, exact protected-building sheet A44 with address, front photo and tile provenance"
+   }
+  },
+  {
+   "id": "osm:w512399379",
+   "name": "Faros de El Rompido",
+   "category": "other_named",
+   "mechanic": "compare",
+   "lat": 37.218325,
+   "lng": -7.126594,
+   "areaId": "ES:municipality:21021",
+   "title": {
+    "es": "Dos Faros, Una Historia",
+    "en": "Two Lighthouses, One Story"
+   },
+   "clue": {
+    "es": "Busca el faro corto y el cilindro alto.",
+    "en": "Find the short lighthouse and the tall cylinder."
+   },
+   "reveal": {
+    "es": "A taller light replaced the old river-mouth light for wider coverage, and the original lens eventually returned to the old building."
+   },
+   "source": {
+    "url": "https://www.cartaya.es/es/turismo/lugares/faros-de-el-rompido",
+    "publisher": "Ayuntamiento de Cartaya"
+   }
+  },
+  {
+   "id": "osm:w514001027",
+   "name": "Plaza del Salitre",
+   "category": "plaza",
+   "mechanic": "match",
+   "lat": 37.595004,
+   "lng": -1.316862,
+   "areaId": "ES:municipality:30026",
+   "title": {
+    "es": "¿Qué representa la base?",
+    "en": "What Does the Base Represent?"
+   },
+   "clue": {
+    "es": "Mira la base gris bajo la piedra clara. ¿Qué molde la reproduciría, uno de lados rectos o uno de lados inclinados?",
+    "en": "Look at the gray base under the light stone. Which mold would reproduce it, one with straight sides or one with sloped sides?"
+   },
+   "reveal": {
+    "es": "La base representa un lingote de plomo y el mármol de Macael recuerda a las familias mineras llegadas de Almería."
+   },
+   "source": {
+    "url": "https://www.mazarron.es/es/ayuntamiento/noticias/Mazarron-honra-la-memoria-de-sus-mineros-fallecidos-en-accidentes-laborales-con-la-inauguracion-de-un-monumento-en-la-Plaza-del-Salitre/",
+    "publisher": "Ayuntamiento de Mazarrón, unveiling and designer Mariano Guillén explaining the shapes"
+   }
+  },
+  {
+   "id": "osm:w557319567",
+   "name": "Plaza de la Constitución",
+   "category": "plaza",
+   "mechanic": "identify",
+   "lat": 37.104475,
+   "lng": -3.605771,
+   "areaId": "ES:municipality:18084",
+   "title": {
+    "es": "Plaza de la Constitución: ¿Escenario o asientos?",
+    "en": "Constitution Square: Stage or Seats?"
+   },
+   "clue": {
+    "es": "Fíjate en los peldaños más anchos. ¿Cuáles sirven mejor para sentarse a ver una función en la explanada?",
+    "en": "Notice the wider steps. Which ones would work best for sitting and watching a performance on the open area?"
+   },
+   "reveal": {
+    "es": "CUAC Arquitectura aprovechó el desnivel para que la plaza de Gójar también sirva como escenario al aire libre."
+   },
+   "source": {
+    "url": "https://lacasadelaarquitectura.es/recurso/adecuacion-de-la-plaza-de-la-constitucion-de/d5d19b22-4782-4888-a4a0-5ae360451a99",
+    "publisher": "CUAC Arquitectura project account, national architecture museum, public access and exact coordinates"
+   }
+  },
+  {
+   "id": "osm:w57844499",
+   "name": "Jardín Santa Rosa",
+   "category": "park",
+   "mechanic": "trace",
+   "lat": 37.97159,
+   "lng": -1.123467,
+   "areaId": "ES:neighborhood:30030:25",
+   "title": {
+    "es": "El columpio de las nubes",
+    "en": "The Swing of the Clouds"
+   },
+   "clue": {
+    "es": "Busca el columpio pintado sobre las nubes en el mural El vuelo de la sonrisa.",
+    "en": "Find the painted swing above the clouds in the mural El vuelo de la sonrisa."
+   },
+   "reveal": {
+    "es": "La Compañía de Mario convirtió las paredes antes deterioradas del jardín Santa Rosa en un mural de realismo mágico con los niños como protagonistas."
+   },
+   "source": {
+    "url": "https://web.murcia.es/noticia/el-ayuntamiento-recupera-el-parque-de-santa-rosa-un-espacio-de-ocio-familiar-que-luce",
+    "publisher": "Ayuntamiento de Murcia, refurbishment and commissioned mural"
+   }
+  },
+  {
+   "id": "osm:w667940286",
+   "name": "Parque de la Balsa de las Tormentas",
+   "category": "monument",
+   "mechanic": "estimate",
+   "lat": 36.855393,
+   "lng": -2.441474,
+   "areaId": "ES:neighborhood:04013:1704",
+   "title": {
+    "es": "¿Qué oculta el verde?",
+    "en": "What Lies Beneath the Green?"
+   },
+   "clue": {
+    "es": "Mira las pérgolas y el verde desde la acera. ¿Qué cabría bajo el parque?",
+    "en": "Look at the pergolas and green space from the sidewalk. What could be hidden beneath the park?"
+   },
+   "reveal": {
+    "es": "Bajo el parque de Villablanca se construyó un tanque de tormentas de 15000 metros cúbicos."
+   },
+   "source": {
+    "url": "https://www.interalmeria.tv/2025/07/18/el-conocido-parque-de-tormentas-de-villablanca-es-remodelado-por-el-ayuntamiento/",
+    "publisher": "Interalmería TV municipal, imágenes de la remodelación de 2025"
+   }
+  },
+  {
+   "id": "osm:w668043549",
+   "name": "Mural Independencia de Benalup – Centro Cultural Jerome Mintz",
+   "category": "library",
+   "mechanic": "reconstruct",
+   "lat": 36.343534,
+   "lng": -5.80883,
+   "areaId": "ES:municipality:11901",
+   "title": {
+    "es": "Mural de la Independencia de Benalup",
+    "en": "Mural of the Independence of Benalup"
+   },
+   "clue": {
+    "es": "Busca una cabeza animal sobre un cuerpo humano.",
+    "en": "Find an animal head on a human body."
+   },
+   "reveal": {
+    "es": "Franco Fasoli empleó aves, toros y ciervos de la zona para imaginar un encuentro entre los nombres del pueblo."
+   },
+   "source": {
+    "url": "https://metalmagazine.eu/es/post/franco-fasoli",
+    "publisher": "Franco Fasoli interviewed directly about the Benalup work"
+   }
+  },
+  {
+   "id": "osm:w668112225",
+   "name": "Antiguo Consorcio Almadrabero de La Atunara",
+   "category": "other_named",
+   "mechanic": "predict",
+   "lat": 36.179786,
+   "lng": -5.336882,
+   "areaId": "ES:municipality:11022",
+   "title": {
+    "es": "La Torre del Almadraba",
+    "en": "The Almadraba Tower"
+   },
+   "clue": {
+    "es": "Busca la torre de esquina del edificio blanco. ¿Dónde guardarías una red enorme al acabar la temporada, en la torre o en las naves bajas?",
+    "en": "Find the corner tower of the white building. Where would you store a huge net after the season, in the tower or in the lower buildings?"
+   },
+   "reveal": {
+    "es": "The almadraba compound by La Atunara's port was built to put away the gear for the tuna trap, including complex nets held by anchors."
+   },
+   "source": {
+    "url": "https://repositorio.iaph.es/bitstream/11532/263769/1/ccuegor%2C%2Bph-80-32.pdf#page=6",
+    "publisher": "Instituto Andaluz del Patrimonio Histórico"
+   }
+  },
+  {
+   "id": "osm:w677489370",
+   "name": "Plaza del Pueblo de Olula de Castro",
+   "category": "memorial",
+   "mechanic": "reconstruct",
+   "lat": 37.174962,
+   "lng": -2.473948,
+   "areaId": "ES:municipality:04068",
+   "title": {
+    "es": "El Teatro de los Capitanes",
+    "en": "The Theater of the Captains"
+   },
+   "clue": {
+    "es": "Busca dos extremos de la plaza donde se podrían ubicar los capitanes.",
+    "en": "Find two ends of the square where the captains could stand."
+   },
+   "reveal": {
+    "es": "Los vecinos recuperaron el teatro de los capitanes con nuevos textos y memoria oral."
+   },
+   "source": {
+    "url": "https://blog.dipalme.org/batallas-entre-moros-y-cristianos-centran-las-fiestas-populares-de-olula-de-castro/",
+    "publisher": "Diputación de Almería, festival documentation and oral recovery"
+   }
+  },
+  {
+   "id": "osm:w698704126",
+   "name": "Paseo Marítimo · antiguo espigón de La Térmica",
+   "category": "viewpoint",
+   "mechanic": "predict",
+   "lat": 36.821547,
+   "lng": -2.442769,
+   "areaId": "ES:neighborhood:04013:1698",
+   "title": {
+    "es": "El espigón que sirve a la ciudad",
+    "en": "The Spur That Serves the City"
+   },
+   "clue": {
+    "es": "Mira el espigón ancho que sale de la playa de la Térmica. ¿Para qué lo usaban?",
+    "en": "Look at the wide pier that extends from the beach of La Térmica. What was it used for?"
+   },
+   "reveal": {
+    "es": "El espigón se construyó para captar agua de mar para refrigerar la antigua central térmica."
+   },
+   "source": {
+    "url": "https://apalmeria.com/wp-content/uploads/2025/09/puepal2002_anejos_planos-1.pdf#page=74",
+    "publisher": "Autoridad Portuaria de Almería, documentación del deslinde de la costa"
+   }
+  },
+  {
+   "id": "osm:w715406428",
+   "name": "Ca n'Oliver",
+   "category": "castle",
+   "mechanic": "decode",
+   "lat": 41.360375,
+   "lng": 2.097596,
+   "areaId": "ES:municipality:08101",
+   "title": {
+    "es": "La Casa de Dos Cossos",
+    "en": "The Two-Part House"
+   },
+   "clue": {
+    "es": "Busca el carrer Xipreret i la casa amb dos cossos adossats.",
+    "en": "Find the street Xipreret and the house with two attached parts."
+   },
+   "reveal": {
+    "es": "Antiga casa de pagès formada per dos cossos adossats."
+   },
+   "source": {
+    "url": "https://patrimonicultural.diba.cat/element/ca-noliver",
+    "publisher": "Diputació de Barcelona, Oficina de Patrimoni Cultural"
+   }
+  },
+  {
+   "id": "osm:w737584360",
+   "name": "El Éxodo, Plaza Nueva del Saucedo",
+   "category": "artwork",
+   "mechanic": "trace",
+   "lat": 36.998093,
+   "lng": -4.368402,
+   "areaId": "ES:municipality:29096",
+   "title": {
+    "es": "¿A dónde llega la barca?",
+    "en": "Where does the boat lead?"
+   },
+   "clue": {
+    "es": "Sigue con la vista la barca del mural hasta el edificio rosa. ¿Qué lugar del pueblo crees que espera al otro lado?",
+    "en": "Follow the boat in the mural with your eyes until the pink building. What place in the town do you think is waiting on the other side?"
+   },
+   "reveal": {
+    "es": "Mister Kaikus invirtió el viaje de Caronte para celebrar cómo el pueblo acogió a sus artistas."
+   },
+   "source": {
+    "url": "https://las4esquinas.com/el-exodo-de-los-infiernos-al-paraiso-en-villanueva-del-rosario/",
+    "publisher": "Local reporting of artistic programme and first-hand photographs of the entire mural"
+   }
+  },
+  {
+   "id": "osm:w748955736",
+   "name": "Teatro Circo",
+   "category": "music_venue",
+   "mechanic": "imagine",
+   "lat": 37.988109,
+   "lng": -1.128368,
+   "areaId": "ES:neighborhood:30030:17",
+   "title": {
+    "es": "El Circo de los Sonidos",
+    "en": "The Circus of Sounds"
+   },
+   "clue": {
+    "es": "Mira el rótulo que dice 'Teatro Circo' al exterior. ¿Qué sonido imaginarías si estuvieras allí el primer día?",
+    "en": "Look at the sign that says 'Teatro Circo' outside. What sound would you imagine if you were there on the first day?"
+   },
+   "reveal": {
+    "es": "En 1892 una compañía ecuestre actuó en la inauguración del Teatro Circo de Murcia."
+   },
+   "source": {
+    "url": "https://www.teatrocircomurcia.es/historia.php",
+    "publisher": "Teatro Circo Murcia, archivo e historia del teatro"
+   }
+  },
+  {
+   "id": "osm:w81104157",
+   "name": "Plaza de Andalucía",
+   "category": "plaza",
+   "mechanic": "predict",
+   "lat": 36.930808,
+   "lng": -4.528687,
+   "areaId": "ES:municipality:29902",
+   "title": {
+    "es": "La Fuente y la Haba",
+    "en": "The Fountain and the Bean"
+   },
+   "clue": {
+    "es": "Busca la fuente roja: ¿qué se reparte en el Día de la Haba?",
+    "en": "Find the red fountain: What is served on Bean Day?"
+   },
+   "reveal": {
+    "es": "En el Día de la Haba se reparten en esta plaza cazuelas y tortillas de habas."
+   },
+   "source": {
+    "url": "https://www.andalucia.org/event/d%C3%ADa-de-la-haba/7286102/",
+    "publisher": "Junta de Andalucía, exact Plaza de Andalucía festival venue and traditional preparations, paired with exterior photo"
+   }
+  },
+  {
+   "id": "osm:w842120616",
+   "name": "Plaza de Andalucía",
+   "category": "plaza",
+   "mechanic": "match",
+   "lat": 37.228583,
+   "lng": -6.894539,
+   "areaId": "ES:municipality:21055",
+   "title": {
+    "es": "La Fuente y los Escudos",
+    "en": "The Fountain and the Crests"
+   },
+   "clue": {
+    "es": "Mira los escudos de cerámica en la fuente y compara con los de los bancos. ¿Cuál te serviría como mapa?",
+    "en": "Look at the ceramic crests on the fountain and compare them with those on the benches. Which would serve as a map?"
+   },
+   "reveal": {
+    "es": "Los bancos muestran los blasones de las casas señoriales propietarias de la villa de Palos."
+   },
+   "source": {
+    "url": "https://palosfrontera.com/calle-andalucia-4/",
+    "publisher": "Ayuntamiento de Palos de la Frontera, audioguía municipal"
+   }
+  },
+  {
+   "id": "osm:w842809762",
+   "name": "Plaza del 28 de Febrero",
+   "category": "plaza",
+   "mechanic": "predict",
+   "lat": 37.375136,
+   "lng": -6.963583,
+   "areaId": "ES:municipality:21035",
+   "title": {
+    "es": "El Anfiteatro del Sol",
+    "en": "The Sun's Amphitheater"
+   },
+   "clue": {
+    "es": "Mira las gradas entre los dos niveles de la plaza. ¿Dónde colocarías la pantalla para ver una película?",
+    "en": "Look at the steps between the two levels of the square. Where would you place the screen to watch a movie?"
+   },
+   "reveal": {
+    "es": "Los diseñadores aprovecharon el desnivel para crear un anfiteatro que sirve de cine al aire libre en verano."
+   },
+   "source": {
+    "url": "https://www.gibraleon.com/web/wp-content/uploads/2017/08/Revista-San-Roque-2017.pdf#page=4",
+    "publisher": "Ayuntamiento de Gibraleón, programa de cine de verano en 28F"
+   }
+  },
+  {
+   "id": "osm:w84541103",
+   "name": "Anamorfosis del submarino · Callejón Zorrilla",
+   "category": "artwork",
+   "mechanic": "predict",
+   "lat": 37.601445,
+   "lng": -0.983887,
+   "areaId": "ES:municipality:30016",
+   "title": {
+    "es": "La hélice que desaparece",
+    "en": "The Disappearing Propeller"
+   },
+   "clue": {
+    "es": "Mira la hélice junto a la entrada del callejón. ¿Qué sucede si imaginas que el submarino se mueve?",
+    "en": "Look at the propeller next to the entrance of the alley. What happens if you imagine the submarine moves?"
+   },
+   "reveal": {
+    "es": "Desde el punto de fuga, parezca introducirse en el interior de la pared."
+   },
+   "source": {
+    "url": "https://www.cartagena.es/detalle_noticias.asp?id=89325",
+    "publisher": "Ayuntamiento de Cartagena"
+   }
+  },
+  {
+   "id": "osm:w867064101",
+   "name": "Soportales del Ayuntamiento de Fiñana",
+   "category": "historic_building",
+   "mechanic": "imagine",
+   "lat": 37.171225,
+   "lng": -2.840818,
+   "areaId": "ES:municipality:04045",
+   "title": {
+    "es": "Bajo los soportales del Ayuntamiento",
+    "en": "Under the Town Hall Porticos"
+   },
+   "clue": {
+    "es": "Mira hacia la Plaza de la Constitución. ¿Bajo qué arco se podría jugar a las cartas?",
+    "en": "Look toward the Constitution Square. Under which arch could a game of cards be played?"
+   },
+   "reveal": {
+    "es": "El cronista Juan Antonio Egea encontró al sacristán de Fiñana jugando a las cartas bajo estos soportales."
+   },
+   "source": {
+    "url": "https://blog.dipalme.org/wp-content/uploads/2020/05/EgeaVol4.pdf#page=187",
+    "publisher": "Instituto de Estudios Almerienses, Egea’s original eyewitness essay, paired with the current plaza photograph"
+   }
+  },
+  {
+   "id": "osm:w877298595",
+   "name": "Explanada de la Ermita de las Ánimas de Turón",
+   "category": "memorial",
+   "mechanic": "predict",
+   "lat": 36.86907,
+   "lng": -3.061687,
+   "areaId": "ES:municipality:18181",
+   "title": {
+    "es": "¿Dónde continuaría la charla?",
+    "en": "Where Would the Conversation Continue?"
+   },
+   "clue": {
+    "es": "Observa el pequeño espacio cubierto delante de la ermita. ¿Dónde se podría continuar la conversación?",
+    "en": "Look at the small covered space in front of the chapel. Where could the conversation continue?"
+   },
+   "reveal": {
+    "es": "El pequeño porche se usaba para reuniones y resguardo del tiempo."
+   },
+   "source": {
+    "url": "https://www.alpujarraturistica.com/municipios/turon/",
+    "publisher": "Asociación de Turismo de la Alpujarra, local heritage inventory and exterior area function"
+   }
+  },
+  {
+   "id": "osm:w878565772",
+   "name": "Plaza del Vagón de Doña María",
+   "category": "other_named",
+   "mechanic": "predict",
+   "lat": 37.134885,
+   "lng": -2.712299,
+   "areaId": "ES:municipality:04901",
+   "title": {
+    "es": "El Vagón de Doña María",
+    "en": "Doña María's Train Car"
+   },
+   "clue": {
+    "es": "Mira las ruedas del vagón y los raíles cortos. ¿Cómo crees que llegó hasta aquí?",
+    "en": "Look at the wheels of the car and the short tracks. How do you think it got here?"
+   },
+   "reveal": {
+    "es": "ASAFAL salvó el vagón del desguace y lo llevó a Doña María por carretera en un camión góndola."
+   },
+   "source": {
+    "url": "https://asafal.es/traslado-del-vagon-j2/",
+    "publisher": "ASAFAL, original account and photographs from the wagon’s rescuers"
+   }
+  },
+  {
+   "id": "osm:w904587367",
+   "name": "Era de los Carmona y Torre del Reloj de Alsodux",
+   "category": "memorial",
+   "mechanic": "compare",
+   "lat": 37.002515,
+   "lng": -2.593564,
+   "areaId": "ES:municipality:04015",
+   "title": {
+    "es": "La Torre que Marca el Tiempo",
+    "en": "The Tower That Marks Time"
+   },
+   "clue": {
+    "es": "Mira la esfera de la torre. Si el reloj fuera del tamaño de uno de pulsera, ¿desde qué parte del pueblo dejarías de verlo?",
+    "en": "Look at the tower's face. If the clock were the size of a wristwatch, from which part of the village would you no longer see it?"
+   },
+   "reveal": {
+    "es": "La torre dio una hora común a los vecinos que no podían permitirse un reloj."
+   },
+   "source": {
+    "url": "https://turismoalmeria.com/interes/torre-de-reloj-alsodux",
+    "publisher": "Diputación de Almería, clock tower card with exact geography and community role"
+   }
+  },
+  {
+   "id": "osm:w95778348",
+   "name": "Mirador del Cerrillo de la Cruz",
+   "category": "viewpoint",
+   "mechanic": "identify",
+   "lat": 36.953587,
+   "lng": -3.858828,
+   "areaId": "ES:municipality:18077",
+   "title": {
+    "es": "La cima plana de la Mesa de Fornes",
+    "en": "The Flat Top of the Mesa de Fornes"
+   },
+   "clue": {
+    "es": "Busca la cima donde la silueta parece casi plana y podrías apoyar un plato.",
+    "en": "Look for the peak where the silhouette seems almost flat and could hold a plate."
+   },
+   "reveal": {
+    "es": "En la Mesa de Fornes hubo un poblado amurallado hace casi tres mil años."
+   },
+   "source": {
+    "url": "https://www.ponientegranada.es/lugar/lugares-de-interes-turistico/miradores/cerrillo-de-la-cruz-mirador-de-fornes/",
+    "publisher": "Poniente Granadino public lookout page with exact pin and panorama"
+   }
+  },
+  {
+   "id": "osm:w963248628",
+   "name": "Plaza del Mentidero",
+   "category": "park",
+   "mechanic": "imagine",
+   "lat": 36.535786,
+   "lng": -6.301221,
+   "areaId": "ES:neighborhood:11012:1588",
+   "title": {
+    "es": "El corazón del barrio y el grito de la libertad",
+    "en": "The Heart of the Neighborhood and the Cry of Freedom"
+   },
+   "clue": {
+    "es": "Mira el eje de este barrio y busca la fecha en que se proclamó algo importante.",
+    "en": "Look at the axis of this neighborhood and find the date when something important was proclaimed."
+   },
+   "reveal": {
+    "es": "Tuvo lugar la segunda proclamación pública de la misma."
+   },
+   "source": {
+    "url": "https://turismo.cadiz.es/es/rutas-y-visitas-en-cadiz/plaza-del-mentidero",
+    "publisher": "Ayuntamiento de Cádiz, Turismo Cádiz"
+   }
+  },
+  {
+   "id": "osm:w96748000",
+   "name": "Los Resbalaeros, Cuevas del Becerro",
+   "category": "other_named",
+   "mechanic": "compare",
+   "lat": 36.871134,
+   "lng": -5.043736,
+   "areaId": "ES:municipality:29048",
+   "title": {
+    "es": "El tobogán de Los Resbalaeros",
+    "en": "The Slide of Los Resbalaeros"
+   },
+   "clue": {
+    "es": "Busca una superficie lisa y inclinada junto al sendero de Los Resbalaeros.",
+    "en": "Look for a smooth and sloped surface near the trail of Los Resbalaeros."
+   },
+   "reveal": {
+    "es": "Los niños de Cuevas del Becerro usaban la roca de Los Resbalaeros como tobogán."
+   },
+   "source": {
+    "url": "https://turismolacueva.es/turismo-activo/ruta-de-las-fuentes",
+    "publisher": "Turismo Cuevas del Becerro, municipal trail and its own GPX"
+   }
+  },
+  {
+   "id": "osm:w96826341",
+   "name": "Fuente del Caño, Serrato",
+   "category": "fountain",
+   "mechanic": "identify",
+   "lat": 36.884415,
+   "lng": -4.979861,
+   "areaId": "ES:municipality:29904",
+   "title": {
+    "es": "El Labio Desgastado",
+    "en": "The Worn Lip"
+   },
+   "clue": {
+    "es": "Busca la parte gastada del borde de piedra bajo los caños. ¿Qué pudo rozar tantas veces justo ahí?",
+    "en": "Find the worn edge of the stone basin under the pipes. What could have rubbed there so many times?"
+   },
+   "reveal": {
+    "es": "Las cántaras de barro llenas rozaban el borde de la pileta y desgastaron la piedra."
+   },
+   "source": {
+    "url": "https://sierradelasnieves.es/cultura-patrimonio/fuente-del-cano-serrato/",
+    "publisher": "Mancomunidad Sierra de las Nieves, pictured exact fountain and wear explanation"
+   }
+  },
+  {
+   "id": "osm:w98697850",
+   "name": "Mercado de Carranque",
+   "category": "market",
+   "mechanic": "reconstruct",
+   "lat": 36.717035,
+   "lng": -4.446438,
+   "areaId": "ES:neighborhood:29067:132",
+   "title": {
+    "es": "La Puerta del Mercado",
+    "en": "The Market's Entrance"
+   },
+   "clue": {
+    "es": "Observa la entrada central enmarcada en granate entre dos alas blancas.",
+    "en": "Spot the central entrance framed in red between two white wings."
+   },
+   "reveal": {
+    "es": "El Mercado de Carranque abrió en 1958 para sustituir los pequeños puestos improvisados en pisos de vecinos."
+   },
+   "source": {
+    "url": "https://www.malaga.eu/la-ciudad/mercados-y-mercadillos/detalle/Mercado-de-Carranque-00001/",
+    "publisher": "Ayuntamiento de Málaga, mercado municipal con galería"
+   }
+  }
+ ]
+}

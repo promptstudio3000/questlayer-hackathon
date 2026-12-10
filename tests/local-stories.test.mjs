@@ -1,0 +1,131 @@
+// Local stories (docs/LOCAL-STORIES.md): reviewed place quests from the
+// external quest database, shown as POI visits with the source sentence.
+import test from "node:test";
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import { latLngToCell, cellToLatLng } from "h3-js";
+import { openDatabase, createPlayer } from "../server/database.mjs";
+import { ensureWorld, worldView } from "../server/world.mjs";
+import { claimQuest } from "../server/game.mjs";
+import { planCellPoiQuests, staticPoiSource, POI_XP } from "../server/poi-quests.mjs";
+import { LOCAL_STORY_TEMPLATE, localStoryText, setLocalStoryPacks, withLocalStories } from "../server/local-stories.mjs";
+
+const NOW = Date.parse("2026-11-02T11:00:00Z");
+const cell = latLngToCell(50.08, 14.42, 7);
+const [clat, clng] = cellToLatLng(cell);
+
+function grid() {
+  const out = [];
+  let n = 0;
+  for (let i = -6; i <= 6; i++)
+    for (let j = -6; j <= 6; j++) {
+      const lat = clat + (i * 150) / 110540,
+        lng = clng + (j * 150) / (111320 * Math.cos((clat * Math.PI) / 180));
+      if (latLngToCell(lat, lng, 7) !== cell) continue;
+      out.push({ id: `osm:n${1000 + n}`, category: ["park", "fountain", "monument"][n % 3], name: `Place ${n}`, notability: 0, lat, lng, h3r7: cell });
+      n++;
+    }
+  return out;
+}
+const POIS = grid();
+const STORY = {
+  id: POIS[7].id,
+  name: "Old farmstead",
+  category: "information_board",
+  lat: POIS[7].lat,
+  lng: POIS[7].lng,
+  title: { cs: "Zjisti, kam šly lísky", en: "Trace where the plums went" },
+  clue: { cs: "Najdi chalupu na panelu sedm.", en: "Find the farmhouse on panel seven." },
+  reveal: { cs: "Ovoce se na zimu konzervovalo sušením." },
+  source: { url: "https://example.org/panel7", publisher: "Municipality" },
+};
+// A story place the POI file does not hold.
+const EXTRA = { ...STORY, id: "cz-landmark:1", name: "Hidden spring", lat: POIS[30].lat + 0.0004, lng: POIS[30].lng };
+const PACK = { country: "CZ", lang: "cs", stories: [STORY, EXTRA] };
+
+const mapData = {
+  fetcher: async () =>
+    new Response(JSON.stringify({ elements: [{ type: "way", id: 1, tags: { highway: "footway" }, geometry: [{ lat: clat, lon: clng }, { lat: clat + 0.002, lon: clng }] }] }), {
+      headers: { "content-type": "application/json" },
+    }),
+};
+
+test("story places are marked in the cell and missing ones are added", (t) => {
+  setLocalStoryPacks([PACK]);
+  t.after(() => setLocalStoryPacks(null));
+  const rows = withLocalStories(POIS, cell);
+  assert.equal(rows.find((p) => p.id === STORY.id).story, true);
+  assert.equal(rows.find((p) => p.id === EXTRA.id).name, "Hidden spring");
+  assert.equal(rows.length, POIS.length + 1);
+  assert.equal(withLocalStories(POIS, latLngToCell(49.74, 13.37, 7)), POIS, "a cell without stories is unchanged");
+});
+
+test("the cell plan picks story places first, as single visits, never hunts, chests or clues", (t) => {
+  setLocalStoryPacks([PACK]);
+  t.after(() => setLocalStoryPacks(null));
+  const plan = planCellPoiQuests({ cell, day: "2026-11-02", pois: withLocalStories(POIS, cell) });
+  const stories = plan.quests.filter((q) => q.template === LOCAL_STORY_TEMPLATE);
+  assert.equal(stories.length, 2);
+  for (const q of stories) assert.ok(!q.chest && q.pois.length === 1);
+  for (const q of plan.quests.filter((q) => q.template !== LOCAL_STORY_TEMPLATE))
+    for (const p of q.pois) assert.ok(!p.story);
+});
+
+test("story text follows the language; the reveal is the source sentence", (t) => {
+  setLocalStoryPacks([PACK]);
+  t.after(() => setLocalStoryPacks(null));
+  const cs = localStoryText(STORY.id, "cs"),
+    en = localStoryText(STORY.id, "en");
+  assert.equal(cs.title, "Zjisti, kam šly lísky");
+  assert.equal(en.description, "Find the farmhouse on panel seven.");
+  assert.equal(en.story.reveal, "Ovoce se na zimu konzervovalo sušením.");
+  assert.equal(en.story.revealLang, "cs");
+  assert.equal(en.story.sourceUrl, "https://example.org/panel7");
+  assert.equal(localStoryText("osm:n0", "en"), null);
+});
+
+test("a story quest is a POI visit that pays the visit XP and shows its story", async (t) => {
+  setLocalStoryPacks([PACK]);
+  t.after(() => setLocalStoryPacks(null));
+  const db = openDatabase(":memory:");
+  try {
+    const player = createPlayer(db, "Walker", NOW);
+    const w = await ensureWorld(db, { lat: clat, lng: clng }, false, NOW, { mapData, poiSource: staticPoiSource(POIS) });
+    const story = worldView(db, w.id, player, { now: NOW, lang: "cs" }).quests.find((q) => q.story);
+    assert.ok(story, "a story quest is on the map");
+    assert.equal(story.kind, "visit");
+    assert.equal(story.gold_u, 0);
+    assert.equal(story.title, "Zjisti, kam šly lísky");
+    assert.equal(story.activity.templateId, "poi-visit");
+    const r = claimQuest(db, player, story.id, { lat: story.lat, lng: story.lng, accuracy: 5, timestamp: NOW }, NOW);
+    assert.equal(r.xp, POI_XP.visit * (story.tier === 3 ? 2 : 1));
+  } finally {
+    db.close();
+  }
+});
+
+test("the shipped packs hold reviewed stories with a source and a local reveal", () => {
+  for (const country of ["cz", "es"]) {
+    const pack = JSON.parse(readFileSync(new URL(`../server/local-stories/${country}.json`, import.meta.url), "utf8"));
+    assert.equal(pack.schema, "questlayer.local-stories/1");
+    assert.ok(pack.stories.length > 100);
+    for (const s of pack.stories) {
+      assert.ok(s.title.en && s.clue.en, s.id + " has English text");
+      assert.ok(s.reveal[pack.lang], s.id + " has the source sentence");
+      assert.match(s.source.url, /^https:\/\//);
+    }
+  }
+});
+
+test("a story cell gets its stories even without the POI file", async (t) => {
+  setLocalStoryPacks([PACK]);
+  t.after(() => setLocalStoryPacks(null));
+  const db = openDatabase(":memory:");
+  try {
+    const w = await ensureWorld(db, { lat: clat, lng: clng }, false, NOW, { mapData, poiSource: null });
+    const stories = worldView(db, w.id, null, { now: NOW }).quests.filter((q) => q.story);
+    assert.equal(stories.length, 2);
+  } finally {
+    db.close();
+  }
+});

@@ -7,6 +7,7 @@ import { questDisplayObjective, questDisplayTitle } from "./quest-copy";
 import { gold, remaining } from "./api";
 import LandmarkClue from "./LandmarkClue";
 import { tr } from "./i18n";
+import { LocalStory } from "./LocalStory";
 import { zoneInteriorMargin } from "./zone-presence";
 import { questTarget, remainingQuestStops } from "./quest-route";
 import { activityKind } from "./activity-view";
@@ -46,7 +47,7 @@ export function QuestBrief({ quest: q, zone, position, now, tier, arena, fix, on
   return <section className="quest-detail quest-brief" role="region" aria-label={title} tabIndex={-1} id={"quest-" + q.id}>
     {(routeProgress || status) && <p className={`quest-brief-status${routeProgress ? " quest-brief-progress" : ""}`}>{routeProgress ? <strong>{q.visitedStops ? tr("Any order") : tr("Next stop")} · {tr("Stop {0} of {1}", {0: targetNumber, 1: steps})}</strong> : status}</p>}
     <h2 className="sr-only" ref={heading} tabIndex={-1}>{title}</h2>
-    <p className="quest-brief-description activity-objective">{questDisplayObjective(q.activity?.objective || q.description)}</p>
+    <p className="quest-brief-description activity-objective">{q.story ? q.description : questDisplayObjective(q.activity?.objective || q.description)}</p>
     {q.kind === "route" && <ol className="activity-step-diagram" aria-label={q.visitedStops ? tr("Any order") : tr("Activity overview")}>
       {Array.from({ length: steps }, (_, i) => <li key={i} data-done={(q.visitedStops ? q.visitedStops.includes(i) : i < (q.checkpoint || 0)) || undefined}>
         <span>{activityKind(q) === "return" && i === steps - 1 ? 1 : i + 1}</span>
@@ -63,6 +64,7 @@ export function QuestBrief({ quest: q, zone, position, now, tier, arena, fix, on
     </div>
     {!q.completed && open && here && q.clue && <LandmarkClue clue={q.clue} choice={choice} disabled={busy} onChoose={onChoose} />}
     {!!q.completed && q.clue?.result && <LandmarkClue clue={q.clue} choice={q.clue.result.choice} disabled onChoose={() => {}} />}
+    {!!q.completed && q.story?.reveal && <LocalStory story={q.story} />}
     {requirement && <p className="quest-brief-requirement" role="status">{requirement}</p>}
     {q.completed || !open ? <button className="primary-button" onClick={onMap}>{tr("Back to map")}<ArrowRight aria-hidden="true" /></button>
       : !online ? <button className="primary-button" disabled>{tr("You're offline")}</button>
@@ -73,3 +75,4 @@ export function QuestBrief({ quest: q, zone, position, now, tier, arena, fix, on
       </button>}
   </section>;
 }
+

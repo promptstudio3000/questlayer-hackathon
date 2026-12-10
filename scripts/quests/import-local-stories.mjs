@@ -36,6 +36,10 @@ const rows = db
 
 const clean = (s, max) => (typeof s === "string" ? s.replace(/\s+/g, " ").trim().slice(0, max) : "");
 const numbers = (s) => s.match(/\d+/g) ?? [];
+const sentence = (text) => {
+  const t = text.replace(/^[\s…."„“]+|[\s…,;:]+$/g, "");
+  return t ? t[0].toLocaleUpperCase() + t.slice(1) + (/[.!?"“”)]$/.test(t) ? "" : ".") : "";
+};
 const grounded = (text, evidence) => numbers(text).every((n) => evidence.includes(n));
 
 const stories = [];
@@ -83,7 +87,8 @@ for (const row of rows) {
     areaId: packet.areaId ?? null,
     title,
     clue,
-    reveal: { [localLang]: fact },
+    // The source sentence word for word; only the first letter and the full stop are added.
+    reveal: { [localLang]: sentence(fact) },
     source: { url: sourceUrl, publisher: clean(packet.evidence?.[0]?.publisher, 160) || null },
   });
 }

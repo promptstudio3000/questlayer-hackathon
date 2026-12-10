@@ -6,6 +6,7 @@ import {
   globeSpots,
   playerQuestStarts,
 } from "../server/globe-content.mjs";
+import { setLocalStoryPacks } from "../server/local-stories.mjs";
 
 function creatorDb() {
   const db = new DatabaseSync(":memory:");
@@ -70,8 +71,11 @@ test("globe content is cached for five minutes", () => {
     },
     clock: () => now,
   });
+  setLocalStoryPacks([{ country: "CZ", lang: "cs", stories: [{ id: "osm:n1", lat: 49.74, lng: 13.37 }] }]);
   const first = read();
-  assert.deepEqual(first.totals, { playerQuests: 2, cities: 1 });
+  setLocalStoryPacks(null);
+  assert.deepEqual(first.totals, { playerQuests: 2, localStories: 1, cities: 1 });
+  assert.ok(first.spots.some((s) => s[0] === 13.37 && s[1] === 49.74 && s[2] === 1));
   now = 60_000;
   assert.equal(read(), first);
   now = 6 * 60_000;

@@ -3392,5 +3392,10 @@
   "Track region": "Navigovat do oblasti",
   "Region": "Oblast",
   "Northern Gotchiverse atlas": "Atlas severního Gotchiversu",
-  "Your level and your skill decide this fight. Auras only change how it looks. If it gets away, you can try again in a few minutes — losing costs nothing.": "Tento souboj rozhoduje tvoje úroveň a dovednost. Aury mění jen vzhled. Když uteče, můžeš to za pár minut zkusit znovu — prohra nic nestojí."
+  "Your level and your skill decide this fight. Auras only change how it looks. If it gets away, you can try again in a few minutes — losing costs nothing.": "Tento souboj rozhoduje tvoje úroveň a dovednost. Aury mění jen vzhled. Když uteče, můžeš to za pár minut zkusit znovu — prohra nic nestojí.",
+  "The story of {0}": "Příběh místa {0}",
+  "From the local source, in {0}.": "Z místního zdroje, jazyk: {0}.",
+  "Czech": "čeština",
+  "Spanish": "španělština",
+  "Source": "Zdroj"
 }

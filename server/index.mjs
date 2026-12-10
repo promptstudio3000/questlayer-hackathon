@@ -3235,6 +3235,7 @@ async function api(req, res, url) {
     const w = worldView(db, url.searchParams.get("id"), player, {
       timing: (res.timingSpans = {}),
       near: url.searchParams.get("near") ?? undefined,
+      lang: url.searchParams.get("lang") === "cs" ? "cs" : "en",
       ...worldQuery({
         bounds: url.searchParams.get("bbox") ?? undefined,
         limit: url.searchParams.get("limit") ?? undefined,

@@ -18,7 +18,8 @@ import {
   type AdventureResult,
 } from "./adventure-results";
 import type { useAdventureResults } from "./useAdventureResults";
-import type { Item, Player } from "./types";
+import type { Item, Player, Quest } from "./types";
+import { LocalStory } from "./LocalStory";
 import "./adventure-results.css";
 import { tr } from "./i18n";
 
@@ -81,7 +82,10 @@ export function AdventureResultDialog({
   itemActions,
   intent = "reward",
   note,
+  quest,
 }: {
+  /** The quest of this result when it is on the map (local stories show their story). */
+  quest?: Quest;
   intent?: "reward" | "share";
   note?: string;
   /** Secure and share controls for the Aura in this result (slice 3). */
@@ -222,7 +226,7 @@ export function AdventureResultDialog({
                 <div className="reward-moment">
                   {item ? <div className="reward-moment-art"><AuraArt color={item.color} slot={item.slot} name={item.name} /></div>
                     : <div className="reward-moment-art"><GameObjectArt kind="discovery" state="completed" size={112} /></div>}
-                  <h3>{item?.name || result.title}</h3>
+                  <h3>{item?.name || (quest?.story ? quest.title : result.title)}</h3>
                   {item && <p className="reward-edition">
                     {set?.name && <span>{set.name}</span>}
                     {item.serial !== null && <span>#{item.serial}{edition && AURA_SUPPLY ? ` / ${AURA_SUPPLY}` : ""}</span>}
@@ -231,7 +235,8 @@ export function AdventureResultDialog({
                   </p>}
                   {result.reward && <p className="reward-moment-values"><strong>+{result.reward.xp} XP</strong>{result.reward.goldU > 0 && <> · {gold(result.reward.goldU, 6)} QGOLD</>}</p>}
                   {result.reward?.near && <p className="reward-moment-values"><strong>+{result.reward.near.amountNear} {tr("NEAR testnet")}</strong><br />{result.reward.near.state === "converted" ? tr("Converted to QGOLD") : result.reward.near.state === "conversion-carry" ? tr("Fractional NEAR remains credited") : tr("Awaiting QGOLD settlement")}</p>}
-                  {!item && result.reward && <p>{tr("No Aura this time. XP still counts.")}</p>}
+                  {!item && quest?.story?.reveal && <LocalStory story={quest.story} />}
+                  {!item && result.reward && !quest?.story && <p>{tr("No Aura this time. XP still counts.")}</p>}
                   {note && <p>{note}</p>}
                   {item && <p className="reward-cosmetic-note">{tr("Auras change your look, not your power.")}</p>}
                   {item && (!online || !selection.fresh) && <p role="status">{selection.checking ? tr("Checking what you own…") : tr("Go online to check you still own it before trying it on.")}</p>}

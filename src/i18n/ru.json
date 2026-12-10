@@ -3392,5 +3392,10 @@
   "{0} blocks": "Блоков: {0}",
   "Gotchiverse": "Gotchiverse",
   "The Citaadel": "Citaadel",
-  "Your level and your skill decide this fight. Auras only change how it looks. If it gets away, you can try again in a few minutes — losing costs nothing.": "Исход этого боя решают твой уровень и умение. Ауры меняют только внешний вид. Если он сбежит, через пару минут можно попробовать снова — проигрыш ничего не стоит."
+  "Your level and your skill decide this fight. Auras only change how it looks. If it gets away, you can try again in a few minutes — losing costs nothing.": "Исход этого боя решают твой уровень и умение. Ауры меняют только внешний вид. Если он сбежит, через пару минут можно попробовать снова — проигрыш ничего не стоит.",
+  "The story of {0}": "История места {0}",
+  "From the local source, in {0}.": "Из местного источника, язык: {0}.",
+  "Czech": "чешский",
+  "Spanish": "испанский",
+  "Source": "Источник"
 }
