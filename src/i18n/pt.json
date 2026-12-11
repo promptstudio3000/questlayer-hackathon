@@ -3399,5 +3399,13 @@
   "Spanish": "espanhol",
   "Source": "Fonte",
   "Legend": "Lenda",
-  "Photo: {0}": "Foto: {0}"
+  "Photo: {0}": "Foto: {0}",
+  "+{0} XP for each right answer": "+{0} XP por cada resposta certa",
+  "A question waits at this stop.": "Nesta paragem espera-te uma pergunta.",
+  "It was {0}": "Era: {0}",
+  "Notebook": "Caderno",
+  "Right!": "Certo!",
+  "Right: {0}": "Certo: {0}",
+  "{0} km · {1} stops": "{0} km · {1} paragens",
+  "{0} of {1} answers right": "{0} de {1} respostas certas"
 }

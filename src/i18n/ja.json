@@ -3399,5 +3399,13 @@
   "Spanish": "スペイン語",
   "Source": "出典",
   "Legend": "伝説",
-  "Photo: {0}": "写真: {0}"
+  "Photo: {0}": "写真: {0}",
+  "+{0} XP for each right answer": "正解ごとに +{0} XP",
+  "A question waits at this stop.": "この地点で問題が待っています。",
+  "It was {0}": "正解は {0}",
+  "Notebook": "ノート",
+  "Right!": "正解！",
+  "Right: {0}": "正解：{0}",
+  "{0} km · {1} stops": "{0} km · {1} か所",
+  "{0} of {1} answers right": "{1} 問中 {0} 問正解"
 }

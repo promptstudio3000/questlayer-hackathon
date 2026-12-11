@@ -3399,5 +3399,13 @@
   "Spanish": "španělština",
   "Source": "Zdroj",
   "Legend": "Legenda",
-  "Photo: {0}": "Foto: {0}"
+  "Photo: {0}": "Foto: {0}",
+  "+{0} XP for each right answer": "+{0} XP za každou správnou odpověď",
+  "A question waits at this stop.": "Na této zastávce tě čeká otázka.",
+  "It was {0}": "Správně bylo: {0}",
+  "Notebook": "Zápisník",
+  "Right!": "Správně!",
+  "Right: {0}": "Správně: {0}",
+  "{0} km · {1} stops": "{0} km · zastávek: {1}",
+  "{0} of {1} answers right": "Správně {0} z {1} odpovědí"
 }

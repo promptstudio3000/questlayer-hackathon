@@ -49,6 +49,6 @@ export function activityRequirement(quest: Quest, zone: Zone, position: Point, n
   if (zone.opensAt > now || quest.opens_at > now) return tr("Not open now");
   if (!arena && (!fix || !Number.isFinite(fix.accuracy) || fix.accuracy < 0 || fix.accuracy > 35 || !Number.isFinite(fix.timestamp) || now - fix.timestamp > 15000 || fix.timestamp > now + 2000)) return tr("Needs a fresh, accurate GPS fix.");
   if (metersBetween(position, questTarget(quest, position)) > 25) return tr("Be within {0} m of the pinned place to complete it.", { 0: 25 });
-  if (zone.geometry && zoneInteriorMargin(zone, position) === null) return tr("Step inside the place first, then confirm your visit.");
+  if (zone.geometry && zone.source !== "walk" && zoneInteriorMargin(zone, position) === null) return tr("Step inside the place first, then confirm your visit.");
   return null;
 }

@@ -77,6 +77,8 @@ export type Zone = {
   source?: string;
   /** POI quest place: its map category (castle, fountain, ...) and place ids. */
   poi?: { category: string; ids: string[] };
+  /** A themed walk's start (server/walks.mjs): the zone marks only where it begins. */
+  walk?: { id: string; theme: string; finale: string };
   sector?: string;
   shapeFamily?: string;
   kind: string;
@@ -147,6 +149,8 @@ export type Quest = Point & {
   activity?: QuestActivity;
   nearPrize?: {amountYocto:string;amountNear:string;available:boolean;settlementAsset:'QGOLD';manifestHash:string};
   clue?: QuestClue;
+  /** A themed walk (server/walks.mjs): the stop ahead and the notebook so far. */
+  walk?: WalkView;
   /** A local story (server/local-stories.mjs): the source sentence shown after the visit. */
   story?: {
     place: string; reveal: string; revealLang: string; sourceUrl: string | null; publisher: string | null; tale?: string | null;
@@ -435,4 +439,36 @@ export type NearbyExplorer = Point & {
     gold?: { frame?: string; emote?: string; emoteUntil?: number };
     wearables?: WornWearable[];
   };
+};
+
+/** A fact as the source wrote it, with an English translation next to it. */
+export type WalkFact = { text: string | null; lang: string; en: string | null; source: { url: string; publisher: string | null } | null };
+/** A themed walk as the player sees it (server/walks.mjs walkView). */
+export type WalkView = {
+  id: string;
+  theme: string;
+  city: string | null;
+  lengthM: number;
+  stopCount: number;
+  finale: { name: string; category: string };
+  right: number;
+  asked: number;
+  answerXp: number;
+  stop: {
+    index: number;
+    name: string;
+    category: string;
+    finale: boolean;
+    look: string | null;
+    photo: { url: string; author: string; license: string; licenseUrl: string | null; page: string | null } | null;
+    game: { type: string; prompt: string; options: string[] } | null;
+  } | null;
+  notebook: {
+    index: number;
+    name: string;
+    category: string;
+    fact: WalkFact | null;
+    about: WalkFact | null;
+    question?: { prompt: string; answer: string; choice: string | null; correct: boolean };
+  }[];
 };

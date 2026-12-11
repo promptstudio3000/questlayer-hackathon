@@ -3,6 +3,11 @@
 // fountain, ...), so generated quest pins don't all look alike.
 const EMBLEMS: Record<string, string> = {
   castle: "🏰",
+  chateau: "🏰",
+  castle_ruins: "🏚️",
+  lookout_tower: "🗼",
+  tree: "🌳",
+  mural: "🎨",
   ruins: "🏚️",
   memorial: "🕯️",
   monument: "🎖️",

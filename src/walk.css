@@ -1,0 +1,28 @@
+/* Themed walk in the quest detail (src/WalkBrief.tsx, server/walks.mjs). */
+.walk-brief { display: grid; gap: 12px; text-align: start; }
+.walk-meta { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 4px 6px; margin: 0; font-size: var(--text-meta); color: var(--ink-secondary); }
+.walk-meta svg, .walk-brief h3 svg, .walk-look svg, .walk-answer svg { width: 18px; height: 18px; flex: none; }
+.walk-stop { display: grid; gap: 8px; padding: 12px; border-radius: var(--radius-item); background: var(--surface-soft); }
+.walk-brief h3 { display: flex; align-items: center; gap: 6px; margin: 0; font-size: var(--text-title); }
+.walk-stop h3 svg { color: var(--action); }
+.walk-look { display: flex; gap: 6px; margin: 0; font-size: var(--text-body); }
+.walk-look svg { margin-top: 3px; color: var(--action); }
+.walk-game { display: grid; gap: 6px; margin: 0; padding: 0; border: 0; }
+.walk-game legend { margin-bottom: 6px; font-weight: 700; }
+.walk-game .clue-option { display: flex; align-items: center; gap: 10px; min-height: 48px; padding: 8px 12px; border: 1px solid var(--control-border); border-radius: var(--radius-control); background: var(--surface-raised); cursor: pointer; }
+.walk-game .clue-option:has(input:checked) { border-color: var(--action); box-shadow: inset 0 0 0 1px var(--action); }
+.walk-game .clue-option input { flex: none; width: 18px; height: 18px; accent-color: var(--action); }
+.walk-brief .fine-print { margin: 0; font-size: var(--text-note); color: var(--ink-secondary); }
+.walk-notebook { display: grid; gap: 8px; }
+.walk-notebook h3 { flex-wrap: wrap; font-size: var(--text-body); }
+.walk-score { margin-inline-start: auto; font-size: var(--text-meta); font-weight: 400; color: var(--ink-secondary); }
+.walk-notebook ol { display: grid; gap: 10px; margin: 0; padding: 0; list-style: none; }
+.walk-notebook li { display: grid; gap: 4px; padding: 10px 12px; border: 1px solid var(--decorative-border); border-radius: var(--radius-item); }
+.walk-answer { display: inline-flex; align-items: center; gap: 4px; justify-self: start; padding: 2px 8px; border-radius: 999px; font-size: var(--text-note); background: var(--error-surface); color: var(--error); }
+.walk-answer.right { background: var(--success-surface); color: var(--success); }
+.walk-fact p, .walk-fact blockquote { margin: 0; font-size: var(--text-body); line-height: 1.45; }
+.walk-fact details { margin-top: 4px; font-size: var(--text-meta); color: var(--ink-secondary); }
+.walk-fact summary { min-height: 32px; display: flex; align-items: center; cursor: pointer; }
+.walk-fact details blockquote { margin-bottom: 4px; font-size: var(--text-meta); }
+.walk-fact a, .walk-source { color: var(--ink-secondary); font-size: var(--text-note); }
+.walk-source { margin: 4px 0 0; }

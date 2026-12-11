@@ -2227,7 +2227,7 @@ export default function App() {
       zone.opensAt <= t && zone.closesAt > t && q.opens_at <= t && q.closes_at > t;
     if (!playable && opts?.guideAnyway && !q.completed && meters(latest.current.position, questPoint(q)) > 25) { navigateTo({ ...questPoint(q), label: questDisplayTitle(q.title) }); return; }
     if (!playable) { selectZone(zone, q.id); return; }
-    const here = meters(latest.current.position, questPoint(q)) <= 25 && !(zone.geometry && zoneInteriorMargin(zone, latest.current.position) === null);
+    const here = meters(latest.current.position, questPoint(q)) <= 25 && !(zone.geometry && zone.source !== "walk" && zoneInteriorMargin(zone, latest.current.position) === null);
     setCatalogView(null);
     if (!here) { guideToQuest(q); return; }
     setGuideRequest(null);
@@ -3751,6 +3751,8 @@ export default function App() {
           replayed?: boolean;
           awaiting?: boolean;
           clue?: { correct: boolean; xp: number; answer: string };
+          walkAnswer?: { correct: boolean; answer: string; choice: string | null };
+          walk?: { right: number; asked: number };
           progress?: { completed: number; total: number };
           chain?: ChainRef | null;
         }>(
@@ -3760,7 +3762,7 @@ export default function App() {
           {
             questId: qId,
             checkpoint: q?.checkpoint || 0,
-            ...(q?.clue ? { answer: clueChoice[qId] } : {}),
+            ...(q?.clue || q?.walk?.stop?.game ? { answer: clueChoice[qId] } : {}),
             fix: arena
               ? { ...position, accuracy: 0, timestamp: Date.now() }
               : fix,
@@ -3768,6 +3770,8 @@ export default function App() {
         );
         if (latest.current.player?.id !== owner) return;
         updateOwnedPlayer(r.player);
+        // A walk asks a new question at the next stop: the last choice is spent.
+        if (q?.walk) setClueChoice(({ [qId]: _spent, ...rest }) => rest);
         if (q) learning.acknowledge(questHelpTopic(q));
         if (latest.current.arena !== realm || latest.current.nativePlay) return;
         const sameView =
@@ -3775,7 +3779,7 @@ export default function App() {
           navigationContext.current.revision === navigationRevision;
         if (sameView && r.result) {
           setRewardIntent("reward");
-          setRewardNote(r.clue ? r.clue.correct ? tr("Right answer: +{0} XP.", {0:r.xp}) : tr("Visit counted: +{0} XP. The right answer is now marked.", {0:r.xp}) : "");
+          setRewardNote(r.clue ? r.clue.correct ? tr("Right answer: +{0} XP.", {0:r.xp}) : tr("Visit counted: +{0} XP. The right answer is now marked.", {0:r.xp}) : r.walk?.asked ? tr("{0} of {1} answers right", { 0: r.walk.right, 1: r.walk.asked }) : "");
           setToast(null);
           setSheetExpanded(false);
           adventureResults.accept(r.result);
@@ -3804,7 +3808,10 @@ export default function App() {
           );
         if (sameView && r.awaiting)
           notify(
-            tr("Stop {0} of {1} confirmed. Walk to the next stop.", { 0: r.progress?.completed, 1: r.progress?.total }),
+            [
+              r.walkAnswer ? (r.walkAnswer.correct ? tr("Right!") : tr("It was {0}", { 0: r.walkAnswer.answer })) : "",
+              tr("Stop {0} of {1} confirmed. Walk to the next stop.", { 0: r.progress?.completed, 1: r.progress?.total }),
+            ].filter(Boolean).join(" "),
           );
         else if (sameView && !r.replayed && !r.result && r.clue)
           notify(

@@ -52,7 +52,7 @@ test("source inventory and live field catalog match requested category counts", 
     templates = questTemplateCatalog().templates;
   const bank = data("../server/data/monster-quiz.json");
   assert.equal(actors.length, 11);
-  assert.equal(templates.length, 7);
+  assert.equal(templates.length, 8);
   assert.equal(bank.lore.length, 16);
   assert.equal(bank.cities.plzen.length, 15);
   const s = scene(),

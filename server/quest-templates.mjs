@@ -113,6 +113,20 @@ const POI_TEMPLATES = [
     rewardConstraint:
       "Personal XP once: more for the right answer. One answer. No GOLD or NEAR prize.",
   },
+  {
+    // server/walks.mjs: a themed walk of 3-6 real places in a fixed order.
+    id: "themed-walk",
+    kind: "route",
+    icon: "trail",
+    title: "Themed walk",
+    objective: "Walk the stops in order to the finale; each stop asks one small question.",
+    actionLabel: "Confirm stop",
+    stepLabels: [],
+    evidenceKind: "ordered-proximity",
+    distinctTargets: null,
+    rewardConstraint:
+      "Personal XP once after the finale: per stop, plus a bonus per right answer. No GOLD or NEAR prize.",
+  },
 ];
 
 const SAFETY = {
@@ -226,7 +240,7 @@ function activity(t, targets, policy = QUEST_POLICY) {
 export function poiQuestActivity(templateId, targets, { objective, policy } = {}) {
   const t = template(templateId);
   assert(
-    Array.isArray(targets) && targets.length === t.distinctTargets,
+    Array.isArray(targets) && (t.distinctTargets === null ? targets.length >= 2 : targets.length === t.distinctTargets),
     "The POI template needs its exact number of targets.",
   );
   const result = activity(

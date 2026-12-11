@@ -56,6 +56,7 @@ import {
   poiQuestText,
 } from "./poi-quests.mjs";
 import { clueView } from "./landmark-clue.mjs";
+import { materializeWalks, walkView } from "./walks.mjs";
 import {
   MAP_REWARDS_POLICY,
 } from "./map-rewards/policy.mjs";
@@ -315,6 +316,12 @@ export async function ensureWorld(
   } catch (error) {
     // POI quests are an addition: a broken POI file never hides the street world.
     console.warn("poi-quests: materialisation failed", error?.message || error);
+  }
+  try {
+    // Themed walks that start in this cell (server/walks.mjs).
+    current = materializeWalks(db, current, { now, cell: world.cityId ? cell : null });
+  } catch (error) {
+    console.warn("walks: materialisation failed", error?.message || error);
   }
   try {
     return await materializeCellRewards(db, current, {
@@ -593,14 +600,16 @@ export function worldView(db, id, player = null, options = {}) {
         ...(visited ? { visitedStops: [...visited].sort((a, b) => a - b) } : {}),
         // Stops still ahead, so the map can draw the walk to the next one and
         // beyond (ordered walks in order; hunts list every unvisited stop).
+        // A themed walk shows only the next stop: the rest is a surprise.
         ...(cps.length > 1
           ? {
               stops: (visited
                 ? cps.filter((_, i) => !visited.has(i))
-                : cps.slice(q.checkpoint)
+                : cps.slice(q.checkpoint, meta.walk ? q.checkpoint + 1 : undefined)
               ).map((p) => ({ lat: p.lat, lng: p.lng })),
             }
           : {}),
+        ...(meta.walk ? { walk: walkView(db, q, meta.walk, player) } : {}),
         activity: {...describeStoredQuest(q, meta),...(nearPrize?{rewardConstraint:nearPrize.available?`Personal XP for everyone. The first confirmed completion also earns ${nearPrize.amountNear} NEAR, converted to QGOLD at settlement; fractional NEAR stays credited.`:'The shared NEAR prize was already earned. You can still finish for personal XP.'}:{})},
         ...(nearPrize?{nearPrize}:{}),
         ...(meta.author ? { author: meta.author } : {}),

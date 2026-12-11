@@ -23,6 +23,7 @@ import { localDateBounds, shiftDate } from "./spatial/calendar.mjs";
 import { poiQuestActivity } from "./quest-templates.mjs";
 import { flavourText } from "./ai/flavour.mjs";
 import { LOCAL_STORY_TEMPLATE, localStoryText, withLocalStories } from "./local-stories.mjs";
+import { isWalkStop } from "./walks.mjs";
 import { DEFAULT_LAYER } from "./worlds/registry.mjs";
 import { TEST_LAYER } from "./native/network.mjs";
 import { CLUE_XP, MAX_CLUES_PER_CELL, buildLandmarkClue, clueReady } from "./landmark-clue.mjs";
@@ -465,7 +466,7 @@ function recentPoiIds(db, manifest, cell) {
  * The Test Layer is a demo: its places stay open all day, like its zones, so
  * a visitor at any hour finds quests to play. World keeps its play hours.
  */
-function playWindow(day, timezone, allDay = TEST_LAYER) {
+export function poiPlayWindow(day, timezone, allDay = TEST_LAYER) {
   const { startsAt, endsAt } = localDateBounds(day, timezone);
   if (allDay) return { opensAt: startsAt, closesAt: endsAt };
   const hours = DEFAULT_LAYER.pack?.rules?.hours || DEFAULT_LAYER.pack?.hours;
@@ -511,7 +512,8 @@ export function materializePoiQuests(db, manifest, { source = defaultPoiSource()
     if (!withLocalStories([], target).length) return manifest;
     filePois = [];
   }
-  const pois = withLocalStories(filePois, target);
+  // A place on a themed walk (server/walks.mjs) is played on the walk, not alone.
+  const pois = withLocalStories(filePois, target).filter((p) => !isWalkStop(p.id));
   return atomic(db, () => {
     const row = db.prepare("SELECT manifest FROM worlds WHERE id=?").get(manifest.id);
     if (!row) return manifest;
@@ -528,7 +530,7 @@ export function materializePoiQuests(db, manifest, { source = defaultPoiSource()
       pool: [...pois, ...((typeof source?.cluePool === "function" && source.cluePool(target)) || [])],
       nowYear: new Date(now).getUTCFullYear(),
     });
-    const { opensAt, closesAt } = playWindow(current.day, current.timezone);
+    const { opensAt, closesAt } = poiPlayWindow(current.day, current.timezone);
     const zones = [];
     const tag = street ? "" : `${target}-`;
     const tier3 = street ? tier3PoiIndex(plan.quests) : -1;

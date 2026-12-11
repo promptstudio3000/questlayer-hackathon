@@ -43,6 +43,7 @@ for (const relative of [
   "./npc/trader-ledger.mjs",
   "./operator/world-controls.mjs",
   "./poi-quests.mjs",
+  "./walks.mjs",
   "./layer/store.mjs",
   "./layer/expedition.mjs",
   "./layer/story.mjs",

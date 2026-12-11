@@ -29,6 +29,7 @@ import { closedPlaces, assertPlaceOpen } from "./spatial/place-safety.mjs";
 import { assertWorldActive } from "./operator/world-controls.mjs";
 import { QUEST_POLICY } from "./quest-templates.mjs";
 import { answerClue } from "./landmark-clue.mjs";
+import { recordWalkAnswer, walkXp } from "./walks.mjs";
 import {
   POI_QUEST_POLICY,
   huntVisited,
@@ -251,7 +252,9 @@ function settleQuest(db, player, questId, fix, now, results, target = null, answ
   const clue = meta.clue
     ? answerClue(db, { questId: q.id, player, clue: meta.clue, choice: answer, now })
     : null;
-  const earned = clue ? clue.xp : q.xp;
+  // A themed walk pays per stop plus its right answers.
+  const walk = meta.walk ? walkXp(db, q, meta.walk, player) : null;
+  const earned = clue ? clue.xp : walk ? walk.xp : q.xp;
   if (q.kind === "route")
     assert(
       (db
@@ -313,6 +316,7 @@ function settleQuest(db, player, questId, fix, now, results, target = null, answ
     resultId,
     ...(chain ? { chain: { id: chain.id, status: chain.status, tx: null } } : {}),
     ...(clue ? { clue: clue.correct } : {}),
+    ...(walk ? { walk: { right: walk.right, asked: walk.asked } } : {}),
     ...(cap ? { xpCap: cap } : {}),
   });
   return {
@@ -322,6 +326,7 @@ function settleQuest(db, player, questId, fix, now, results, target = null, answ
     ...(nearReward?{nearReward}:{}),
     ...(chain ? { chain } : {}),
     ...(clue ? { clue } : {}),
+    ...(walk ? { walk: { right: walk.right, asked: walk.asked } } : {}),
     result: results.get(player, resultId),
     replayed: false,
     ...(cap ? { xpCap: cap, note: XP_CAP_NOTES[cap] } : {}),
@@ -352,7 +357,8 @@ function validateQuestEvidence(db, player, q, fix, now, target) {
       "Get a bit closer to the destination to confirm this visit.",
     );
   }
-  if (zone?.geometry)
+  // A walk's zone marks only its start; every stop is checked by its own 25 m above.
+  if (zone?.geometry && zone.source !== "walk")
     assert(
       contains(zone.geometry, fix),
       "Step inside the place first, then confirm your visit.",
@@ -367,6 +373,7 @@ export function advanceRoute(
   fix,
   expectedCheckpoint,
   now = Date.now(),
+  { answer = null } = {},
 ) {
   ensureFairPlaySchema(db);
   const results = createAdventureResults(db);
@@ -430,12 +437,17 @@ export function advanceRoute(
         "GPS_REPLAY",
       );
     if (!JSON.parse(q.manifest).arena) guardTravel(db, player, fix, now);
+    // A themed walk (server/walks.mjs) takes the stop's one answer with the visit.
+    const walkAnswer = metadata.walk
+      ? recordWalkAnswer(db, { questId: q.id, player, walk: metadata.walk, stop, choice: answer, now })
+      : null;
     db.prepare(
       "INSERT INTO quest_progress VALUES (?,?,?,?) ON CONFLICT(quest_id,player_id) DO UPDATE SET checkpoint=excluded.checkpoint,updated_at=excluded.updated_at",
     ).run(q.id, player, current + 1, requiresNewFix ? fix.timestamp : now);
     if (metadata.unordered)
       recordHuntStop(db, q.id, player, stop, requiresNewFix ? fix.timestamp : now, now);
     const progress = { completed: current + 1, total: checkpoints.length };
+    const said = walkAnswer ? { walkAnswer } : {};
     if (progress.completed === progress.total)
       return {
         ...settleQuest(
@@ -448,8 +460,9 @@ export function advanceRoute(
           metadata.unordered ? checkpoints[stop] : null,
         ),
         progress,
+        ...said,
       };
-    return { awaiting: true, progress };
+    return { awaiting: true, progress, ...said };
   });
 }
 /**

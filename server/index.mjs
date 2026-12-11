@@ -3290,6 +3290,9 @@ async function api(req, res, url) {
         input.questId,
         input.fix,
         input.checkpoint,
+        undefined,
+        // A themed walk's stop question (server/walks.mjs).
+        { answer: typeof input.answer === "string" ? input.answer.slice(0, 80) : null },
       );
     emit("quest", { id: input.questId }, questWorld(input.questId));
     return respond(res, { ...result, player: profile(player) });

@@ -3399,5 +3399,13 @@
   "Spanish": "Spanisch",
   "Source": "Quelle",
   "Legend": "Legende",
-  "Photo: {0}": "Foto: {0}"
+  "Photo: {0}": "Foto: {0}",
+  "+{0} XP for each right answer": "+{0} XP für jede richtige Antwort",
+  "A question waits at this stop.": "An diesem Halt wartet eine Frage.",
+  "It was {0}": "Richtig war: {0}",
+  "Notebook": "Notizbuch",
+  "Right!": "Richtig!",
+  "Right: {0}": "Richtig: {0}",
+  "{0} km · {1} stops": "{0} km · {1} Halte",
+  "{0} of {1} answers right": "{0} von {1} Antworten richtig"
 }

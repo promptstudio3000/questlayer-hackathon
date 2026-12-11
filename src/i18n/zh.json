@@ -3399,5 +3399,13 @@
   "Spanish": "西班牙语",
   "Source": "来源",
   "Legend": "传说",
-  "Photo: {0}": "照片：{0}"
+  "Photo: {0}": "照片：{0}",
+  "+{0} XP for each right answer": "每答对一题 +{0} XP",
+  "A question waits at this stop.": "这一站有一道题在等你。",
+  "It was {0}": "答案是 {0}",
+  "Notebook": "笔记本",
+  "Right!": "答对了！",
+  "Right: {0}": "答对：{0}",
+  "{0} km · {1} stops": "{0} 公里 · {1} 站",
+  "{0} of {1} answers right": "答对 {0}/{1} 题"
 }

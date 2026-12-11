@@ -52,6 +52,7 @@ test("catalog exposes enforceable mechanics, capability gaps and no invented dur
       "poi-visit",
       "poi-category-hunt",
       "landmark-clue",
+      "themed-walk",
     ],
   );
   assert.ok(

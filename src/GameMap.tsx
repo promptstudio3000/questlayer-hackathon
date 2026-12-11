@@ -1007,7 +1007,7 @@ export function GameMap(props: GameMapProps) {
       const zoneQuest = props.world.quests.find(q => q.id === props.selectedQuestId && q.zone_id === z.id) || representativeZoneQuest(z, props.world.quests, objectContext);
       paintQuestPin(node, questPinKind(zoneQuest), { ...art, selected });
       // A mapped place: its photo (local stories) or an emblem of its kind.
-      decoratePlacePin(node, zoneQuest?.story?.photo?.url, zoneQuest?.story?.category || z.poi?.category);
+      decoratePlacePin(node, zoneQuest?.story?.photo?.url, zoneQuest?.story?.category || z.poi?.category || z.walk?.finale);
       if (next) {
         node.dataset.next = "true";
         const tag = document.createElement("i");
