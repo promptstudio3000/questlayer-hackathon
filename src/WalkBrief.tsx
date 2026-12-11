@@ -1,5 +1,6 @@
 // A themed walk (server/walks.mjs) inside the quest detail: the stop ahead
-// with its one question, and the notebook of the stops already reached. The
+// with its one question (right above the confirm button), and the notebook
+// of the stops already reached (below it). The
 // map shows only the next stop; the facts are the sources' own sentences,
 // shown in English with the original one tap away.
 import { Check, Eye, FlagCheckered, MapPin, Notebook, Path, X } from "@phosphor-icons/react";
@@ -29,7 +30,6 @@ export function WalkBrief({ walk, here, choice, disabled, onChoose }: {
           </fieldset>
         : <p className="fine-print">{tr("A question waits at this stop.")}</p>)}
     </div>}
-    {walk.notebook.length > 0 && <WalkNotebook walk={walk} />}
   </div>;
 }
 

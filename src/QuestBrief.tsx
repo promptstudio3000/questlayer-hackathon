@@ -8,7 +8,7 @@ import { gold, remaining } from "./api";
 import LandmarkClue from "./LandmarkClue";
 import { tr } from "./i18n";
 import { LocalStory, LocalStoryPhoto } from "./LocalStory";
-import { WalkBrief } from "./WalkBrief";
+import { WalkBrief, WalkNotebook } from "./WalkBrief";
 import { zoneInteriorMargin } from "./zone-presence";
 import { questTarget, remainingQuestStops } from "./quest-route";
 import { activityKind } from "./activity-view";
@@ -50,7 +50,7 @@ export function QuestBrief({ quest: q, zone, position, now, tier, arena, fix, on
   return <section className="quest-detail quest-brief" role="region" aria-label={title} tabIndex={-1} id={"quest-" + q.id}>
     {(routeProgress || status) && <p className={`quest-brief-status${routeProgress ? " quest-brief-progress" : ""}`}>{routeProgress ? <strong>{q.visitedStops ? tr("Any order") : tr("Next stop")} · {tr("Stop {0} of {1}", {0: targetNumber, 1: steps})}</strong> : status}</p>}
     <h2 className="sr-only" ref={heading} tabIndex={-1}>{title}</h2>
-    <p className="quest-brief-description activity-objective">{q.story ? q.description : questDisplayObjective(q.activity?.objective || q.description)}</p>
+    <p className="quest-brief-description activity-objective">{q.story || q.walk ? q.description : questDisplayObjective(q.activity?.objective || q.description)}</p>
     {q.kind === "route" && <ol className="activity-step-diagram" aria-label={q.visitedStops ? tr("Any order") : tr("Activity overview")}>
       {Array.from({ length: steps }, (_, i) => <li key={i} data-done={(q.visitedStops ? q.visitedStops.includes(i) : i < (q.checkpoint || 0)) || undefined}>
         <span>{activityKind(q) === "return" && i === steps - 1 ? 1 : i + 1}</span>
@@ -79,6 +79,7 @@ export function QuestBrief({ quest: q, zone, position, now, tier, arena, fix, on
       : <button className="primary-button" disabled={busy || (asks && !choice)} onClick={onComplete}>
         {busy ? tr("Checking visit…") : q.kind === "route" ? (q.checkpoint || 0) >= steps ? tr("Finish walk") : tr("Confirm stop {0}", { 0: targetNumber }) : q.kind === "chest" && q.itemAvailable === true ? tr("Open chest") : q.activity?.actionLabel || tr("Confirm visit")}<ArrowRight aria-hidden="true" />
       </button>}
+    {q.walk && q.walk.notebook.length > 0 && <WalkNotebook walk={q.walk} />}
   </section>;
 }
 
