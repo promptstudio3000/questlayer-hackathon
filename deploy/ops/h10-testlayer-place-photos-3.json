@@ -1,0 +1,6 @@
+{
+  "id": "h10-testlayer-place-photos-3",
+  "deployTarget": "testlayer",
+  "installKeys": [],
+  "note": "Retry of h9 (mainnet boot test timed out under load; World passed the same sha). Test Layer at the same release: 2,610 place photos (Wikidata + Commons)."
+}
