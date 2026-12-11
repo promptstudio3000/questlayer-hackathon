@@ -51,6 +51,10 @@ Generated quest pins used to look all alike (only the player-made community ques
   thumbnail, author and licence. One request at a time, resumable (Commons rate-limits shared hosts).
   The result, reduced to `{ id: { thumb, page, author, license, licenseUrl } }`, is
   `server/local-stories/photos.json`.
+- Most photos come from Wikidata instead (`scripts/quests/wikidata-photos.mjs <packs> --csv <export> --out <file>`):
+  items with an image (P18) within 150 m whose label names the place, from a query service CSV export of all
+  Czech items with an image and of the Spanish areas with stories (two queries, no per-place requests), then
+  one Commons request per 50 files for thumbnail, author and licence. 11 Dec 2026: 2,610 of 4,307 places.
 - Only `upload.wikimedia.org` / `thumb.wikimedia.org` thumbnails are used, and only through our server:
   `GET /api/story-photo?id=` fetches once and keeps the last 400 in memory, so the player's device never
   talks to Wikimedia. The quest's `story.photo` carries the credit, shown under the photo in the quest

@@ -1,0 +1,6 @@
+{
+  "id": "h9-testlayer-place-photos-2",
+  "deployTarget": "testlayer",
+  "installKeys": [],
+  "note": "Test Layer at the same release: 2,610 place photos (Wikidata + Commons)."
+}
