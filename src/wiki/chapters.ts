@@ -312,7 +312,7 @@ export const CHAPTERS: Chapter[] = [
     ],
     hero: "day-clock",
     status: "live",
-    updated: "2026-12-10",
+    updated: "2026-12-11",
     sources: ["docs/WORLD-GENERATION.md", "docs/DEMO-ZONES.md", "server/demo-zones.mjs", "docs/LANDMARK-ERRANDS.md", "docs/DAILY-BOARD.md", "docs/QUEST-TEMPLATES.md", "server/world-planner.mjs", "server/poi-quests.mjs", "docs/LOCAL-STORIES.md", "server/local-stories.mjs", "scripts/quests/import-local-stories.mjs", "server/landmark-clue.mjs", "server/npc/routes.mjs", "src/DailyBoard.tsx", "src/actors-layer.ts", "src/ZoneActivities.tsx", "src/zone-landmarks.ts", "server/spatial/organic-shape.mjs", "src/LockedZone.tsx"],
     blocks: [
       { h: "City zones" },
@@ -346,7 +346,7 @@ export const CHAPTERS: Chapter[] = [
       {
         list: [
           "**POI quests:** every H3 res-7 cell (about 5 km²) holds up to 6 a day, at least 250 m apart, from checked public places; at most 2 are category hunts (visit any 3 cafés). Open 08:00–20:00 local (all day on the Test Layer), rotating every 72 h. After closing time a player who did none of them reads that quests here are closed for today. XP only: 40 visit, 90 hunt, 60 chest (one chest per cell and day). An empty cell says Nothing here yet.",
-          "**Local stories:** 3,476 Czech and 831 Spanish places carry a story from a local source (heritage registers, municipal and nature-conservation sites). In their cell they are picked first, at most three a day, as single visits; 845 of them have their own title and a clue to check on the spot. After the visit the quest shows the source sentence word for word, with a link to the source, and a short legend once one is written for the place. Visit XP only. They appear in GotchiGO and on the Test Layer alike, and count as quests on the globe.",
+          "**Local stories:** 3,476 Czech and 831 Spanish places carry a story from a local source (heritage registers, municipal and nature-conservation sites). In their cell they are picked first, at most three a day, as single visits; 845 of them have their own title and a clue to check on the spot. After the visit the quest shows the source sentence word for word, with a link to the source, and a short legend once one is written for the place. Visit XP only. They appear in GotchiGO and on the Test Layer alike, and count as quests on the globe. Many story places show a photo of the place from Wikimedia Commons on the map pin and in the quest, credited to its author and licence; every mapped place's pin also carries a small emblem of its kind (castle, fountain, memorial and so on).",
           "**Landmark clues:** up to 2 per cell and day; the answer is a Wikidata fact. One answer per player: 70 XP right, 20 XP wrong.",
           "**Errands:** each quest giver hands out one a day: visit a place, come back for a fresh encounter. 40 XP, +10 for a right clue. When every step is done, the NPC carries a gold **Report back** sign until the turn-in.",
           "**Guardians:** a zone guardian stands on its zone's chest. The chest answers `423 GUARDED` until you win; the win drops the chest right there and **Open the chest** points the map at it.",

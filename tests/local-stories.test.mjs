@@ -8,7 +8,7 @@ import { openDatabase, createPlayer } from "../server/database.mjs";
 import { ensureWorld, worldView } from "../server/world.mjs";
 import { claimQuest } from "../server/game.mjs";
 import { planCellPoiQuests, staticPoiSource, POI_XP } from "../server/poi-quests.mjs";
-import { LOCAL_STORY_TEMPLATE, localStoryText, setLocalStoryPacks, withLocalStories } from "../server/local-stories.mjs";
+import { LOCAL_STORY_TEMPLATE, localStoryPhoto, localStoryText, setLocalStoryPacks, withLocalStories } from "../server/local-stories.mjs";
 
 const NOW = Date.parse("2026-11-02T11:00:00Z");
 const cell = latLngToCell(50.08, 14.42, 7);
@@ -140,4 +140,33 @@ test("a cell shows at most three stories, editorial ones first, and a tale when 
   assert.equal(stories[0].pois[0].id, STORY.id, "the editorial story is picked first");
   assert.equal(localStoryText(STORY.id, "cs").story.tale, "They say the plums still dry here.");
   assert.equal(localStoryText(facts[0].id, "en").story.tale, null);
+});
+
+test("a story photo is a credited Commons thumbnail served through our server", async () => {
+  const photo = { thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/X.jpg/320px-X.jpg", page: "https://commons.wikimedia.org/wiki/File:X.jpg", author: "Jana", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0" };
+  setLocalStoryPacks([
+    { country: "CZ", lang: "cs", stories: [{ ...STORY, photo }, { ...STORY, id: "osm:n9", photo: { ...photo, thumb: "https://evil.example/x.jpg" } }] },
+  ]);
+  try {
+    const text = localStoryText(STORY.id, "en");
+    assert.equal(text.story.photo.url, `/api/story-photo?id=${encodeURIComponent(STORY.id)}`);
+    assert.equal(text.story.photo.author, "Jana");
+    assert.equal(text.story.category, "information_board");
+    // Only Commons thumbnails are ever fetched.
+    assert.equal(localStoryText("osm:n9", "en").story.photo, null);
+    let calls = 0;
+    const fetcher = async (url) => {
+      calls++;
+      assert.equal(url, photo.thumb);
+      return new Response(new Uint8Array([1, 2, 3]), { headers: { "content-type": "image/jpeg" } });
+    };
+    const first = await localStoryPhoto(STORY.id, { fetcher });
+    assert.equal(first.type, "image/jpeg");
+    assert.equal(first.body.length, 3);
+    await localStoryPhoto(STORY.id, { fetcher });
+    assert.equal(calls, 1, "cached after the first fetch");
+    assert.equal(await localStoryPhoto("osm:n9", { fetcher }), null);
+  } finally {
+    setLocalStoryPacks(null);
+  }
 });

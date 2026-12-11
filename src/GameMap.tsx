@@ -58,6 +58,7 @@ import "./wearables.css";
 import { tr } from "./i18n";
 import type { QuestRoute } from "./quest-route";
 import { mapKitUrl, questPinKind, questPinMarkup, mapGuidePoints } from "./map-kit";
+import { placeEmblem } from "./place-emblem";
 import { representativeZoneQuest } from "./game-object-art-data";
 import type { ZoneAltarLayer } from "./zone-altar-layer";
 import "./map-kit.css";
@@ -185,6 +186,30 @@ function paintQuestPin(node: HTMLElement, kind: string, fallback: GameObjectOpti
     template.innerHTML = gameObjectMarkup(fallback);
     image.replaceWith(template.content);
   }, { once: true });
+}
+function decoratePlacePin(node: HTMLElement, photo: string | undefined, category: string | null | undefined) {
+  const emblem = placeEmblem(category);
+  if (photo) {
+    const img = document.createElement("img");
+    img.className = "place-pin-photo";
+    img.alt = "";
+    img.loading = "lazy";
+    img.decoding = "async";
+    img.addEventListener("error", () => {
+      img.remove();
+      node.classList.remove("has-place-photo");
+    });
+    img.src = photo;
+    node.classList.add("has-place-photo");
+    node.append(img);
+  }
+  if (emblem) {
+    const badge = document.createElement("i");
+    badge.className = "place-pin-emblem";
+    badge.setAttribute("aria-hidden", "true");
+    badge.textContent = emblem;
+    node.append(badge);
+  }
 }
 /** How much closer the follow camera sits while the explorer walks. */
 const WALK_ZOOM = 0.9;
@@ -981,6 +1006,8 @@ export function GameMap(props: GameMapProps) {
       node.setAttribute("aria-pressed", String(selected));
       const zoneQuest = props.world.quests.find(q => q.id === props.selectedQuestId && q.zone_id === z.id) || representativeZoneQuest(z, props.world.quests, objectContext);
       paintQuestPin(node, questPinKind(zoneQuest), { ...art, selected });
+      // A mapped place: its photo (local stories) or an emblem of its kind.
+      decoratePlacePin(node, zoneQuest?.story?.photo?.url, zoneQuest?.story?.category || z.poi?.category);
       if (next) {
         node.dataset.next = "true";
         const tag = document.createElement("i");

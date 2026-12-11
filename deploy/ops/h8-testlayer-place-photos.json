@@ -1,0 +1,6 @@
+{
+  "id": "h8-testlayer-place-photos",
+  "deployTarget": "testlayer",
+  "installKeys": [],
+  "note": "Test Layer at the same release: place photos (Commons) and emblems on generated quest pins."
+}

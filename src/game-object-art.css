@@ -188,3 +188,18 @@ img.game-object-art-img.shared-state[data-object-state="locked"] {
 img.game-object-art-img.shared-state[data-object-state="completed"] {
   opacity: 0.55;
 }
+
+/* Mapped places (src/place-emblem.ts): the place's photo fills the pin, an
+   emblem of its kind sits on the corner. */
+.zone-map-pin.game-object-map-pin { position: relative; }
+.zone-map-pin.game-object-map-pin.has-place-photo { width: 64px; height: 64px; min-width: 64px; min-height: 64px; border-width: 2px; }
+.zone-map-pin .place-pin-photo {
+  position: absolute; inset: 2px; width: calc(100% - 4px); height: calc(100% - 4px);
+  object-fit: cover; border-radius: 6px; image-rendering: auto;
+}
+.place-pin-emblem {
+  position: absolute; top: -9px; right: -9px; display: grid; place-items: center;
+  width: 24px; height: 24px; border: 1px solid #441c6c; border-radius: 50%;
+  background: #fcfaff; font: normal 14px/1 system-ui, "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif;
+  box-shadow: 0 2px 0 #441c6c30; pointer-events: none;
+}

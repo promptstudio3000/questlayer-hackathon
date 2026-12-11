@@ -66,6 +66,7 @@ import { allocationSettings } from "./native/allocation.mjs";
 import { AUTO_CITIES, LIVE_CITIES, cityStatus, playableCityById } from "./spatial/city-pack.mjs";
 import { createGlobeContent } from "./globe-content.mjs";
 import { findDemoCity } from "./spatial/demo-city.mjs";
+import { localStoryPhoto } from "./local-stories.mjs";
 import { relayerConfiguration } from "./relayer/config.mjs";
 import { loadServiceAccount } from "./relayer/key-transport.mjs";
 import { ManagedAccounts, hasPlayedFirstAdventure } from "./relayer/accounts.mjs";
@@ -1786,6 +1787,21 @@ async function api(req, res, url) {
       200,
       { "Cache-Control": "public, max-age=300" },
     );
+  // A local story place's Commons photo (server/local-stories.mjs), proxied and cached.
+  if (path === "/api/story-photo" && method === "GET") {
+    let photo = null;
+    try {
+      photo = await localStoryPhoto(String(url.searchParams.get("id") || "").slice(0, 80));
+    } catch {}
+    if (!photo) return respond(res, { error: "No photo for this place." }, 404);
+    res.writeHead(200, {
+      "Content-Type": photo.type,
+      "Content-Length": photo.body.length,
+      "Cache-Control": "public, max-age=2592000, immutable",
+      "X-Content-Type-Options": "nosniff",
+    });
+    return res.end(photo.body);
+  }
   if (path === "/api/config")
     return respond(res, {
       mode: "demo",

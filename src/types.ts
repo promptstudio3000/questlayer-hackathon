@@ -75,6 +75,8 @@ export type Zone = {
     | { type: "MultiPolygon"; coordinates: number[][][][] };
   /** "poi" for a street-cell POI quest place (W6). */
   source?: string;
+  /** POI quest place: its map category (castle, fountain, ...) and place ids. */
+  poi?: { category: string; ids: string[] };
   sector?: string;
   shapeFamily?: string;
   kind: string;
@@ -146,7 +148,12 @@ export type Quest = Point & {
   nearPrize?: {amountYocto:string;amountNear:string;available:boolean;settlementAsset:'QGOLD';manifestHash:string};
   clue?: QuestClue;
   /** A local story (server/local-stories.mjs): the source sentence shown after the visit. */
-  story?: { place: string; reveal: string; revealLang: string; sourceUrl: string | null; publisher: string | null; tale?: string | null };
+  story?: {
+    place: string; reveal: string; revealLang: string; sourceUrl: string | null; publisher: string | null; tale?: string | null;
+    category?: string | null;
+    /** A Commons photo of the place, served by our server, with its credit. */
+    photo?: { url: string; author: string; license: string; licenseUrl: string | null; page: string | null } | null;
+  };
   id: string;
   title: string;
   description: string;

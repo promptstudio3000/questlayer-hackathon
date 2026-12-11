@@ -40,3 +40,20 @@
   letter-spacing: 0.04em;
   margin-right: 4px;
 }
+.local-story-photo {
+  display: grid;
+  gap: 4px;
+}
+.local-story-photo img {
+  width: 100%;
+  max-height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+.local-story-photo small {
+  font-size: 11px;
+  color: var(--muted, #6b6577);
+}
+.local-story-photo a {
+  color: inherit;
+}

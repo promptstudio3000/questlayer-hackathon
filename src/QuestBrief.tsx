@@ -7,7 +7,7 @@ import { questDisplayObjective, questDisplayTitle } from "./quest-copy";
 import { gold, remaining } from "./api";
 import LandmarkClue from "./LandmarkClue";
 import { tr } from "./i18n";
-import { LocalStory } from "./LocalStory";
+import { LocalStory, LocalStoryPhoto } from "./LocalStory";
 import { zoneInteriorMargin } from "./zone-presence";
 import { questTarget, remainingQuestStops } from "./quest-route";
 import { activityKind } from "./activity-view";
@@ -65,6 +65,7 @@ export function QuestBrief({ quest: q, zone, position, now, tier, arena, fix, on
     {!q.completed && open && here && q.clue && <LandmarkClue clue={q.clue} choice={choice} disabled={busy} onChoose={onChoose} />}
     {!!q.completed && q.clue?.result && <LandmarkClue clue={q.clue} choice={q.clue.result.choice} disabled onChoose={() => {}} />}
     {!!q.completed && q.story?.reveal && <LocalStory story={q.story} />}
+    {!q.completed && q.story?.photo && <LocalStoryPhoto story={q.story} />}
     {requirement && <p className="quest-brief-requirement" role="status">{requirement}</p>}
     {q.completed || !open ? <button className="primary-button" onClick={onMap}>{tr("Back to map")}<ArrowRight aria-hidden="true" /></button>
       : !online ? <button className="primary-button" disabled>{tr("You're offline")}</button>

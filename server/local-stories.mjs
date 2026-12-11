@@ -26,6 +26,11 @@ function packs() {
   } catch {
     return loaded;
   }
+  // Photos (scripts/quests/commons-photos.mjs): { id: { thumb, page, author, license, licenseUrl } }.
+  let photos = {};
+  try {
+    photos = JSON.parse(readFileSync(join(DIR, "photos.json"), "utf8")) || {};
+  } catch {}
   for (const file of files) {
     try {
       const pack = JSON.parse(readFileSync(join(DIR, file), "utf8"));
@@ -33,7 +38,7 @@ function packs() {
       loaded.releases.push({ release: pack.release, country: pack.country, count: pack.stories.length });
       for (const s of pack.stories) {
         if (!s?.id || !Number.isFinite(s.lat) || !Number.isFinite(s.lng)) continue;
-        const story = { ...s, country: pack.country, lang: pack.lang };
+        const story = { ...s, country: pack.country, lang: pack.lang, photo: usablePhoto(s.photo || photos[s.id]) };
         loaded.byId.set(s.id, story);
         const cell = latLngToCell(s.lat, s.lng, 7);
         if (!loaded.byCell.has(cell)) loaded.byCell.set(cell, []);
@@ -55,12 +60,25 @@ export function setLocalStoryPacks(list) {
   loaded = { byId: new Map(), byCell: new Map(), releases: [] };
   for (const pack of list)
     for (const s of pack.stories) {
-      const story = { ...s, country: pack.country, lang: pack.lang };
+      const story = { ...s, country: pack.country, lang: pack.lang, photo: usablePhoto(s.photo) };
       loaded.byId.set(s.id, story);
       const cell = latLngToCell(s.lat, s.lng, 7);
       if (!loaded.byCell.has(cell)) loaded.byCell.set(cell, []);
       loaded.byCell.get(cell).push(story);
     }
+}
+
+// Only Commons thumbnails, fetched by the server (GET /api/story-photo), never by the player.
+export const PHOTO_HOSTS = new Set(["upload.wikimedia.org", "thumb.wikimedia.org"]);
+function usablePhoto(p) {
+  try {
+    const thumb = p?.thumb && new URL(p.thumb);
+    if (!thumb || !p.license || thumb.protocol !== "https:" || !PHOTO_HOSTS.has(thumb.host)) return null;
+    thumb.search = "";
+    return { thumb: thumb.toString(), page: p.page || null, author: String(p.author || "").slice(0, 80), license: String(p.license).slice(0, 40), licenseUrl: p.licenseUrl || null };
+  } catch {
+    return null;
+  }
 }
 
 export const localStory = (id) => packs().byId.get(id) || null;
@@ -103,6 +121,46 @@ export function localStoryText(id, lang = "en") {
       revealLang,
       sourceUrl: s.source?.url || null,
       publisher: s.source?.publisher || null,
+      category: s.category || null,
+      // A Commons photo of the place, served through our own server, credited.
+      photo: s.photo
+        ? {
+            url: `/api/story-photo?id=${encodeURIComponent(s.id)}`,
+            author: s.photo.author,
+            license: s.photo.license,
+            licenseUrl: s.photo.licenseUrl,
+            page: s.photo.page,
+          }
+        : null,
     },
   };
+}
+
+const photoCache = new Map();
+/**
+ * The place photo's bytes, fetched once from Commons and kept in memory (the
+ * last 400), so the player's device only talks to our server.
+ * Returns { type, body } or null.
+ */
+export async function localStoryPhoto(id, { fetcher = fetch } = {}) {
+  const photo = localStory(id)?.photo;
+  if (!photo) return null;
+  if (photoCache.has(id)) {
+    const hit = photoCache.get(id);
+    photoCache.delete(id);
+    photoCache.set(id, hit);
+    return hit;
+  }
+  const res = await fetcher(photo.thumb, {
+    headers: { "User-Agent": "QuestLayer/1.0 (https://questlayer.promptstudio3000.com; place photos)" },
+    signal: AbortSignal.timeout(8000),
+  });
+  const type = res.headers.get("content-type") || "";
+  if (!res.ok || !/^image\/(jpeg|png|webp)$/.test(type)) return null;
+  const body = Buffer.from(await res.arrayBuffer());
+  if (body.length > 400_000) return null;
+  const hit = { type, body };
+  photoCache.set(id, hit);
+  if (photoCache.size > 400) photoCache.delete(photoCache.keys().next().value);
+  return hit;
 }

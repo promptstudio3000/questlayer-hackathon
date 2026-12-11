@@ -40,3 +40,20 @@ web, information board, heritage register) with a link to it.
   catalog is served instead of street worlds, so stories appear only where street-world POI quests do.
 - The globe counts each story as a quest in its clusters (`server/globe-content.mjs`).
 - `LOCAL_STORIES=off` turns them off (the test suite runs with it off; tests set packs explicitly).
+
+## Photos and emblems (11 Dec 2026)
+
+Generated quest pins used to look all alike (only the player-made community quests had photos). Now:
+
+- A story place can have a Wikimedia Commons photo: `scripts/quests/commons-photos.mjs <packs> --out <file>`
+  asks Commons for files geotagged within 80 m whose title names the place (every distinctive word of a
+  short name, two of a longer one; a landmark category may take the nearest file within 15 m), then their
+  thumbnail, author and licence. One request at a time, resumable (Commons rate-limits shared hosts).
+  The result, reduced to `{ id: { thumb, page, author, license, licenseUrl } }`, is
+  `server/local-stories/photos.json`.
+- Only `upload.wikimedia.org` / `thumb.wikimedia.org` thumbnails are used, and only through our server:
+  `GET /api/story-photo?id=` fetches once and keeps the last 400 in memory, so the player's device never
+  talks to Wikimedia. The quest's `story.photo` carries the credit, shown under the photo in the quest
+  detail (before the visit) and in the story after it: "Photo: author · licence, Wikimedia Commons".
+- The map pin shows the photo; every POI pin (story or not) also gets an emblem of the place's kind
+  (`src/place-emblem.ts`: castle 🏰, fountain ⛲, memorial 🕯️, ...).
