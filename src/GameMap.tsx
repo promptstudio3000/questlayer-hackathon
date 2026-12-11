@@ -117,6 +117,9 @@ export type GameMapProps = {
   onPan: () => void;
   /** Map centre after a player pan or zoom ends (not after follow moves). */
   onMoveEnd?: (center: Point, zoom: number) => void;
+  /** A tapped area label of the coins overlay: the map flies there and this
+   *  loads that area's quests without walking (same as Search this area). */
+  onPickArea?: (center: Point) => void;
   /** Places creators pinned (visit, trail start, chest); tap opens the quest. */
   creatorPlaces?: CreatorMapPlace[];
   onCreatorPlace?: (questId: string) => void;
@@ -550,6 +553,22 @@ export function GameMap(props: GameMapProps) {
       if (altar) {
         p.onZone(altar);
         return;
+      }
+      // An area label ("10 coins · 5,000 G") loads that area's quests.
+      if (p.onPickArea && m.getLayer("map-rewards-count")) {
+        const label = m.queryRenderedFeatures(
+          [
+            [e.point.x - 16, e.point.y - 16],
+            [e.point.x + 16, e.point.y + 16],
+          ],
+          { layers: ["map-rewards-count"] },
+        )[0];
+        if (label?.geometry.type === "Point") {
+          const [lng, lat] = label.geometry.coordinates as [number, number];
+          p.onPickArea({ lat, lng });
+          m.easeTo({ center: [lng, lat], zoom: Math.max(m.getZoom(), 13.8), duration: 700 });
+          return;
+        }
       }
       // No tap-to-walk: real play moves with GPS, the demo with its pad.
     });

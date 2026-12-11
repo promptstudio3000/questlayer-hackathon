@@ -214,6 +214,11 @@ export function attachMapRewardsLayer(m: maplibregl.Map): MapRewardsLayer {
       lastKey = "";
     }
   }
+  // Area labels can be tapped (GameMap onPickArea): show a hand on desktop.
+  const pointer = () => (m.getCanvas().style.cursor = "pointer"),
+    plain = () => (m.getCanvas().style.cursor = "");
+  m.on("mouseenter", "map-rewards-count", pointer);
+  m.on("mouseleave", "map-rewards-count", plain);
   const schedule = () => {
     if (timer) clearTimeout(timer);
     timer = setTimeout(() => void refresh(), 350);
@@ -239,6 +244,8 @@ export function attachMapRewardsLayer(m: maplibregl.Map): MapRewardsLayer {
     },
     destroy() {
       m.off("moveend", schedule);
+      m.off("mouseenter", "map-rewards-count", pointer);
+      m.off("mouseleave", "map-rewards-count", plain);
       if (timer) clearTimeout(timer);
       controller?.abort();
       for (const id of layers) if (m.getLayer(id)) m.removeLayer(id);

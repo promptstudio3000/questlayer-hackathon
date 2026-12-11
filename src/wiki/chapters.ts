@@ -254,7 +254,7 @@ export const CHAPTERS: Chapter[] = [
     ],
     hero: "core-loop",
     status: "live",
-    updated: "2026-11-14",
+    updated: "2026-12-11",
     sources: ["docs/MAP-REWARDS.md", "docs/NATIVE-AUTO-COLLECT.md", "docs/NATIVE-GAME-MAP.md", "docs/PEER-APPEARANCES.md", "docs/FIRST-SESSION.md", "src/useDemoWalk.ts", "src/play-here.ts", "server/poi/live-source.mjs", "src/map-motion.ts", "src/gps-facing.ts", "src/quest-route.ts", "src/QuestBrief.tsx", "src/GameMap.tsx", "src/RewardBursts.tsx", "src/coin-pickup.ts"],
     blocks: [
       { h: "Movement" },
@@ -286,7 +286,7 @@ export const CHAPTERS: Chapter[] = [
         list: [
           "Street finds are bonus objects next to paths. Lurker monsters hide next to them (60 m reveal).",
           "A newcomer anywhere in Czechia gets a coach: nearest find, first coin, first chest, an Aura to try on, then the nearest quest with a pin and a numbered route.",
-          "Search this area plans the cell you panned to; walking 650 m from searched spots searches automatically.",
+          "Search this area plans the cell you panned to, and tapping an area's coin label on the zoomed-out map (for example 10 coins · 5,000 G) flies there and loads that area's quests without walking; walking 650 m from searched spots searches automatically.",
         ],
       },
       { h: "Reward ledgers and other explorers" },

@@ -1,0 +1,6 @@
+{
+  "id": "h7-testlayer-area-pick",
+  "deployTarget": "testlayer",
+  "installKeys": [],
+  "note": "Test Layer at the same release: tap an area coin label to load that area's quests."
+}

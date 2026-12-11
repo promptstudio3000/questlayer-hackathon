@@ -4352,6 +4352,19 @@ export default function App() {
           follow={follow}
           onPan={() => { gpsResumeOnMovement.current = false; setFollow(false); }}
           onMoveEnd={(center, zoom) => setMapCenter(zoom >= 13 ? center : null)}
+          // Tapping an area label loads its quests from afar, like Search this
+          // area: the server only adds quest places, the player stays put.
+          onPickArea={
+            player && world?.cityId && !nativePlay && busy !== "world"
+              ? (center) => {
+                  setFollow(false);
+                  if (searchedNear(center, SEARCH_SPACING_M)) return;
+                  exploreAt.current = Date.now();
+                  setMapCenter(null);
+                  void loadWorld(arena ? demoHome() : position, arena, center);
+                }
+              : undefined
+          }
           // Only game elements sit on the map. Community quests, player tasks
           // and Secrets are reached from the Community button and Nearby.
           creatorPlaces={creatorPlaces}
