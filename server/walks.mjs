@@ -234,6 +234,7 @@ export function walkView(db, q, walk, player) {
     right: [...given.values()].filter((a) => a.correct).length,
     asked: walk.stops.filter((s) => s.game).length,
     answerXp: WALK_XP.answer,
+    author: walk.author || null,
     stop: next
       ? {
           index: done,

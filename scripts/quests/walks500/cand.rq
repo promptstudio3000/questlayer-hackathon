@@ -1,0 +1,9 @@
+SELECT ?item ?itemLabel ?coord ?article ?image ?typeLabel ?inception ?heritage WHERE {
+  SERVICE wikibase:around { ?item wdt:P625 ?coord . bd:serviceParam wikibase:center "Point(13.3776 49.7475)"^^geo:wktLiteral . bd:serviceParam wikibase:radius "50" . }
+  ?article schema:about ?item ; schema:isPartOf <https://cs.wikipedia.org/> .
+  OPTIONAL { ?item wdt:P18 ?image }
+  OPTIONAL { ?item wdt:P31 ?type }
+  OPTIONAL { ?item wdt:P571 ?inception }
+  OPTIONAL { ?item wdt:P762 ?heritage }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "cs,en". }
+}

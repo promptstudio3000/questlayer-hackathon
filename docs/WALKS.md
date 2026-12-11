@@ -27,6 +27,30 @@ interesting, playful, educational"; no spirit avatars, no physical caches).
   stop's source sentence. Editorial story places add their on-site clue ("Look around").
 - `WALKS=off` disables the pack (the test suites run with it off); `WALKS_FILE` points elsewhere.
 
+## Plzeň region batch (12 Dec 2026)
+
+Owner ask (11 Dec 2026): many more quests in Plzeň and within 50 km, half written by NEAR AI and half by
+Claude so the quality can be compared. 124 walks with about 500 stops (about 190 of them in Plzeň itself):
+
+- **Research, the same for both authors:** places from Wikidata within 50 km of Plzeň that have a Czech
+  Wikipedia article, minus places already in the game (local stories, earlier walks); the article text
+  is the stop's dossier. Photos from Wikimedia Commons (the item's image), with author and licence, carried
+  in the pack (`stop.photo`) and served through `GET /api/story-photo`.
+- **Routes:** nearby places grouped into walks of 2-5 stops (within about 1.3 km of each other in the city,
+  2.6 km outside), finale = the strongest place (castle, chateau, lookout, church), at most about 6.5 km.
+- **Writing:** one shared brief, `scripts/quests/walks500/AUTHORING.md`. Walks alternate between authors
+  along the list (by distance from the centre), so both get similar places. Claude walks were written by
+  Claude agents; NEAR AI walks by `server/ai/walk-authoring.mjs` on the game server (the NEAR AI key lives
+  only there): it sends each walk of a shipped request file (`server/walks/authoring/*.json`) once and
+  serves the replies at `GET /api/walk-authoring?batch=<id>`.
+- **Validation (both authors alike):** the fact must be one sentence copied verbatim from the dossier, the
+  quiz answer must be one of three options and stated in the fact (digits for numbers), the finale must
+  ask about an earlier stop's fact. A stop whose fact fails is dropped, a failed quiz becomes no quiz, a walk
+  with fewer than 2 stops is dropped. Each walk carries `author` (`claude` or `near-ai`), shown in the walk
+  as "Walk written by ..." for the comparison.
+- Stop questions here are written quizzes (`type` quiz) instead of the builder's rule games; the finale is
+  the same notebook question.
+
 ## In the game
 
 - `server/walks.mjs` `materializeWalks`: when a player loads a cell (street world: its own cell; city

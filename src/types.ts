@@ -454,6 +454,8 @@ export type WalkView = {
   right: number;
   asked: number;
   answerXp: number;
+  /** Who wrote the walk's texts, for the NEAR AI vs Claude comparison (Plzeň batch); absent for older walks. */
+  author?: "claude" | "near-ai" | null;
   stop: {
     index: number;
     name: string;

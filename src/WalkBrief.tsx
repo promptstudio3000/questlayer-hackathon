@@ -30,6 +30,7 @@ export function WalkBrief({ walk, here, choice, disabled, onChoose }: {
           </fieldset>
         : <p className="fine-print">{tr("A question waits at this stop.")}</p>)}
     </div>}
+    {walk.author && <p className="fine-print walk-author">{tr("Walk written by {0}", { 0: walk.author === "near-ai" ? "NEAR AI" : "Claude" })}</p>}
   </div>;
 }
 
