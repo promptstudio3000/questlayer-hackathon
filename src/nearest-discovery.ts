@@ -104,7 +104,7 @@ export function poiQuestOutlook({
   questPoint?: (q: Quest) => Point;
 }): QuestOutlook {
   const zoneById = new Map(
-    zones.filter((z) => z.source === "poi").map((z) => [z.id, z]),
+    zones.filter((z) => z.source === "poi" || z.source === "walk").map((z) => [z.id, z]),
   );
   let best: NearestQuest | null = null;
   let opensAt = Infinity,

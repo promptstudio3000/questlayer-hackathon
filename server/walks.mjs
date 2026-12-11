@@ -28,7 +28,7 @@ import { localStory } from "./local-stories.mjs";
 
 export const WALK_TEMPLATE = "themed-walk";
 export const WALK_XP = Object.freeze({ stop: 30, answer: 20 });
-export const MAX_WALKS_PER_CELL = 2;
+export const MAX_WALKS_PER_CELL = 3;
 const FILE = process.env.WALKS_FILE || join(dirname(fileURLToPath(import.meta.url)), "walks", "walks.json");
 
 let loaded = null;

@@ -30,7 +30,7 @@ interesting, playful, educational"; no spirit avatars, no physical caches).
 ## In the game
 
 - `server/walks.mjs` `materializeWalks`: when a player loads a cell (street world: its own cell; city
-  world: the cell they load from), at most **2 walks** that start in the cell become today's quests,
+  world: the cell they load from), at most **3 walks** that start in the cell become today's quests,
   rotating by day when more start there. Same play window as POI quests (08:00-20:00 local, all day
   on the Test Layer), Tier 1, GotchiGO and the Test Layer alike.
 - A walk is an ordered route quest (`kind` route, template `themed-walk`). Its zone (source `walk`)
