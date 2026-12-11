@@ -44,6 +44,7 @@ for (const relative of [
   "./operator/world-controls.mjs",
   "./poi-quests.mjs",
   "./walks.mjs",
+  "./ai/walk-authoring.mjs",
   "./layer/store.mjs",
   "./layer/expedition.mjs",
   "./layer/story.mjs",

@@ -33,7 +33,7 @@ const FILE = process.env.WALKS_FILE || join(dirname(fileURLToPath(import.meta.ur
 
 let loaded = null;
 function index(pack) {
-  const out = { byId: new Map(), byCell: new Map(), stopIds: new Set(), release: null, count: 0 };
+  const out = { byId: new Map(), byCell: new Map(), stopIds: new Set(), photos: new Map(), release: null, count: 0 };
   if (pack?.schema !== "questlayer.walks/1" || !Array.isArray(pack.walks)) return out;
   out.release = pack.release || null;
   for (const w of pack.walks) {
@@ -43,7 +43,10 @@ function index(pack) {
     const cell = latLngToCell(w.stops[0].lat, w.stops[0].lng, 7);
     if (!out.byCell.has(cell)) out.byCell.set(cell, []);
     out.byCell.get(cell).push(w);
-    for (const s of w.stops) out.stopIds.add(s.id);
+    for (const s of w.stops) {
+      out.stopIds.add(s.id);
+      if (s.photo?.thumb) out.photos.set(s.id, s.photo);
+    }
     out.count++;
   }
   return out;
@@ -69,6 +72,8 @@ export const walksStartingIn = (cell) => (pack().byCell.get(cell) || []).slice()
 /** Places that belong to a walk: they are not offered again as single story visits. */
 export const isWalkStop = (id) => pack().stopIds.has(id);
 export const walkRelease = () => ({ release: pack().release, count: pack().count });
+/** A walk stop's own Commons photo (stops that are not local stories carry it in the pack). */
+export const walkStopPhoto = (id) => pack().photos.get(id) || null;
 
 export const WALK_SCHEMA = registerModuleSchema({
   name: "walks",
@@ -205,7 +210,7 @@ export function walkXp(db, quest, walk, player) {
 
 // A local story's Commons photo of the place (server/local-stories.mjs), with its credit.
 function photoOf(id) {
-  const p = localStory(id)?.photo;
+  const p = localStory(id)?.photo || walkStopPhoto(id);
   return p ? { url: `/api/story-photo?id=${encodeURIComponent(id)}`, author: p.author, license: p.license, licenseUrl: p.licenseUrl, page: p.page } : null;
 }
 

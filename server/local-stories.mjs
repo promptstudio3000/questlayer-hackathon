@@ -142,8 +142,9 @@ const photoCache = new Map();
  * last 400), so the player's device only talks to our server.
  * Returns { type, body } or null.
  */
-export async function localStoryPhoto(id, { fetcher = fetch } = {}) {
-  const photo = localStory(id)?.photo;
+export async function localStoryPhoto(id, { fetcher = fetch, fallback = () => null } = {}) {
+  // fallback: a walk stop's own photo (server/walks.mjs walkStopPhoto) for places that are not stories.
+  const photo = localStory(id)?.photo || fallback(id);
   if (!photo) return null;
   if (photoCache.has(id)) {
     const hit = photoCache.get(id);

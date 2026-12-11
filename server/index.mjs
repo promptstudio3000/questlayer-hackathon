@@ -110,6 +110,8 @@ import {
 import { startWorldPlanner, worldPreparationStatus } from "./world-planner.mjs";
 import { startGlobalActivityLoader, globalActivityStatus } from "./global-activities.mjs";
 import { startFlavourWorker } from "./ai/flavour-batch.mjs";
+import { walkStopPhoto } from "./walks.mjs";
+import { authoringResults, startWalkAuthoring } from "./ai/walk-authoring.mjs";
 import { flavourStatus } from "./ai/flavour.mjs";
 import { readGotchis } from "./aavegotchi.mjs";
 import { createOriginSync, dressDefault } from "./origin-sync.mjs";
@@ -1787,11 +1789,17 @@ async function api(req, res, url) {
       200,
       { "Cache-Control": "public, max-age=300" },
     );
+  // NEAR AI replies for a walk authoring batch (text only; server/ai/walk-authoring.mjs).
+  if (path === "/api/walk-authoring" && method === "GET") {
+    const batch = String(url.searchParams.get("batch") || "").slice(0, 80);
+    if (!/^[a-z0-9-]+$/.test(batch)) return respond(res, { error: "Name a batch." }, 400);
+    return respond(res, authoringResults(db, batch), 200, { "Cache-Control": "no-store" });
+  }
   // A local story place's Commons photo (server/local-stories.mjs), proxied and cached.
   if (path === "/api/story-photo" && method === "GET") {
     let photo = null;
     try {
-      photo = await localStoryPhoto(String(url.searchParams.get("id") || "").slice(0, 80));
+      photo = await localStoryPhoto(String(url.searchParams.get("id") || "").slice(0, 80), { fallback: walkStopPhoto });
     } catch {}
     if (!photo) return respond(res, { error: "No photo for this place." }, 404);
     res.writeHead(200, {
@@ -4287,6 +4295,8 @@ const worldPlanner = backgroundWorkersDisabled
 const globalActivityLoader = startGlobalActivityLoader(db, { directory: process.env.GLOBAL_ACTIVITY_DAYS_DIR, catalogFile: process.env.GLOBAL_ACTIVITY_CATALOG });
 // Nightly quest flavour texts (docs/QUEST-FLAVOUR.md); never on a request path.
 const flavourWorker = backgroundWorkersDisabled ? null : startFlavourWorker(db);
+// NEAR AI half of the Plzeň walk batch (server/ai/walk-authoring.mjs); runs once per shipped request file.
+if (!backgroundWorkersDisabled) startWalkAuthoring(db);
 const rewardWorker =
   !backgroundWorkersDisabled &&
   nativeRewards &&
