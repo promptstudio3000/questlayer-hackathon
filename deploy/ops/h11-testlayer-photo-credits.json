@@ -1,0 +1,6 @@
+{
+  "id": "h11-testlayer-photo-credits",
+  "deployTarget": "testlayer",
+  "installKeys": [],
+  "note": "Test Layer at the same release: cleaner photo credits."
+}

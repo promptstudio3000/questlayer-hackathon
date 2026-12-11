@@ -50,7 +50,8 @@ Generated quest pins used to look all alike (only the player-made community ques
   short name, two of a longer one; a landmark category may take the nearest file within 15 m), then their
   thumbnail, author and licence. One request at a time, resumable (Commons rate-limits shared hosts).
   The result, reduced to `{ id: { thumb, page, author, license, licenseUrl } }`, is
-  `server/local-stories/photos.json`.
+  `server/local-stories/photos.json` (`scripts/quests/build-photos.mjs <raw> ` writes it, turning reuse requests
+  in the Commons author field into "Wikimedia Commons contributor"; the linked file page keeps the full credit).
 - Most photos come from Wikidata instead (`scripts/quests/wikidata-photos.mjs <packs> --csv <export> --out <file>`):
   items with an image (P18) within 150 m whose label names the place, from a query service CSV export of all
   Czech items with an image and of the Spanish areas with stories (two queries, no per-place requests), then

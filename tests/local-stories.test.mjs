@@ -170,3 +170,11 @@ test("a story photo is a credited Commons thumbnail served through our server", 
     setLocalStoryPacks(null);
   }
 });
+
+test("photo credits name the author, not a reuse request", async () => {
+  const { creditName } = await import("../scripts/quests/build-photos.mjs");
+  assert.equal(creditName("Jana Nováková"), "Jana Nováková");
+  assert.equal(creditName("This image is a work by Miloslav Rejha (User:M.Rejha). When reusing, please credit"), "Miloslav Rejha");
+  assert.equal(creditName("Original uploader was Manka at cs.wikipedia"), "Manka");
+  assert.equal(creditName("I would appreciate being notified if you use my work outside Wikimedia."), "Wikimedia Commons contributor");
+});
