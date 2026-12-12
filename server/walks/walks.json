@@ -27260,6 +27260,1884 @@
      }
     }
    ]
+  },
+  {
+   "id": "walk-p5-e50d358dfb",
+   "city": "plzen",
+   "cityName": "Plzeň",
+   "country": "CZ",
+   "lang": "cs",
+   "title": "From the Faculty to the Farm: A Plzeň Stroll",
+   "theme": "town",
+   "teaser": "Five stops between a young faculty and an old farm on a rock. Bridges, trees and a hall called Hell await — and one question will send you back to where you began.",
+   "lengthM": 2557,
+   "author": "near-ai",
+   "stops": [
+    {
+     "id": "wd:Q12031890",
+     "name": "Kulturní dům Peklo",
+     "category": "music_venue",
+     "lat": 49.7501,
+     "lng": 13.3736,
+     "look": "Look up at the facade and notice the neo-Renaissance decoration; then find the sign of the Patton museum inside.",
+     "fact": {
+      "text": "Několikrát tam tehdy přednášel i profesor T. G. Masaryk.",
+      "lang": "cs",
+      "en": "Professor T. G. Masaryk also lectured there several times in those days.",
+      "source": {
+       "url": "https://cs.wikipedia.org/wiki/Kulturn%C3%AD_d%C5%AFm_Peklo",
+       "publisher": "Wikipedie, otevřená encyklopedie (CC BY-SA 4.0)"
+      }
+     },
+     "about": null,
+     "game": {
+      "type": "quiz",
+      "prompt": "Who lectured several times in the workers' house Peklo?",
+      "options": [
+       "T. G. Masaryk",
+       "Josef Lüftner",
+       "General Patton"
+      ],
+      "answer": "T. G. Masaryk"
+     },
+     "photo": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Kulturn%C3%AD_d%C5%AFm_Peklo_v_Plzni_-_okres_Plze%C5%88-m%C4%9Bsto_-_%C4%8Cesk%C3%A1_republika.jpg/330px-Kulturn%C3%AD_d%C5%AFm_Peklo_v_Plzni_-_okres_Plze%C5%88-m%C4%9Bsto_-_%C4%8Cesk%C3%A1_republika.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Kulturn%C3%AD_d%C5%AFm_Peklo_v_Plzni_-_okres_Plze%C5%88-m%C4%9Bsto_-_%C4%8Cesk%C3%A1_republika.jpg",
+      "author": "Eva Haunerová",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
+     }
+    },
+    {
+     "id": "wd:Q38048048",
+     "name": "Kalikovský most",
+     "category": "bridge",
+     "lat": 49.750064,
+     "lng": 13.364994,
+     "look": "Find the memorial plaque on a bridge pillar and read the year the bridge was built.",
+     "fact": {
+      "text": "Ve své době byl nejdelším železobetonovým trámovým mostem na území celého Rakouska-Uherska.",
+      "lang": "cs",
+      "en": "In its time it was the longest reinforced-concrete beam bridge in the whole of Austria-Hungary.",
+      "source": {
+       "url": "https://cs.wikipedia.org/wiki/Kalikovsk%C3%BD_most",
+       "publisher": "Wikipedie, otevřená encyklopedie (CC BY-SA 4.0)"
+      }
+     },
+     "about": null,
+     "game": null,
+     "photo": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/04._Kalikovsk%C3%BD_most_-_Plze%C5%88_-_sm%C4%9Br_Rad%C4%8Dice%2C_pobl%C3%AD%C5%BE_Kalikovsk%C3%A9ho_ml%C3%BDnu.jpg/330px-04._Kalikovsk%C3%BD_most_-_Plze%C5%88_-_sm%C4%9Br_Rad%C4%8Dice%2C_pobl%C3%AD%C5%BE_Kalikovsk%C3%A9ho_ml%C3%BDnu.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:04._Kalikovsk%C3%BD_most_-_Plze%C5%88_-_sm%C4%9Br_Rad%C4%8Dice%2C_pobl%C3%AD%C5%BE_Kalikovsk%C3%A9ho_ml%C3%BDnu.jpg",
+      "author": "Itsd-foto",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+     }
+    },
+    {
+     "id": "wd:Q12029207",
+     "name": "Kilometrovka",
+     "category": "tree",
+     "lat": 49.7553,
+     "lng": 13.3648,
+     "look": "Walk a stretch of the alley and compare the bark of a lime tree with that of a poplar.",
+     "fact": {
+      "text": "Mezi 211 stromy o stáří 20–200 let a výšce mezi 8–26 m mají převahu 134 kusy druhy jasan ztepilý (Fraxinus excelsior), lípa malolistá (Tilia cordata), lípa velkolistá (Tilia platyphyllos) a olše lepkavá (Alnus glutinosa).",
+      "lang": "cs",
+      "en": "Among the 211 trees, aged 20–200 years and 8–26 m tall, the majority — 134 specimens — are common ash, small-leaved lime, large-leaved lime and common alder.",
+      "source": {
+       "url": "https://cs.wikipedia.org/wiki/Kilometrovka",
+       "publisher": "Wikipedie, otevřená encyklopedie (CC BY-SA 4.0)"
+      }
+     },
+     "about": null,
+     "game": {
+      "type": "quiz",
+      "prompt": "How many trees grow in the Kilometrovka alley?",
+      "options": [
+       "211",
+       "134",
+       "1070"
+      ],
+      "answer": "211"
+     },
+     "photo": {
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/79/Kilometrovka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Kilometrovka.jpg",
+      "author": "Original uploader was Eva Haunerová at cs.wikipedia",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+     }
+    },
+    {
+     "id": "wd:Q15975077",
+     "name": "Statek Lüftnerka",
+     "category": "historic_building",
+     "lat": 49.758002,
+     "lng": 13.353812,
+     "look": "Stand by the farm on its rock and notice how the buildings cling to the edge of the slope above the zoo.",
+     "fact": {
+      "text": "Jedná se o viniční statek z roku 1874, který nese název po svém zakladateli sládku Josefu Lüftnerovi.",
+      "lang": "cs",
+      "en": "It is a vineyard farm from 1874, named after its founder, the brewer Josef Lüftner.",
+      "source": {
+       "url": "https://cs.wikipedia.org/wiki/Statek_L%C3%BCftnerka",
+       "publisher": "Wikipedie, otevřená encyklopedie (CC BY-SA 4.0)"
+      }
+     },
+     "about": null,
+     "game": {
+      "type": "notebook",
+      "prompt": "Think back to Kulturní dům Peklo: Who lectured several times in the workers' house Peklo?",
+      "options": [
+       "T. G. Masaryk",
+       "Josef Lüftner",
+       "General Patton"
+      ],
+      "answer": "T. G. Masaryk",
+      "from": 0
+     },
+     "photo": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Zoologick%C3%A1_zahrada_Plze%C5%88%2C_statek_L%C3%BCftnerka_%2801%29.JPG/330px-Zoologick%C3%A1_zahrada_Plze%C5%88%2C_statek_L%C3%BCftnerka_%2801%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Zoologick%C3%A1_zahrada_Plze%C5%88,_statek_L%C3%BCftnerka_(01).JPG",
+      "author": "PatrikPaprika",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    }
+   ]
+  },
+  {
+   "id": "walk-p5-92d19ea5df",
+   "city": "plzen",
+   "cityName": "Všeruby",
+   "country": "CZ",
+   "lang": "cs",
+   "title": "Všeruby: Stones and Shadows",
+   "theme": "memory",
+   "teaser": "From a quiet Jewish cemetery to a hilltop church and the faint traces of a castle, this walk uncovers layers of Všeruby's past.",
+   "lengthM": 1326,
+   "author": "near-ai",
+   "stops": [
+    {
+     "id": "wd:Q10292041",
+     "name": "Židovský hřbitov ve Všerubech",
+     "category": "memorial",
+     "lat": 49.8491,
+     "lng": 13.2368,
+     "look": "Find the oldest legible date on a tombstone and notice the narrow strip of forest around you.",
+     "fact": {
+      "text": "Naposledy se zde roku 1945 konal pohřeb ženy, jež zahynula během pochodu smrti.",
+      "lang": "cs",
+      "en": "The last burial here took place in 1945, for a woman who died during a death march.",
+      "source": {
+       "url": "https://cs.wikipedia.org/wiki/%C5%BDidovsk%C3%BD_h%C5%99bitov_ve_V%C5%A1erubech",
+       "publisher": "Wikipedie, otevřená encyklopedie (CC BY-SA 4.0)"
+      }
+     },
+     "about": null,
+     "game": {
+      "type": "quiz",
+      "prompt": "In which year was the last funeral held at this cemetery?",
+      "options": [
+       "1945",
+       "1918",
+       "1989"
+      ],
+      "answer": "1945"
+     },
+     "photo": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/V%C5%A1eruby_%C5%BDH_01.JPG/330px-V%C5%A1eruby_%C5%BDH_01.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:V%C5%A1eruby_%C5%BDH_01.JPG",
+      "author": "Krabat77",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    },
+    {
+     "id": "wd:Q38186787",
+     "name": "Kostel svatého Martina",
+     "category": "church",
+     "lat": 49.843202,
+     "lng": 13.225521,
+     "look": "Find the Romanesque portal on the south side of the nave and notice its rounded arch.",
+     "fact": {
+      "text": "Roku 1706 byl oltář doplněn postranními akanty s páskou a sochami svatého Petra a svatého Pavla.",
+      "lang": "cs",
+      "en": "In 1706 the altar was supplemented with side acanthus leaves with a band and statues of Saint Peter and Saint Paul.",
+      "source": {
+       "url": "https://cs.wikipedia.org/wiki/Kostel_svat%C3%A9ho_Martina_(V%C5%A1eruby)",
+       "publisher": "Wikipedie, otevřená encyklopedie (CC BY-SA 4.0)"
+      }
+     },
+     "about": null,
+     "game": {
+      "type": "quiz",
+      "prompt": "In what year was the main altar supplemented with side acanthus and statues?",
+      "options": [
+       "1706",
+       "1684",
+       "1775"
+      ],
+      "answer": "1706"
+     },
+     "photo": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/V%C5%A1eruby_%28u_Plzn%C4%9B%29_-_kostel_sv._Martina_%28stav_%C3%BAnor_2023%29_%282%29.jpg/330px-V%C5%A1eruby_%28u_Plzn%C4%9B%29_-_kostel_sv._Martina_%28stav_%C3%BAnor_2023%29_%282%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:V%C5%A1eruby_%28u_Plzn%C4%9B%29_-_kostel_sv._Martina_%28stav_%C3%BAnor_2023%29_%282%29.jpg",
+      "author": "MartinVeselka",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+     }
+    },
+    {
+     "id": "wd:Q19305590",
+     "name": "Všeruby",
+     "category": "castle_ruins",
+     "lat": 49.843026,
+     "lng": 13.225506,
+     "look": "Notice the terrain remnants of the castle at the end of the promontory below the church.",
+     "fact": {
+      "text": "Když se Jiřího synové v roce 1584 dělili o majetek, hrad se už nepřipomínal.",
+      "lang": "cs",
+      "en": "When George's sons divided the property in 1584, the castle was no longer mentioned.",
+      "source": {
+       "url": "https://cs.wikipedia.org/wiki/V%C5%A1eruby_(hrad)",
+       "publisher": "Wikipedie, otevřená encyklopedie (CC BY-SA 4.0)"
+      }
+     },
+     "about": null,
+     "game": {
+      "type": "notebook",
+      "prompt": "Think back to Židovský hřbitov ve Všerubech: In which year was the last funeral held at this cemetery?",
+      "options": [
+       "1945",
+       "1918",
+       "1989"
+      ],
+      "answer": "1945",
+      "from": 0
+     },
+     "photo": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/V%C5%A1eruby_-_hradisko_a_kostel_sv._Martina.JPG/330px-V%C5%A1eruby_-_hradisko_a_kostel_sv._Martina.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:V%C5%A1eruby_-_hradisko_a_kostel_sv._Martina.JPG",
+      "author": "Krabat77",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    }
+   ]
+  },
+  {
+   "id": "walk-p5-2e2513e001",
+   "city": "plzen",
+   "cityName": "Osek",
+   "country": "CZ",
+   "lang": "cs",
+   "title": "Osek: From Pond to Chateau",
+   "theme": "water",
+   "teaser": "Follow the water's edge past a hidden synagogue and a church that changed its skin, ending at a chateau with a tower that once held a chapel.",
+   "lengthM": 1016,
+   "author": "near-ai",
+   "stops": [
+    {
+     "id": "wd:Q96152322",
+     "name": "Labutinka",
+     "category": "lake_walk",
+     "lat": 49.781518,
+     "lng": 13.585733,
+     "look": "Find the stone embankment on the dam and look for gaps between the rocks near the water.",
+     "fact": {
+      "text": "Rybník s nejbližším okolím byl 15. dubna 2005 vyhlášen evropsky významnou lokalitou s názvem „Osek – rybník Labutinka“.",
+      "lang": "cs",
+      "en": "The pond and its immediate surroundings were declared a European significant locality on 15 April 2005 under the name 'Osek – Labutinka Pond'.",
+      "source": {
+       "url": "https://cs.wikipedia.org/wiki/Labutinka_(rybn%C3%ADk)",
+       "publisher": "Wikipedie, otevřená encyklopedie (CC BY-SA 4.0)"
+      }
+     },
+     "about": null,
+     "game": {
+      "type": "quiz",
+      "prompt": "When was Labutinka declared a European significant locality?",
+      "options": [
+       "2005",
+       "2017",
+       "1240"
+      ],
+      "answer": "2005"
+     },
+     "photo": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Bahnit%C3%A9_dno_rybn%C3%ADka_odkryt%C3%A9_po_jeho_vypu%C5%A1t%C4%9Bn%C3%AD_%28podzim_2025%29.png/330px-Bahnit%C3%A9_dno_rybn%C3%ADka_odkryt%C3%A9_po_jeho_vypu%C5%A1t%C4%9Bn%C3%AD_%28podzim_2025%29.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Bahnit%C3%A9_dno_rybn%C3%ADka_odkryt%C3%A9_po_jeho_vypu%C5%A1t%C4%9Bn%C3%AD_%28podzim_2025%29.png",
+      "author": "Drahotoz",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+     }
+    },
+    {
+     "id": "wd:Q38041214",
+     "name": "Kostel Nanebevzetí Panny Marie v Oseku",
+     "category": "church",
+     "lat": 49.7798,
+     "lng": 13.592934,
+     "look": "Compare the older Gothic presbytery with the Baroque nave – notice how the stonework differs.",
+     "fact": {
+      "text": "Kostel s dochovaným gotickým presbytářem a barokní lodí, postavenou dle návrhu předního plzeňského architekta 1. pol. 18. stol. (Jakuba Augustona mladšího).",
+      "lang": "cs",
+      "en": "The church has a preserved Gothic presbytery and a Baroque nave built according to the design of a leading Pilsen architect of the first half of the 18th century (Jakub Auguston the Younger).",
+      "source": {
+       "url": "https://cs.wikipedia.org/wiki/Kostel_Nanebevzet%C3%AD_Panny_Marie_(Osek,_okres_Rokycany)",
+       "publisher": "Wikipedie, otevřená encyklopedie (CC BY-SA 4.0)"
+      }
+     },
+     "about": null,
+     "game": {
+      "type": "quiz",
+      "prompt": "Which architect designed the Baroque nave?",
+      "options": [
+       "Jakub Auguston mladší",
+       "Lipolt z Chrástu",
+       "Přibyslav Malovec"
+      ],
+      "answer": "Jakub Auguston mladší"
+     },
+     "photo": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Kostel_Nanebevzet%C3%AD_P._Marie.JPG/330px-Kostel_Nanebevzet%C3%AD_P._Marie.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Kostel_Nanebevzet%C3%AD_P._Marie.JPG",
+      "author": "Vitcernohouz",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    },
+    {
+     "id": "wd:Q12057906",
+     "name": "Synagoga v Oseku u Rokycan",
+     "category": "place_of_worship",
+     "lat": 49.7788,
+     "lng": 13.5952,
+     "look": "Look at the building's facade for the original windows revealed during the 1990s reconstruction.",
+     "fact": {
+      "text": "Rekonstrukce v 90. letech 20. století odkryla původní okna a další zachované stavební prvky původní budovy.",
+      "lang": "cs",
+      "en": "The reconstruction in the 1990s uncovered the original windows and other preserved building elements of the original structure.",
+      "source": {
+       "url": "https://cs.wikipedia.org/wiki/Synagoga_v_Oseku_u_Rokycan",
+       "publisher": "Wikipedie, otevřená encyklopedie (CC BY-SA 4.0)"
+      }
+     },
+     "about": null,
+     "game": {
+      "type": "quiz",
+      "prompt": "What did the 1990s reconstruction reveal?",
+      "options": [
+       "Original windows",
+       "A tower chapel",
+       "A Gothic presbytery"
+      ],
+      "answer": "Original windows"
+     },
+     "photo": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/B%C3%BDval%C3%A1_synagoga_v_Oseku_u_Rokycan.jpg/330px-B%C3%BDval%C3%A1_synagoga_v_Oseku_u_Rokycan.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:B%C3%BDval%C3%A1_synagoga_v_Oseku_u_Rokycan.jpg",
+      "author": "J.Broukal",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+     }
+    },
+    {
+     "id": "wd:Q12042954",
+     "name": "zámek Osek",
+     "category": "historic_building",
+     "lat": 49.7788,
+     "lng": 13.5961,
+     "look": "Find the three-storey tower on the west side and notice its position within the chateau.",
+     "fact": {
+      "text": "Na západní straně stojí věž, ve které bývala kaple.",
+      "lang": "cs",
+      "en": "On the western side stands a tower in which a chapel used to be.",
+      "source": {
+       "url": "https://cs.wikipedia.org/wiki/Osek_(z%C3%A1mek,_okres_Rokycany)",
+       "publisher": "Wikipedie, otevřená encyklopedie (CC BY-SA 4.0)"
+      }
+     },
+     "about": null,
+     "game": {
+      "type": "notebook",
+      "prompt": "At which pond did we learn about a European significant locality?",
+      "options": [
+       "Labutinka",
+       "Karásek",
+       "Loukotovský"
+      ],
+      "answer": "Labutinka",
+      "from": 0
+     },
+     "photo": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Z%C3%A1mek_Osek.JPG/330px-Z%C3%A1mek_Osek.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Z%C3%A1mek_Osek.JPG",
+      "author": "Vitcernohouz",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    }
+   ]
+  },
+  {
+   "id": "walk-p5-6e0130875f",
+   "city": "plzen",
+   "cityName": "Nečtiny",
+   "country": "CZ",
+   "lang": "cs",
+   "title": "Nečtiny: From Manor to Quarry",
+   "theme": "castles",
+   "teaser": "A walk through noble halls, a family tomb, a baroque church, and a hill that vanished into a quarry. Discover how one village holds centuries of stories.",
+   "lengthM": 3964,
+   "author": "near-ai",
+   "stops": [
+    {
+     "id": "wd:Q16745487",
+     "name": "zámek Nečtiny",
+     "category": "historic_building",
+     "lat": 49.959044,
+     "lng": 13.159798,
+     "look": "Look at the tower and chapel that survived the 1964 fire. Notice the Tudor Gothic style of the chateau.",
+     "fact": {
+      "text": "V roce 1964 zámek zpustošil požár, který se vyhnul pouze věži a kapli.",
+      "lang": "cs",
+      "en": "In 1964, a fire devastated the chateau, sparing only the tower and the chapel.",
+      "source": {
+       "url": "https://cs.wikipedia.org/wiki/Ne%C4%8Dtiny_(z%C3%A1mek)",
+       "publisher": "Wikipedie, otevřená encyklopedie (CC BY-SA 4.0)"
+      }
+     },
+     "about": null,
+     "game": {
+      "type": "quiz",
+      "prompt": "What did the 1964 fire spare?",
+      "options": [
+       "The tower and chapel",
+       "The entire chateau",
+       "The surrounding gardens"
+      ],
+      "answer": "The tower and chapel"
+     },
+     "photo": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Ne%C4%8Dtiny.JPG/330px-Ne%C4%8Dtiny.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Ne%C4%8Dtiny.JPG",
+      "author": "Václav Hájek",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    },
+    {
+     "id": "wd:Q37290926",
+     "name": "pohřební kaple svaté Terezie v Nečtinách",
+     "category": "memorial",
+     "lat": 49.958103,
+     "lng": 13.153825,
+     "look": "Find the Latin inscription 'RESURGENT' on the entrance tympanon. Notice the blue and red stained glass windows.",
+     "fact": {
+      "text": "Zasvěcení bylo vybráno podle jména stavebníkovy zesnulé manželky Terezie z Dietrichstein-Proskau-Leslie (1823–1856).",
+      "lang": "cs",
+      "en": "The dedication was chosen after the name of the builder's deceased wife, Terezie of Dietrichstein-Proskau-Leslie (1823–1856).",
+      "source": {
+       "url": "https://cs.wikipedia.org/wiki/Hrobka_rodu_Mensdorff-Pouilly",
+       "publisher": "Wikipedie, otevřená encyklopedie (CC BY-SA 4.0)"
+      }
+     },
+     "about": null,
+     "game": {
+      "type": "quiz",
+      "prompt": "After whom was the chapel dedicated?",
+      "options": [
+       "The builder's wife Terezie",
+       "Saint Teresa of Ávila",
+       "The builder's mother"
+      ],
+      "answer": "The builder's wife Terezie"
+     },
+     "photo": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Pohrebni_kaple_Nectiny.JPG/330px-Pohrebni_kaple_Nectiny.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Pohrebni_kaple_Nectiny.JPG",
+      "author": "Jik jik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+     }
+    },
+    {
+     "id": "wd:Q36999021",
+     "name": "Kostel svatého Bartoloměje",
+     "category": "church",
+     "lat": 49.961933,
+     "lng": 13.133474,
+     "look": "Notice the elliptical shape of the nave and the concave corners of the tower. Look for the baroque façade with lisen frames.",
+     "fact": {
+      "text": "Dochovanou barokní stavbu postavil stavitel Tomáš Haffenecker v letech 1722–1725, na podnět pasovských kanovníků a bratrů Maxe Michala a Ignáce Františka Kokořovců z Kokořova.",
+      "lang": "cs",
+      "en": "The surviving baroque building was constructed by builder Tomáš Haffenecker between 1722 and 1725, at the initiative of Passau canons and brothers Max Michal and Ignác František Kokořovec of Kokořov.",
+      "source": {
+       "url": "https://cs.wikipedia.org/wiki/Kostel_svat%C3%A9ho_Bartolom%C4%9Bje_(B%C5%99ez%C3%ADn)",
+       "publisher": "Wikipedie, otevřená encyklopedie (CC BY-SA 4.0)"
+      }
+     },
+     "about": null,
+     "game": {
+      "type": "quiz",
+      "prompt": "Who built the baroque church?",
+      "options": [
+       "Tomáš Haffenecker",
+       "Jan Blažej Santini",
+       "Burian II of Gutštejn"
+      ],
+      "answer": "Tomáš Haffenecker"
+     },
+     "photo": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/B%C5%99ez%C3%ADn_-_kostel_sv._Bartolom%C4%9Bje.JPG/330px-B%C5%99ez%C3%ADn_-_kostel_sv._Bartolom%C4%9Bje.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:B%C5%99ez%C3%ADn_-_kostel_sv._Bartolom%C4%9Bje.JPG",
+      "author": "Krabat77",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    },
+    {
+     "id": "wd:Q11707011",
+     "name": "Březín",
+     "category": "castle",
+     "lat": 49.9536,
+     "lng": 13.1225,
+     "look": "Stand at the quarry and imagine the hill that once held the castle. Notice the stone and the view.",
+     "fact": {
+      "text": "Celý vrch byl odtěžen kamenolomem.",
+      "lang": "cs",
+      "en": "The entire hill was quarried away by a stone quarry.",
+      "source": {
+       "url": "https://cs.wikipedia.org/wiki/B%C5%99ez%C3%ADn_(hrad)",
+       "publisher": "Wikipedie, otevřená encyklopedie (CC BY-SA 4.0)"
+      }
+     },
+     "about": null,
+     "game": {
+      "type": "notebook",
+      "prompt": "Think back to zámek Nečtiny: What did the 1964 fire spare?",
+      "options": [
+       "The tower and chapel",
+       "The entire chateau",
+       "The surrounding gardens"
+      ],
+      "answer": "The tower and chapel",
+      "from": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "walk-p5-e3648c41da",
+   "city": "plzen",
+   "cityName": "Těně",
+   "country": "CZ",
+   "lang": "cs",
+   "title": "Brdy: Where the Hills Once Boomed",
+   "theme": "heights",
+   "teaser": "Walk a landscape that once echoed with artillery and now hums with heather. Old concrete, wide views, and a few secrets underfoot await.",
+   "lengthM": 6020,
+   "author": "near-ai",
+   "stops": [
+    {
+     "id": "wd:Q8465202",
+     "name": "Chráněná krajinná oblast Brdy",
+     "category": "nature_reserve",
+     "lat": 49.7074,
+     "lng": 13.8376,
+     "look": "Notice the rolling forested ridges around you. How many different greens can you count in the treetops?",
+     "fact": {
+      "text": "Rozloha CHKO činí 345 km², nadmořská výška se pohybuje v rozmezí 403 až 865 metrů, nejvyšším bodem je vrchol Toku.",
+      "lang": "cs",
+      "en": "The protected area covers 345 km², its elevation ranges from 403 to 865 metres, and its highest point is the summit of Tok.",
+      "source": {
+       "url": "https://cs.wikipedia.org/wiki/Chr%C3%A1n%C4%9Bn%C3%A1_krajinn%C3%A1_oblast_Brdy",
+       "publisher": "Wikipedie, otevřená encyklopedie (CC BY-SA 4.0)"
+      }
+     },
+     "about": null,
+     "game": {
+      "type": "quiz",
+      "prompt": "How large is the Brdy protected landscape area?",
+      "options": [
+       "345 km²",
+       "130 km²",
+       "865 km²"
+      ],
+      "answer": "345 km²"
+     },
+     "photo": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Dolej%C5%A1%C3%AD_Padr%C5%A5sk%C3%BD_rybn%C3%ADk_1.JPG/330px-Dolej%C5%A1%C3%AD_Padr%C5%A5sk%C3%BD_rybn%C3%ADk_1.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Dolej%C5%A1%C3%AD_Padr%C5%A5sk%C3%BD_rybn%C3%ADk_1.JPG",
+      "author": "Brdy-res publica",
+      "license": "Public domain",
+      "licenseUrl": null
+     }
+    },
+    {
+     "id": "wd:Q50374797",
+     "name": "Houpák",
+     "category": "historic_building",
+     "lat": 49.725342,
+     "lng": 13.867924,
+     "look": "Stand at the concrete observation post and look out. Find the heather underfoot and the treeless slope around you.",
+     "fact": {
+      "text": "Na nejvyšším místě stojí betonová pozorovatelna pro řídícího střeleb, kterou postavili za druhé světové války Němci.",
+      "lang": "cs",
+      "en": "At the highest point stands a concrete observation post for the firing director, built by the Germans during the Second World War.",
+      "source": {
+       "url": "https://cs.wikipedia.org/wiki/Houp%C3%A1k",
+       "publisher": "Wikipedie, otevřená encyklopedie (CC BY-SA 4.0)"
+      }
+     },
+     "about": null,
+     "game": {
+      "type": "quiz",
+      "prompt": "Who built the concrete observation post on the summit?",
+      "options": [
+       "The Germans",
+       "The Czechoslovaks",
+       "The Americans"
+      ],
+      "answer": "The Germans"
+     },
+     "photo": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Houp%C3%A1k%2C_2021_%2811%29.jpg/330px-Houp%C3%A1k%2C_2021_%2811%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Houp%C3%A1k%2C_2021_%2811%29.jpg",
+      "author": "Draceane",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+     }
+    },
+    {
+     "id": "wd:Q14195926",
+     "name": "zkušební a cvičný objekt CE",
+     "category": "historic_building",
+     "lat": 49.7281,
+     "lng": 13.867,
+     "look": "Run a hand over the thick concrete wall and find the embrasure. Notice how deep the whole structure sits in the slope.",
+     "fact": {
+      "text": "Objekt CE byl postaven ve II. stupni odolnosti – jeho strop tak dosahuje tloušťky 200 cm a čelní stěna, krytá násypem z kamenů a zeminy, má tloušťku 225 cm.",
+      "lang": "cs",
+      "en": "Object CE was built to the second degree of resistance – its ceiling reaches a thickness of 200 cm and its front wall, covered with a mound of stones and earth, is 225 cm thick.",
+      "source": {
+       "url": "https://cs.wikipedia.org/wiki/Zku%C5%A1ebn%C3%AD_a_cvi%C4%8Dn%C3%BD_objekt_CE",
+       "publisher": "Wikipedie, otevřená encyklopedie (CC BY-SA 4.0)"
+      }
+     },
+     "about": null,
+     "game": {
+      "type": "quiz",
+      "prompt": "How thick is the ceiling of the CE bunker?",
+      "options": [
+       "200 cm",
+       "100 cm",
+       "225 cm"
+      ],
+      "answer": "200 cm"
+     },
+     "photo": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/P%C4%9Bchotn%C3%AD_srub_v_Brdech%2C_Jord%C3%A1n_-_leteck%C3%A1_fotografie.jpg/330px-P%C4%9Bchotn%C3%AD_srub_v_Brdech%2C_Jord%C3%A1n_-_leteck%C3%A1_fotografie.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:P%C4%9Bchotn%C3%AD_srub_v_Brdech%2C_Jord%C3%A1n_-_leteck%C3%A1_fotografie.jpg",
+      "author": "Jirka Jiroušek",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+     }
+    },
+    {
+     "id": "wd:Q12025829",
+     "name": "Jordán",
+     "category": "peak",
+     "lat": 49.7175,
+     "lng": 13.853056,
+     "look": "Look at the ground along the marked path. Can you spot any strange stone shapes or cracks in the earth?",
+     "fact": {
+      "text": "Právě tady (a na Toku) se vyskytují velmi zajímavá a vzácná společenstva rostlin a geomorfologické útvary (kamenné polygony a mrazové trhliny), které jsou v této zeměpisné šířce a nadmořské výšce v Evropě zcela unikátní.",
+      "lang": "cs",
+      "en": "Right here (and on Tok) there are very interesting and rare plant communities and geomorphological formations (stone polygons and frost cracks) that are completely unique in Europe at this latitude and elevation.",
+      "source": {
+       "url": "https://cs.wikipedia.org/wiki/Jord%C3%A1n_(Brdsk%C3%A1_vrchovina)",
+       "publisher": "Wikipedie, otevřená encyklopedie (CC BY-SA 4.0)"
+      }
+     },
+     "about": null,
+     "game": {
+      "type": "notebook",
+      "prompt": "Earlier you learned the size of the Brdy protected area. Which number matches it?",
+      "options": [
+       "345 km²",
+       "200 cm",
+       "796 m"
+      ],
+      "answer": "345 km²",
+      "from": 0
+     },
+     "photo": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Jord%C3%A1n_%28826_m%29_2.JPG/330px-Jord%C3%A1n_%28826_m%29_2.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Jord%C3%A1n_%28826_m%29_2.JPG",
+      "author": "Brdy-res publica",
+      "license": "Public domain",
+      "licenseUrl": null
+     }
+    }
+   ]
+  },
+  {
+   "id": "walk-p5-97b1fd65bc",
+   "city": "plzen",
+   "cityName": "Chudenice",
+   "country": "CZ",
+   "lang": "cs",
+   "title": "Chudenice: Trees, a Spa, and a Saint's Tower",
+   "theme": "trees",
+   "teaser": "Wander from an old American garden to a giant Douglas fir, past a little spa chateau, and up to a tower that once rang with pilgrims' prayers.",
+   "lengthM": 1259,
+   "author": "near-ai",
+   "stops": [
+    {
+     "id": "wd:Q8545932",
+     "name": "Americká zahrada",
+     "category": "nature_reserve",
+     "lat": 49.4617,
+     "lng": 13.1583,
+     "look": "Find the rectangular beds the garden is still arranged in — count how many neat sections you can make out.",
+     "fact": {
+      "text": "Jedná se o arboretum se sbírkou 219 druhů a kultivarů listnatých i jehličnatých dřevin severoamerického, evropského a asijského původu.",
+      "lang": "cs",
+      "en": "It is an arboretum with a collection of 219 species and cultivars of deciduous and coniferous woody plants of North American, European and Asian origin.",
+      "source": {
+       "url": "https://cs.wikipedia.org/wiki/Americk%C3%A1_zahrada",
+       "publisher": "Wikipedie, otevřená encyklopedie (CC BY-SA 4.0)"
+      }
+     },
+     "about": null,
+     "game": {
+      "type": "quiz",
+      "prompt": "How many species and cultivars of woody plants does the garden hold?",
+      "options": [
+       "219",
+       "129",
+       "319"
+      ],
+      "answer": "219"
+     },
+     "photo": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Amer._zahrada%2C_pohled_do_zahrady.JPG/330px-Amer._zahrada%2C_pohled_do_zahrady.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Amer._zahrada,_pohled_do_zahrady.JPG",
+      "author": "Klára Švaříčková",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    },
+    {
+     "id": "wd:Q11173521",
+     "name": "Černínova douglaska",
+     "category": "landmark_tree",
+     "lat": 49.461624,
+     "lng": 13.158669,
+     "look": "Look at the bark of the great fir — notice how deeply it is cracked, and how far down the branches reach.",
+     "fact": {
+      "text": "Podle nejnovějšího měření z roku 2010 strom dosahuje výšky 34,8 m, obvod kmene měřený ve výšce 1,3 m nad zemí byl 572 cm a obvod koruny stromu 68 m.",
+      "lang": "cs",
+      "en": "According to the latest measurement from 2010 the tree reaches a height of 34.8 m, the trunk circumference measured at 1.3 m above the ground was 572 cm and the crown circumference was 68 m.",
+      "source": {
+       "url": "https://cs.wikipedia.org/wiki/%C4%8Cern%C3%ADnova_douglaska",
+       "publisher": "Wikipedie, otevřená encyklopedie (CC BY-SA 4.0)"
+      }
+     },
+     "about": null,
+     "game": {
+      "type": "quiz",
+      "prompt": "How tall was the Douglas fir according to the 2010 measurement?",
+      "options": [
+       "24,8 m",
+       "34,8 m",
+       "44,8 m"
+      ],
+      "answer": "34,8 m"
+     },
+     "photo": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Amer._zahrada%2C_douglaska_1.JPG/330px-Amer._zahrada%2C_douglaska_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Amer._zahrada,_douglaska_1.JPG",
+      "author": "Klára Švaříčková",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    },
+    {
+     "id": "wd:Q12034565",
+     "name": "zámek Lázeň",
+     "category": "chateau",
+     "lat": 49.456817,
+     "lng": 13.163953,
+     "look": "Notice the simple, single-storey Empire shape of the little chateau — and look for the healing spring it was built beside.",
+     "fact": {
+      "text": "Za uměnímilovným hrabětem sem jezdily osobnosti kulturního a vědeckého života, mezi nimiž nechyběl František Palacký, František Ladislav Čelakovský nebo Josef Dobrovský.",
+      "lang": "cs",
+      "en": "The art-loving count was visited here by figures of cultural and scientific life, among them František Palacký, František Ladislav Čelakovský and Josef Dobrovský.",
+      "source": {
+       "url": "https://cs.wikipedia.org/wiki/L%C3%A1ze%C5%88_(z%C3%A1mek)",
+       "publisher": "Wikipedie, otevřená encyklopedie (CC BY-SA 4.0)"
+      }
+     },
+     "about": null,
+     "game": {
+      "type": "quiz",
+      "prompt": "Which famous figures came to visit the art-loving count here?",
+      "options": [
+       "Palacký, Čelakovský, Dobrovský",
+       "Dvořák, Mácha, Neruda",
+       "Komenský, Hus, Žižka"
+      ],
+      "answer": "Palacký, Čelakovský, Dobrovský"
+     },
+     "photo": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Chudenice%2C_z%C3%A1mek_L%C3%A1ze%C5%88.jpg/330px-Chudenice%2C_z%C3%A1mek_L%C3%A1ze%C5%88.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Chudenice,_z%C3%A1mek_L%C3%A1ze%C5%88.jpg",
+      "author": "Tsuga",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+     }
+    },
+    {
+     "id": "wd:Q11225682",
+     "name": "Bolfánek",
+     "category": "lookout_tower",
+     "lat": 49.4596,
+     "lng": 13.1627,
+     "look": "Look at the sides of the tower for the joins and foundations of the old church nave — then count your way up the stairs.",
+     "fact": {
+      "text": "Samotná rozhledna měří 45 m a má celkem 138 schodů.",
+      "lang": "cs",
+      "en": "The lookout tower itself measures 45 m and has a total of 138 steps.",
+      "source": {
+       "url": "https://cs.wikipedia.org/wiki/Bolf%C3%A1nek",
+       "publisher": "Wikipedie, otevřená encyklopedie (CC BY-SA 4.0)"
+      }
+     },
+     "about": null,
+     "game": {
+      "type": "notebook",
+      "prompt": "Think back to Americká zahrada: How many species and cultivars of woody plants does the garden hold?",
+      "options": [
+       "219",
+       "129",
+       "319"
+      ],
+      "answer": "219",
+      "from": 0
+     },
+     "photo": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Rozhledna_na_Bolf%C3%A1nku.jpg/330px-Rozhledna_na_Bolf%C3%A1nku.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Rozhledna_na_Bolf%C3%A1nku.jpg",
+      "author": "Jiří Strašek",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+     }
+    }
+   ]
+  },
+  {
+   "id": "walk-p5-7fef5402a2",
+   "city": "plzen",
+   "cityName": "Rožmitál pod Třemšínem",
+   "country": "CZ",
+   "lang": "cs",
+   "title": "Rožmitál's Hidden Corners",
+   "theme": "memory",
+   "teaser": "From a painter's cottage to a composer's grave, trace the quiet stories of a town where water, stone and music remember.",
+   "lengthM": 1341,
+   "author": "near-ai",
+   "stops": [
+    {
+     "id": "wd:Q31208546",
+     "name": "Plotejz",
+     "category": "historic_building",
+     "lat": 49.60252,
+     "lng": 13.86162,
+     "look": "Find the house number 45 and notice the wooden shingles on the roof.",
+     "fact": {
+      "text": "Dům posloužil jako exteriér Rybovy školy v televizním filmu Noc pastýřů (1992).",
+      "lang": "cs",
+      "en": "The house served as the exterior of Ryba's school in the television film Night of the Shepherds (1992).",
+      "source": {
+       "url": "https://cs.wikipedia.org/wiki/Plotejz",
+       "publisher": "Wikipedie, otevřená encyklopedie (CC BY-SA 4.0)"
+      }
+     },
+     "about": null,
+     "game": {
+      "type": "quiz",
+      "prompt": "In which year was the TV film 'Noc pastýřů' made, using this house?",
+      "options": [
+       "1992",
+       "1968",
+       "1871"
+      ],
+      "answer": "1992"
+     },
+     "photo": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Plotejz_ro%C5%BEmit%C3%A1l.jpg/330px-Plotejz_ro%C5%BEmit%C3%A1l.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Plotejz_ro%C5%BEmit%C3%A1l.jpg",
+      "author": "Lucie Voříšková",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+     }
+    },
+    {
+     "id": "wd:Q38138576",
+     "name": "Náhrobek Jakuba Jana Ryby",
+     "category": "historic_building",
+     "lat": 49.608304,
+     "lng": 13.850523,
+     "look": "Find the dark polished granite obelisk and read the name and dates on the stone.",
+     "fact": {
+      "text": "Současný novodobý hrob s klasickým obeliskem z tmavé leštěné žuly pochází z let 1953–1955.",
+      "lang": "cs",
+      "en": "The current modern grave with a classic obelisk of dark polished granite dates from 1953–1955.",
+      "source": {
+       "url": "https://cs.wikipedia.org/wiki/N%C3%A1hrobek_Jakuba_Jana_Ryby",
+       "publisher": "Wikipedie, otevřená encyklopedie (CC BY-SA 4.0)"
+      }
+     },
+     "about": null,
+     "game": {
+      "type": "quiz",
+      "prompt": "In which years was the current obelisk grave created?",
+      "options": [
+       "1953–1955",
+       "1855",
+       "1888"
+      ],
+      "answer": "1953–1955"
+     },
+     "photo": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Star%C3%BD_Ro%C5%BEmit%C3%A1l_-_hrob_Jakuba_Jana_Ryby.jpg/330px-Star%C3%BD_Ro%C5%BEmit%C3%A1l_-_hrob_Jakuba_Jana_Ryby.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Star%C3%BD_Ro%C5%BEmit%C3%A1l_-_hrob_Jakuba_Jana_Ryby.jpg",
+      "author": "P.matel 20px",
+      "license": "Public domain",
+      "licenseUrl": null
+     }
+    },
+    {
+     "id": "wd:Q38138580",
+     "name": "Kostel Povýšení svatého Kříže s farou a kaplankou",
+     "category": "church",
+     "lat": 49.608092,
+     "lng": 13.851085,
+     "look": "Notice the tower with its onion dome and the cross-shaped layout of the church.",
+     "fact": {
+      "text": "Na varhany zde hrával učitel a skladatel Jakub Jan Ryba, který zde složil Českou mši vánoční.",
+      "lang": "cs",
+      "en": "The teacher and composer Jakub Jan Ryba, who composed the Czech Christmas Mass here, used to play the organ here.",
+      "source": {
+       "url": "https://cs.wikipedia.org/wiki/Kostel_Pov%C3%BD%C5%A1en%C3%AD_svat%C3%A9ho_K%C5%99%C3%AD%C5%BEe_(Star%C3%BD_Ro%C5%BEmit%C3%A1l)",
+       "publisher": "Wikipedie, otevřená encyklopedie (CC BY-SA 4.0)"
+      }
+     },
+     "about": null,
+     "game": {
+      "type": "notebook",
+      "prompt": "Think back to Plotejz: In which year was the TV film 'Noc pastýřů' made, using this house?",
+      "options": [
+       "1992",
+       "1968",
+       "1871"
+      ],
+      "answer": "1992",
+      "from": 0
+     },
+     "photo": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Kostel_star%C3%BD_ro%C5%BEmit%C3%A1l.jpg/330px-Kostel_star%C3%BD_ro%C5%BEmit%C3%A1l.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Kostel_star%C3%BD_ro%C5%BEmit%C3%A1l.jpg",
+      "author": "Halfirien",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+     }
+    }
+   ]
+  },
+  {
+   "id": "walk-p5-ee8cd16424",
+   "city": "plzen",
+   "cityName": "Březí",
+   "country": "CZ",
+   "lang": "cs",
+   "title": "Frogs, Mills and a Fortress",
+   "theme": "water",
+   "teaser": "Two ponds full of croaking frogs, a mill that once ground grain, and a fortress hiding a granite coat of arms — all in one walk through Hvožďany.",
+   "lengthM": 1811,
+   "author": "near-ai",
+   "stops": [
+    {
+     "id": "wd:Q12050427",
+     "name": "Rybník Vočert a Lazy",
+     "category": "nature_reserve",
+     "lat": 49.518606,
+     "lng": 13.787394,
+     "look": "Find the two ponds and notice the shallow water between them — that is where the frogs live.",
+     "fact": {
+      "text": "Přírodní památka Rybník Vočert a Lazy byla vyhlášena v roce 2012, nachází se na katastrální území dvou obcí Hvožďany a Pozdyně v okrese Příbram.",
+      "lang": "cs",
+      "en": "The natural monument Rybník Vočert a Lazy was declared in 2012 and lies in the cadastral areas of two municipalities, Hvožďany and Pozdyně, in the Příbram district.",
+      "source": {
+       "url": "https://cs.wikipedia.org/wiki/Rybn%C3%ADk_Vo%C4%8Dert_a_Lazy",
+       "publisher": "Wikipedie, otevřená encyklopedie (CC BY-SA 4.0)"
+      }
+     },
+     "about": null,
+     "game": {
+      "type": "quiz",
+      "prompt": "In what year was the natural monument declared?",
+      "options": [
+       "2004",
+       "2012",
+       "2021"
+      ],
+      "answer": "2012"
+     },
+     "photo": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/PP_Rybn%C3%ADk_Vo%C4%8Dert_a_Lazy_-_rybn%C3%ADk_Lazy_a_okol%C3%AD_%28duben_2024%29_%2828%29.jpg/330px-PP_Rybn%C3%ADk_Vo%C4%8Dert_a_Lazy_-_rybn%C3%ADk_Lazy_a_okol%C3%AD_%28duben_2024%29_%2828%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:PP_Rybn%C3%ADk_Vo%C4%8Dert_a_Lazy_-_rybn%C3%ADk_Lazy_a_okol%C3%AD_%28duben_2024%29_%2828%29.jpg",
+      "author": "MartinVeselka",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+     }
+    },
+    {
+     "id": "wd:Q106421370",
+     "name": "Zíbův mlýn",
+     "category": "historic_building",
+     "lat": 49.526219,
+     "lng": 13.802647,
+     "look": "Look for the mill race and the spot where the water once turned the wheel.",
+     "fact": {
+      "text": "Od roku 2021 je chráněn jako nemovitá kulturní památka České republiky.",
+      "lang": "cs",
+      "en": "Since 2021 it has been protected as an immovable cultural monument of the Czech Republic.",
+      "source": {
+       "url": "https://cs.wikipedia.org/wiki/Z%C3%ADb%C5%AFv_ml%C3%BDn",
+       "publisher": "Wikipedie, otevřená encyklopedie (CC BY-SA 4.0)"
+      }
+     },
+     "about": null,
+     "game": {
+      "type": "quiz",
+      "prompt": "Since which year is the mill a protected cultural monument?",
+      "options": [
+       "2017",
+       "2021",
+       "2024"
+      ],
+      "answer": "2021"
+     },
+     "photo": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Hvo%C5%BE%C4%8Fany_-_Z%C3%ADb%C5%AFv_ml%C3%BDn_%C4%8Dp._5_%28stav_duben_2024%29_%281%29.jpg/330px-Hvo%C5%BE%C4%8Fany_-_Z%C3%ADb%C5%AFv_ml%C3%BDn_%C4%8Dp._5_%28stav_duben_2024%29_%281%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Hvo%C5%BE%C4%8Fany_-_Z%C3%ADb%C5%AFv_ml%C3%BDn_%C4%8Dp._5_%28stav_duben_2024%29_%281%29.jpg",
+      "author": "MartinVeselka",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+     }
+    },
+    {
+     "id": "wd:Q31464169",
+     "name": "Hvožďany",
+     "category": "historic_building",
+     "lat": 49.526728,
+     "lng": 13.802358,
+     "look": "On the south facade, find the granite plaque with a name and coats of arms.",
+     "fact": {
+      "text": "Na jižní fasádě je patrná žulová deska se jménem a erby Bohuslava Vyduny z Obytec.",
+      "lang": "cs",
+      "en": "On the south facade, a granite plaque with the name and coats of arms of Bohuslav Vyduna of Obytec is visible.",
+      "source": {
+       "url": "https://cs.wikipedia.org/wiki/Hvo%C5%BE%C4%8Fany_(tvrz)",
+       "publisher": "Wikipedie, otevřená encyklopedie (CC BY-SA 4.0)"
+      }
+     },
+     "about": null,
+     "game": {
+      "type": "notebook",
+      "prompt": "At the fortress, you saw a plaque. Which earlier stop's fact gave you the year when the mill became a cultural monument?",
+      "options": [
+       "Stop 0 (the ponds)",
+       "Stop 1 (the mill)",
+       "Stop 2 (the fortress)"
+      ],
+      "answer": "Stop 1 (the mill)",
+      "from": 1
+     },
+     "photo": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Hvo%C5%BE%C4%8Fany_-_are%C3%A1l_tvrze_a_%C5%A1pejcharu_%28stav_duben_2024%29_%283%29.jpg/330px-Hvo%C5%BE%C4%8Fany_-_are%C3%A1l_tvrze_a_%C5%A1pejcharu_%28stav_duben_2024%29_%283%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Hvo%C5%BE%C4%8Fany_-_are%C3%A1l_tvrze_a_%C5%A1pejcharu_%28stav_duben_2024%29_%283%29.jpg",
+      "author": "MartinVeselka",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+     }
+    }
+   ]
+  },
+  {
+   "id": "walk-p5-4f35b5bc37",
+   "city": "plzen",
+   "cityName": "Drahouš",
+   "country": "CZ",
+   "lang": "cs",
+   "title": "Drahouš: Swamps, Junipers, and a Vanished Castle",
+   "theme": "nature",
+   "teaser": "Tiptoe past a whispering wetland, count ancient junipers, and find the ghost of a castle beneath a protected lime tree.",
+   "lengthM": 5989,
+   "author": "near-ai",
+   "stops": [
+    {
+     "id": "wd:Q12045560",
+     "name": "Plaviště",
+     "category": "nature_reserve",
+     "lat": 50.0866,
+     "lng": 13.5212,
+     "look": "Find the pond's edge and look for the fluffy white heads of cottongrass among the reeds.",
+     "fact": {
+      "text": "Samotný rybník Plaviště, který se nachází v prameništi Kosobodského potoka, je významnou lokalitou výskytu obojživelníků, např. čolek obecný (Lissotriton vulgaris), blatnice skvrnitá (Pelobates fuscus), kuňka obecná (Bombina bombina), ropucha obecná (Bufo bufo), skokan skřehotavý (Pelophylax ridibundus) a jeho hybridní formy.",
+      "lang": "cs",
+      "en": "The Plaviště pond itself, located in the spring area of the Kosobodský stream, is an important site for amphibians, such as the smooth newt (Lissotriton vulgaris), the spadefoot toad (Pelobates fuscus), the fire-bellied toad (Bombina bombina), the common toad (Bufo bufo), the marsh frog (Pelophylax ridibundus) and its hybrid forms.",
+      "source": {
+       "url": "https://cs.wikipedia.org/wiki/Plavi%C5%A1t%C4%9B_(p%C5%99%C3%ADrodn%C3%AD_pam%C3%A1tka)",
+       "publisher": "Wikipedie, otevřená encyklopedie (CC BY-SA 4.0)"
+      }
+     },
+     "about": null,
+     "game": {
+      "type": "quiz",
+      "prompt": "What kind of animals is the Plaviště pond especially important for?",
+      "options": [
+       "Amphibians",
+       "Dragonflies",
+       "Water birds"
+      ],
+      "answer": "Amphibians"
+     },
+     "photo": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Plaviste_2009-08-23.jpg/330px-Plaviste_2009-08-23.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Plaviste_2009-08-23.jpg",
+      "author": "Petr Kinšt",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    },
+    {
+     "id": "wd:Q12035158",
+     "name": "Malý Uran",
+     "category": "nature_reserve",
+     "lat": 50.1031,
+     "lng": 13.5227,
+     "look": "Count the juniper bushes you can see on the rocky slopes above the stream.",
+     "fact": {
+      "text": "Pokud jde o porost jalovce obecného (Juniperus communis), při terénním průzkumu v roce 2006 bylo na lokalitě zjištěno zhruba 50 starších keřů a jen dva zmlazující exempláře.",
+      "lang": "cs",
+      "en": "As for the common juniper (Juniperus communis) stand, a field survey in 2006 found about 50 older shrubs and only two rejuvenating specimens at the site.",
+      "source": {
+       "url": "https://cs.wikipedia.org/wiki/Mal%C3%BD_Uran",
+       "publisher": "Wikipedie, otevřená encyklopedie (CC BY-SA 4.0)"
+      }
+     },
+     "about": null,
+     "game": {
+      "type": "quiz",
+      "prompt": "How many young juniper specimens were found in the 2006 survey?",
+      "options": [
+       "Two",
+       "Fifty",
+       "Twenty"
+      ],
+      "answer": "Two"
+     },
+     "photo": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/P%C5%99%C3%ADrodn%C3%AD_pam%C3%A1tka_Mal%C3%BD_Uran_2015-09-28_2.jpg/330px-P%C5%99%C3%ADrodn%C3%AD_pam%C3%A1tka_Mal%C3%BD_Uran_2015-09-28_2.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:P%C5%99%C3%ADrodn%C3%AD_pam%C3%A1tka_Mal%C3%BD_Uran_2015-09-28_2.jpg",
+      "author": "Petr Kinšt",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    },
+    {
+     "id": "wd:Q31212463",
+     "name": "kostel Českobratrské církve evangelické",
+     "category": "church",
+     "lat": 50.11174,
+     "lng": 13.544471,
+     "look": "Look at the church tower and notice the material covering it, then find the year the church was consecrated.",
+     "fact": {
+      "text": "Se stavbou kostela se začalo 1. května 1902 a už 1. listopadu téhož roku byl kostel vysvěcen.",
+      "lang": "cs",
+      "en": "Construction of the church began on 1 May 1902 and already on 1 November of the same year the church was consecrated.",
+      "source": {
+       "url": "https://cs.wikipedia.org/wiki/Evangelick%C3%BD_kostel_(Or%C3%A1%C4%8Dov)",
+       "publisher": "Wikipedie, otevřená encyklopedie (CC BY-SA 4.0)"
+      }
+     },
+     "about": null,
+     "game": {
+      "type": "quiz",
+      "prompt": "In what year was the church consecrated?",
+      "options": [
+       "1902",
+       "1908",
+       "1948"
+      ],
+      "answer": "1902"
+     },
+     "photo": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Or%C3%A1%C4%8Dov%2C_kostel_%C4%8Ceskobratrsk%C3%A9_c%C3%ADrkve_evangelick%C3%A9.jpg/330px-Or%C3%A1%C4%8Dov%2C_kostel_%C4%8Ceskobratrsk%C3%A9_c%C3%ADrkve_evangelick%C3%A9.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Or%C3%A1%C4%8Dov%2C_kostel_%C4%8Ceskobratrsk%C3%A9_c%C3%ADrkve_evangelick%C3%A9.jpg",
+      "author": "Sovicka169",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+     }
+    },
+    {
+     "id": "wd:Q18761838",
+     "name": "Oráčov",
+     "category": "castle",
+     "lat": 50.102753,
+     "lng": 13.537158,
+     "look": "Stand in the second moat and find the large-leaved lime tree protected as a memorial tree.",
+     "fact": {
+      "text": "Ve druhém příkopu roste lípa velkolistá chráněná jako památný strom.",
+      "lang": "cs",
+      "en": "In the second moat grows a large-leaved lime protected as a memorial tree.",
+      "source": {
+       "url": "https://cs.wikipedia.org/wiki/Or%C3%A1%C4%8Dov_(hrad)",
+       "publisher": "Wikipedie, otevřená encyklopedie (CC BY-SA 4.0)"
+      }
+     },
+     "about": null,
+     "game": {
+      "type": "notebook",
+      "prompt": "At the vanished castle, you are asked about the church from earlier: in what year was it consecrated?",
+      "options": [
+       "1902",
+       "1908",
+       "1948"
+      ],
+      "answer": "1902",
+      "from": 2
+     },
+     "photo": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Or%C3%A1%C4%8Dov_-_V%C3%BD%C5%A1inn%C3%A9_opevn%C4%9Bn%C3%A9_s%C3%ADdli%C5%A1t%C4%9B.jpg/330px-Or%C3%A1%C4%8Dov_-_V%C3%BD%C5%A1inn%C3%A9_opevn%C4%9Bn%C3%A9_s%C3%ADdli%C5%A1t%C4%9B.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Or%C3%A1%C4%8Dov_-_V%C3%BD%C5%A1inn%C3%A9_opevn%C4%9Bn%C3%A9_s%C3%ADdli%C5%A1t%C4%9B.jpg",
+      "author": "Petr Kinšt",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    }
+   ]
+  },
+  {
+   "id": "walk-p5-612d77dcd8",
+   "city": "plzen",
+   "cityName": "Klatovy",
+   "country": "CZ",
+   "lang": "cs",
+   "title": "Klatovy: Books, Stones and Shadows",
+   "theme": "memory",
+   "teaser": "From a library born of a mayor's idea to a quiet forest clearing, this walk gathers the stories Klatovy keeps — in pages, in stone, and in silence.",
+   "lengthM": 6880,
+   "author": "near-ai",
+   "stops": [
+    {
+     "id": "wd:Q29459986",
+     "name": "Městská knihovna Klatovy",
+     "category": "historic_building",
+     "lat": 49.394779,
+     "lng": 13.291332,
+     "look": "Find the library's entrance in the former Jesuit college and notice the building's oldest-looking stonework near the door.",
+     "fact": {
+      "text": "1859 – první návrh k založení knihovny dal podal klatovský purkmistr Dr. J. Nauš a 21. prosince téhož roku byla zřízena městská veřejná knihovna, v níž by se půjčovaly zdarma knihy a časopisy, a byly schváleny stanovy knihovny.",
+      "lang": "cs",
+      "en": "1859 – the first proposal to found the library was made by Klatovy mayor Dr. J. Nauš, and on 21 December of that year a municipal public library was established, in which books and magazines would be lent free of charge, and the library's statutes were approved.",
+      "source": {
+       "url": "https://cs.wikipedia.org/wiki/M%C4%9Bstsk%C3%A1_knihovna_Klatovy",
+       "publisher": "Wikipedie, otevřená encyklopedie (CC BY-SA 4.0)"
+      }
+     },
+     "about": null,
+     "game": {
+      "type": "quiz",
+      "prompt": "In which year was Klatovy's municipal public library established?",
+      "options": [
+       "1859",
+       "1898",
+       "1910"
+      ],
+      "answer": "1859"
+     },
+     "photo": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Klatovy%2C_Jezuitsk%C3%A1_kolej_%C4%8Dp.59.jpg/330px-Klatovy%2C_Jezuitsk%C3%A1_kolej_%C4%8Dp.59.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Klatovy,_Jezuitsk%C3%A1_kolej_%C4%8Dp.59.jpg",
+      "author": "Sovicka169",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+     }
+    },
+    {
+     "id": "wd:Q37806618",
+     "name": "Kostel svatého Mikuláše",
+     "category": "church",
+     "lat": 49.377252,
+     "lng": 13.301055,
+     "look": "Walk around the church and look for the surviving stretch of the old rampart in the southern and western parts of the cemetery wall.",
+     "fact": {
+      "text": "Je pravděpodobné, že již od svého vzniku byl kostel chráněn příkopem a valem.",
+      "lang": "cs",
+      "en": "It is probable that from its very beginning the church was protected by a ditch and a rampart.",
+      "source": {
+       "url": "https://cs.wikipedia.org/wiki/Kostel_svat%C3%A9ho_Mikul%C3%A1%C5%A1e_(Luby)",
+       "publisher": "Wikipedie, otevřená encyklopedie (CC BY-SA 4.0)"
+      }
+     },
+     "about": null,
+     "game": {
+      "type": "quiz",
+      "prompt": "What may have protected the church since its beginnings?",
+      "options": [
+       "A ditch and rampart",
+       "A stone bridge",
+       "A wooden tower"
+      ],
+      "answer": "A ditch and rampart"
+     },
+     "photo": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Luby%2C_kostel_svat%C3%A9ho_Mikul%C3%A1%C5%A1e.jpg/330px-Luby%2C_kostel_svat%C3%A9ho_Mikul%C3%A1%C5%A1e.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Luby,_kostel_svat%C3%A9ho_Mikul%C3%A1%C5%A1e.jpg",
+      "author": "Sovicka169",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+     }
+    },
+    {
+     "id": "wd:Q37806623",
+     "name": "Popraviště s památníkem",
+     "category": "historic_building",
+     "lat": 49.364149,
+     "lng": 13.316826,
+     "look": "At the memorial, look for the names or dates carved there and notice how the clearing sits within the former military shooting range.",
+     "fact": {
+      "text": "Nejvíce osob zde bylo v jeden den popraveno 29. června 1942 – celkem 15 lidí.",
+      "lang": "cs",
+      "en": "The largest number of people were executed here in a single day, on 29 June 1942 – a total of 15 people.",
+      "source": {
+       "url": "https://cs.wikipedia.org/wiki/Popravi%C5%A1t%C4%9B_ve_Sp%C3%A1len%C3%A9m_lese_v_Lubech",
+       "publisher": "Wikipedie, otevřená encyklopedie (CC BY-SA 4.0)"
+      }
+     },
+     "about": null,
+     "game": {
+      "type": "quiz",
+      "prompt": "How many people were executed here on the single deadliest day?",
+      "options": [
+       "15",
+       "17",
+       "73"
+      ],
+      "answer": "15"
+     }
+    },
+    {
+     "id": "wd:Q37806628",
+     "name": "Luby",
+     "category": "historic_building",
+     "lat": 49.375169,
+     "lng": 13.303036,
+     "look": "Among the family houses, look for fragments of the old Gothic masonry and the remains of the wall and tower-like gate.",
+     "fact": {
+      "text": "Z tvrze obehnané hradbou a vodním příkopem se dochovala část hradby, věžovité brány a další fragmenty zdiva v domech čp. 10, 30, 31, 32 a 33.",
+      "lang": "cs",
+      "en": "Of the fortress surrounded by a wall and a moat, part of the wall, the tower-like gate and other fragments of masonry survive in houses nos. 10, 30, 31, 32 and 33.",
+      "source": {
+       "url": "https://cs.wikipedia.org/wiki/Luby_(tvrz)",
+       "publisher": "Wikipedie, otevřená encyklopedie (CC BY-SA 4.0)"
+      }
+     },
+     "about": null,
+     "game": {
+      "type": "notebook",
+      "prompt": "Earlier you read about the library's founding. Who made the first proposal to establish it?",
+      "options": [
+       "Mayor Dr. J. Nauš",
+       "Professor Josef Andrlík",
+       "MUDr. Alois Mašek"
+      ],
+      "answer": "Mayor Dr. J. Nauš",
+      "from": 0
+     },
+     "photo": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Luby%2C_tvrz.jpg/330px-Luby%2C_tvrz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Luby,_tvrz.jpg",
+      "author": "Sovicka169",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+     }
+    }
+   ]
+  },
+  {
+   "id": "walk-p5-d035e9698f",
+   "city": "plzen",
+   "cityName": "Podlesí",
+   "country": "CZ",
+   "lang": "cs",
+   "title": "Beneath Březové Hory: A Walk Through Mining Memory",
+   "theme": "memory",
+   "teaser": "From a mine that swallowed 319 miners to a cemetery where their story is carved in iron, and a giant wheel still turning in the dark — follow the footsteps of Příbram's mining past.",
+   "lengthM": 2417,
+   "author": "near-ai",
+   "stops": [
+    {
+     "id": "wd:Q11863214",
+     "name": "Důl Marie",
+     "category": "historic_building",
+     "lat": 49.680949,
+     "lng": 13.991014,
+     "look": "Find the deepest point you can see or read about at this mine — how many floors did it once have?",
+     "fact": {
+      "text": "Založen byl roku 1822 a jeho hloubka činila 1 165 metrů.",
+      "lang": "cs",
+      "en": "It was founded in 1822 and its depth was 1,165 metres.",
+      "source": {
+       "url": "https://cs.wikipedia.org/wiki/D%C5%AFl_Marie",
+       "publisher": "Wikipedie, otevřená encyklopedie (CC BY-SA 4.0)"
+      }
+     },
+     "about": null,
+     "game": {
+      "type": "quiz",
+      "prompt": "How deep was Důl Marie?",
+      "options": [
+       "1 165 metrů",
+       "403,5 metrů",
+       "12,4 metrů"
+      ],
+      "answer": "1 165 metrů"
+     },
+     "photo": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/D%C5%AFl_Marie.JPG/330px-D%C5%AFl_Marie.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:D%C5%AFl_Marie.JPG",
+      "author": "Václav Bešťák",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    },
+    {
+     "id": "wd:Q105174934",
+     "name": "Březohorský hřbitov",
+     "category": "memorial",
+     "lat": 49.674747,
+     "lng": 13.986595,
+     "look": "Find the cross in the centre of the cemetery and look for a date on it.",
+     "fact": {
+      "text": "Kříž ve středu hřbitova má datum 29. října 1879.",
+      "lang": "cs",
+      "en": "The cross in the centre of the cemetery bears the date 29 October 1879.",
+      "source": {
+       "url": "https://cs.wikipedia.org/wiki/B%C5%99ezohorsk%C3%BD_h%C5%99bitov",
+       "publisher": "Wikipedie, otevřená encyklopedie (CC BY-SA 4.0)"
+      }
+     },
+     "about": null,
+     "game": {
+      "type": "quiz",
+      "prompt": "What date is on the cross in the centre of the cemetery?",
+      "options": [
+       "29. října 1879",
+       "31. května 1892",
+       "11. září 1955"
+      ],
+      "answer": "29. října 1879"
+     },
+     "photo": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/B%C5%99ezohorsk%C3%BD_h%C5%99bitov_01.jpg/330px-B%C5%99ezohorsk%C3%BD_h%C5%99bitov_01.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:B%C5%99ezohorsk%C3%BD_h%C5%99bitov_01.jpg",
+      "author": "Zelenymuzik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+     }
+    },
+    {
+     "id": "wd:Q38045970",
+     "name": "důl Drkolnov s historickým podzemím",
+     "category": "historic_building",
+     "lat": 49.671776,
+     "lng": 13.984082,
+     "look": "Look at the great underground water wheel — notice its size and the material it is made of.",
+     "fact": {
+      "text": "Patrně na počátku 90. let 19. století bylo původní dřevěné kolo nahrazeno dodnes zachovaným kolem železným, které bylo svým průměrem 12,4m patrně největší ve střední Evropě.",
+      "lang": "cs",
+      "en": "Probably at the beginning of the 1890s the original wooden wheel was replaced by the iron wheel preserved to this day, which with its diameter of 12.4 m was probably the largest in Central Europe.",
+      "source": {
+       "url": "https://cs.wikipedia.org/wiki/D%C5%AFl_Drkolnov",
+       "publisher": "Wikipedie, otevřená encyklopedie (CC BY-SA 4.0)"
+      }
+     },
+     "about": null,
+     "game": {
+      "type": "quiz",
+      "prompt": "What is the diameter of the preserved iron water wheel?",
+      "options": [
+       "12,4 m",
+       "403,5 m",
+       "9 100 m"
+      ],
+      "answer": "12,4 m"
+     },
+     "photo": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Zdabo%C5%99_%28P%C5%99%C3%ADbram_V%29_-_d%C5%AFl_Drkolnov_%286%29.jpg/330px-Zdabo%C5%99_%28P%C5%99%C3%ADbram_V%29_-_d%C5%AFl_Drkolnov_%286%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Zdabo%C5%99_%28P%C5%99%C3%ADbram_V%29_-_d%C5%AFl_Drkolnov_%286%29.jpg",
+      "author": "MartinVeselka",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+     }
+    },
+    {
+     "id": "wd:Q2326094",
+     "name": "Na Litavce",
+     "category": "historic_building",
+     "lat": 49.676944,
+     "lng": 13.976389,
+     "look": "Find the seats behind one of the goals — what does the colour of the seats spell out?",
+     "fact": {
+      "text": "Aby byla adekvátně navýšena, byla za jednou z branek koncem roku 2003 vybudována severní tribuna (proto barvy jejích sedaček tvoří nápis \"2003\"), čímž se kapacita zvedla na 9100 míst.",
+      "lang": "cs",
+      "en": "To increase it adequately, at the end of 2003 a north stand was built behind one of the goals (which is why the colours of its seats form the inscription \"2003\"), raising the capacity to 9,100 places.",
+      "source": {
+       "url": "https://cs.wikipedia.org/wiki/Na_Litavce",
+       "publisher": "Wikipedie, otevřená encyklopedie (CC BY-SA 4.0)"
+      }
+     },
+     "about": null,
+     "game": {
+      "type": "notebook",
+      "prompt": "Think back to Důl Marie: How deep was Důl Marie?",
+      "options": [
+       "1 165 metrů",
+       "403,5 metrů",
+       "12,4 metrů"
+      ],
+      "answer": "1 165 metrů",
+      "from": 0
+     },
+     "photo": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Na_Litavce_stadion.jpg/330px-Na_Litavce_stadion.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Na_Litavce_stadion.jpg",
+      "author": "Richtr Jan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+     }
+    }
+   ]
+  },
+  {
+   "id": "walk-p5-de79770594",
+   "city": "plzen",
+   "cityName": "Lubenec",
+   "country": "CZ",
+   "lang": "cs",
+   "title": "From Ruined Church to Romantic Chateau",
+   "theme": "memory",
+   "teaser": "Four forgotten places, each with a story carved in stone. Will you uncover the secrets they keep?",
+   "lengthM": 6732,
+   "author": "near-ai",
+   "stops": [
+    {
+     "id": "wd:Q24568197",
+     "name": "Kostel Nanebevzetí Panny Marie",
+     "category": "church",
+     "lat": 50.137751,
+     "lng": 13.374582,
+     "look": "Notice the damaged roof and broken windows; can you spot the holes in the roof?",
+     "fact": {
+      "text": "Farní kostel je v Přibenicích připomínán již před rokem 1389.",
+      "lang": "cs",
+      "en": "The parish church in Přibenice is mentioned as early as before 1389.",
+      "source": {
+       "url": "https://cs.wikipedia.org/wiki/Kostel_Nanebevzet%C3%AD_Panny_Marie_(P%C5%99ibenice)",
+       "publisher": "Wikipedie, otevřená encyklopedie (CC BY-SA 4.0)"
+      }
+     },
+     "about": null,
+     "game": {
+      "type": "quiz",
+      "prompt": "When was the church in Přibenice first mentioned?",
+      "options": [
+       "Before 1389",
+       "In 1724",
+       "In 1791"
+      ],
+      "answer": "Before 1389"
+     },
+     "photo": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/P%C5%99ibenice_003.JPG/330px-P%C5%99ibenice_003.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:P%C5%99ibenice_003.JPG",
+      "author": "Gortyna",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    },
+    {
+     "id": "wd:Q10286872",
+     "name": "Židovský hřbitov v Drahonicích",
+     "category": "memorial",
+     "lat": 50.144,
+     "lng": 13.3515,
+     "look": "Count the gravestones you can see; how many are still standing?",
+     "fact": {
+      "text": "Rozkládá se na ploše 1744 m a čítá zhruba sto náhrobků z let 1826 až 1904.",
+      "lang": "cs",
+      "en": "It covers an area of 1744 m and contains about one hundred gravestones from the years 1826 to 1904.",
+      "source": {
+       "url": "https://cs.wikipedia.org/wiki/%C5%BDidovsk%C3%BD_h%C5%99bitov_v_Drahonic%C3%ADch",
+       "publisher": "Wikipedie, otevřená encyklopedie (CC BY-SA 4.0)"
+      }
+     },
+     "about": null,
+     "game": null,
+     "photo": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Drahonice_2021-10-10_%C5%BDidovsk%C3%BD_h%C5%99bitov_1.jpg/330px-Drahonice_2021-10-10_%C5%BDidovsk%C3%BD_h%C5%99bitov_1.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Drahonice_2021-10-10_%C5%BDidovsk%C3%BD_h%C5%99bitov_1.jpg",
+      "author": "Petr Kinšt",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+     }
+    },
+    {
+     "id": "wd:Q20755324",
+     "name": "Kostel svatého Martina",
+     "category": "church",
+     "lat": 50.155876,
+     "lng": 13.372932,
+     "look": "Look at the church tower; can you see where it was repaired after the collapse?",
+     "fact": {
+      "text": "Ve 20. století kostel zchátral a v roce 2005 došlo ke zřícení části kostelní věže.",
+      "lang": "cs",
+      "en": "In the 20th century the church fell into disrepair, and in 2005 part of the church tower collapsed.",
+      "source": {
+       "url": "https://cs.wikipedia.org/wiki/Kostel_svat%C3%A9ho_Martina_(Vidhostice)",
+       "publisher": "Wikipedie, otevřená encyklopedie (CC BY-SA 4.0)"
+      }
+     },
+     "about": null,
+     "game": {
+      "type": "quiz",
+      "prompt": "In which year did part of the church tower collapse?",
+      "options": [
+       "2005",
+       "2010",
+       "1964"
+      ],
+      "answer": "2005"
+     },
+     "photo": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Vidhostice%2C_okres_Louny_-_kostel_svat%C3%A9ho_Martina_2011-04-02.jpg/330px-Vidhostice%2C_okres_Louny_-_kostel_svat%C3%A9ho_Martina_2011-04-02.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Vidhostice%2C_okres_Louny_-_kostel_svat%C3%A9ho_Martina_2011-04-02.jpg",
+      "author": "Petr Kinšt",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    },
+    {
+     "id": "wd:Q18564535",
+     "name": "zámek Lužec",
+     "category": "chateau",
+     "lat": 50.159131,
+     "lng": 13.351323,
+     "look": "Find the cylindrical tower with battlements; what year is inscribed on it?",
+     "fact": {
+      "text": "V rohu mezi ním a zámkem je vložena romantická válcová věž ukončená cimbuřím postavená po roce 1908.",
+      "lang": "cs",
+      "en": "In the corner between it and the chateau is a romantic cylindrical tower topped with battlements, built after 1908.",
+      "source": {
+       "url": "https://cs.wikipedia.org/wiki/Lu%C5%BEec_(z%C3%A1mek)",
+       "publisher": "Wikipedie, otevřená encyklopedie (CC BY-SA 4.0)"
+      }
+     },
+     "about": null,
+     "game": {
+      "type": "notebook",
+      "prompt": "Think back to Kostel Nanebevzetí Panny Marie: When was the church in Přibenice first mentioned?",
+      "options": [
+       "Before 1389",
+       "In 1724",
+       "In 1791"
+      ],
+      "answer": "Before 1389",
+      "from": 0
+     },
+     "photo": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Lu%C5%BEec_2021-10-10_Z%C3%A1mek.jpg/330px-Lu%C5%BEec_2021-10-10_Z%C3%A1mek.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Lu%C5%BEec_2021-10-10_Z%C3%A1mek.jpg",
+      "author": "Petr Kinšt",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+     }
+    }
+   ]
+  },
+  {
+   "id": "walk-p5-6a65c59bc5",
+   "city": "plzen",
+   "cityName": "Poběžovice",
+   "country": "CZ",
+   "lang": "cs",
+   "title": "Poběžovice: The Castle, the Walls and the Crowned Lady",
+   "theme": "castles",
+   "teaser": "A great beech watches over a park, old walls whisper of three gates, and a stone lady waits to be crowned. Walk softly — this town keeps its centuries close.",
+   "lengthM": 896,
+   "author": "near-ai",
+   "stops": [
+    {
+     "id": "wd:Q10937670",
+     "name": "Zámecký buk",
+     "category": "landmark_tree",
+     "lat": 49.5115,
+     "lng": 12.8068,
+     "look": "Find the great beech in the castle park and stand back to guess how high its crown reaches.",
+     "fact": {
+      "text": "Buk lesní (Fagus sylvatica) roste v zámeckém parku, obvod jeho kmene měří 360 cm a koruna stromu dosahuje do výšky 23 m (měření 2005).",
+      "lang": "cs",
+      "en": "The European beech (Fagus sylvatica) grows in the castle park, its trunk measures 360 cm around and its crown reaches a height of 23 m (measured 2005).",
+      "source": {
+       "url": "https://cs.wikipedia.org/wiki/Z%C3%A1meck%C3%BD_buk",
+       "publisher": "Wikipedie, otevřená encyklopedie (CC BY-SA 4.0)"
+      }
+     },
+     "about": null,
+     "game": {
+      "type": "quiz",
+      "prompt": "How tall does the crown of the Zámecký buk reach?",
+      "options": [
+       "13 m",
+       "23 m",
+       "33 m"
+      ],
+      "answer": "23 m"
+     },
+     "photo": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Z%C3%A1meck%C3%BD_buk_v_Pob%C4%9B%C5%BEovic%C3%ADch_%281%29.jpg/330px-Z%C3%A1meck%C3%BD_buk_v_Pob%C4%9B%C5%BEovic%C3%ADch_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Z%C3%A1meck%C3%BD_buk_v_Pob%C4%9B%C5%BEovic%C3%ADch_(1).jpg",
+      "author": "Lubor Ferenc",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+     }
+    },
+    {
+     "id": "wd:Q38048437",
+     "name": "Městské opevnění (Poběžovice)",
+     "category": "historic_building",
+     "lat": 49.510567,
+     "lng": 12.804229,
+     "look": "Look along the southern side of town for the longest surviving stretch of wall and see how high it still stands.",
+     "fact": {
+      "text": "Nejdelší úseky městské hradby se dochovaly na jižní straně města v nepůvodní výšce, která dosahuje nejvýše tří metrů.",
+      "lang": "cs",
+      "en": "The longest sections of the town wall survive on the southern side of the town at a non-original height, reaching at most three metres.",
+      "source": {
+       "url": "https://cs.wikipedia.org/wiki/M%C4%9Bstsk%C3%A9_opevn%C4%9Bn%C3%AD_(Pob%C4%9B%C5%BEovice)",
+       "publisher": "Wikipedie, otevřená encyklopedie (CC BY-SA 4.0)"
+      }
+     },
+     "about": null,
+     "game": {
+      "type": "quiz",
+      "prompt": "How high do the longest surviving stretches of the town wall reach?",
+      "options": [
+       "At most three metres",
+       "At most six metres",
+       "At most ten metres"
+      ],
+      "answer": "At most three metres"
+     },
+     "photo": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/PobezoviceBurgMauer.JPG/330px-PobezoviceBurgMauer.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:PobezoviceBurgMauer.JPG",
+      "author": "Allexkoch",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+     }
+    },
+    {
+     "id": "wd:Q38048399",
+     "name": "Sloup se sochou Korunování Panny Marie",
+     "category": "monument",
+     "lat": 49.511033,
+     "lng": 12.800427,
+     "look": "Find the carved inscription on the column's base and read the year cut into the stone.",
+     "fact": {
+      "text": "Sloup zde byl vybudován v roce 1736, jak dosvědčuje nápis, vytesaný na jeho podstavci.",
+      "lang": "cs",
+      "en": "The column was built here in 1736, as testified by the inscription carved on its base.",
+      "source": {
+       "url": "https://cs.wikipedia.org/wiki/Sloup_se_sochou_Korunov%C3%A1n%C3%AD_Panny_Marie_(Pob%C4%9B%C5%BEovice)",
+       "publisher": "Wikipedie, otevřená encyklopedie (CC BY-SA 4.0)"
+      }
+     },
+     "about": null,
+     "game": {
+      "type": "quiz",
+      "prompt": "In what year was the Marian column built?",
+      "options": [
+       "1682",
+       "1736",
+       "1506"
+      ],
+      "answer": "1736"
+     },
+     "photo": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/PobezoviceMarienSaeule_02.JPG/330px-PobezoviceMarienSaeule_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:PobezoviceMarienSaeule_02.JPG",
+      "author": "Allexkoch",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+     }
+    },
+    {
+     "id": "wd:Q21758915",
+     "name": "zámek Poběžovice",
+     "category": "castle",
+     "lat": 49.51133,
+     "lng": 12.80351,
+     "look": "Stand before the castle and look up at the roof and windows above the entrance, freshly repaired in recent years.",
+     "fact": {
+      "text": "S platností od 1. července 2024 je poběžovický zámek chráněn jako národní kulturní památka.",
+      "lang": "cs",
+      "en": "With effect from 1 July 2024, Poběžovice Castle is protected as a national cultural monument.",
+      "source": {
+       "url": "https://cs.wikipedia.org/wiki/Pob%C4%9B%C5%BEovice_(z%C3%A1mek)",
+       "publisher": "Wikipedie, otevřená encyklopedie (CC BY-SA 4.0)"
+      }
+     },
+     "about": null,
+     "game": {
+      "type": "notebook",
+      "prompt": "Think back to Zámecký buk: How tall does the crown of the Zámecký buk reach?",
+      "options": [
+       "13 m",
+       "23 m",
+       "33 m"
+      ],
+      "answer": "23 m",
+      "from": 0
+     },
+     "photo": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Pob%C4%9B%C5%BEovice_z%C3%A1mek_kv%C4%9Bten_2024_%2813%29.jpg/330px-Pob%C4%9B%C5%BEovice_z%C3%A1mek_kv%C4%9Bten_2024_%2813%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Pob%C4%9B%C5%BEovice_z%C3%A1mek_kv%C4%9Bten_2024_(13).jpg",
+      "author": "Lubor Ferenc",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+     }
+    }
+   ]
   }
  ]
 }

@@ -30,7 +30,7 @@ interesting, playful, educational"; no spirit avatars, no physical caches).
 ## Plzeň region batch (12 Dec 2026)
 
 Owner ask (11 Dec 2026): many more quests in Plzeň and within 50 km, half written by NEAR AI and half by
-Claude so the quality can be compared. 124 walks with about 500 stops (about 190 of them in Plzeň itself):
+Claude so the quality can be compared. 133 walks with 534 stops (155 of them in Plzeň itself), in two request batches:
 
 - **Research, the same for both authors:** places from Wikidata within 50 km of Plzeň that have a Czech
   Wikipedia article, minus places already in the game (local stories, earlier walks); the article text
