@@ -1,0 +1,6 @@
+{
+  "id": "h15-testlayer-plzen-walks-retry",
+  "deployTarget": "testlayer",
+  "installKeys": [],
+  "note": "Test Layer at the same release again (h14 stopped on a full disk): Plzeň region walks, both batches."
+}
