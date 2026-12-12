@@ -59,6 +59,10 @@ village or town centre (its Wikipedia article is the first stop), pass one or tw
 the castle; they are built in batches ordered by distance from Plzeň (`cz-castles-<n>` NEAR AI requests),
 with the same brief, validation and author split as the Plzeň batch.
 
+State 12 Dec 2026 ~03:00 UTC: all 1,707 castle walks are planned in 11 batches (`cz-castles-1..11`). The
+Claude half (854 walks) is in the pack; with Plzeň that is 1,129 new walks / 4,354 stops (3,863 with a
+photo). The NEAR AI half (853 walks) is written on the server after deploy and merged in a later release.
+
 ## In the game
 
 - `server/walks.mjs` `materializeWalks`: when a player loads a cell (street world: its own cell; city
