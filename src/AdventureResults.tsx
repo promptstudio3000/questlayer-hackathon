@@ -20,7 +20,7 @@ import {
 import type { useAdventureResults } from "./useAdventureResults";
 import type { Item, Player, Quest } from "./types";
 import { LocalStory } from "./LocalStory";
-import { WalkNotebook } from "./WalkBrief";
+import { WalkNotebook, WalkPostcards } from "./WalkBrief";
 import "./adventure-results.css";
 import { tr } from "./i18n";
 
@@ -226,6 +226,7 @@ export function AdventureResultDialog({
               <>
                 <div className="reward-moment">
                   {item ? <div className="reward-moment-art"><AuraArt color={item.color} slot={item.slot} name={item.name} /></div>
+                    : quest?.walk?.notebook.some(n => n.photo) ? <WalkPostcards walk={quest.walk} />
                     : <div className="reward-moment-art"><GameObjectArt kind="discovery" state="completed" size={112} /></div>}
                   <h3>{item?.name || (quest?.story || quest?.walk ? quest.title : result.title)}</h3>
                   {item && <p className="reward-edition">

@@ -48,17 +48,18 @@ export function QuestBrief({ quest: q, zone, position, now, tier, arena, fix, on
     : here && !gpsReady ? tr("Needs a fresh, accurate GPS fix.")
     : here && asks && !choice ? tr("Choose an answer to continue.") : "";
   return <section className="quest-detail quest-brief" role="region" aria-label={title} tabIndex={-1} id={"quest-" + q.id}>
-    {(routeProgress || status) && <p className={`quest-brief-status${routeProgress ? " quest-brief-progress" : ""}`}>{routeProgress ? <strong>{q.visitedStops ? tr("Any order") : tr("Next stop")} · {tr("Stop {0} of {1}", {0: targetNumber, 1: steps})}</strong> : status}</p>}
+    {((routeProgress && !q.walk) || status) && <p className={`quest-brief-status${routeProgress ? " quest-brief-progress" : ""}`}>{routeProgress ? <strong>{q.visitedStops ? tr("Any order") : tr("Next stop")} · {tr("Stop {0} of {1}", {0: targetNumber, 1: steps})}</strong> : status}</p>}
     <h2 className="sr-only" ref={heading} tabIndex={-1}>{title}</h2>
-    <p className="quest-brief-description activity-objective">{q.story || q.walk ? q.description : questDisplayObjective(q.activity?.objective || q.description)}</p>
-    {q.kind === "route" && <ol className="activity-step-diagram" aria-label={q.visitedStops ? tr("Any order") : tr("Activity overview")}>
+    <p className={`quest-brief-description activity-objective${q.walk ? " walk-teaser" : ""}`}>{q.story || q.walk ? q.description : questDisplayObjective(q.activity?.objective || q.description)}</p>
+    {q.walk && <WalkBrief walk={q.walk} here={!q.completed && open && online && here} choice={choice} disabled={busy} onChoose={onChoose} />}
+    {q.kind === "route" && !q.walk && <ol className="activity-step-diagram" aria-label={q.visitedStops ? tr("Any order") : tr("Activity overview")}>
       {Array.from({ length: steps }, (_, i) => <li key={i} data-done={(q.visitedStops ? q.visitedStops.includes(i) : i < (q.checkpoint || 0)) || undefined}>
         <span>{activityKind(q) === "return" && i === steps - 1 ? 1 : i + 1}</span>
         {activityKind(q) === "return" && i === steps - 1 && <small>{tr("Return")}</small>}
       </li>)}
     </ol>}
     {zone.operatorPause && <p role="status">{zone.operatorPause.reason}</p>}
-    <div className="quest-brief-rewards" aria-label={tr("Rewards")}>
+    <div className={`quest-brief-rewards${q.walk ? " walk-rewards" : ""}`} aria-label={tr("Rewards")}>
       <span><Sparkle aria-hidden="true" />{q.xp} XP</span>
       {q.walk && q.walk.asked > 0 && !q.completed && <span>{tr("+{0} XP for each right answer", { 0: q.walk.answerXp })}</span>}
       {q.kind === "chest" && <span><GameObjectArt kind="chest" size={24} />{q.completed ? tr("Completed") : q.itemAvailable === true ? tr("Aura chest") : q.itemAvailable === false ? tr("XP only") : tr("Aura not confirmed yet")}</span>}
@@ -66,7 +67,6 @@ export function QuestBrief({ quest: q, zone, position, now, tier, arena, fix, on
       {q.nearPrize?.available && <span title={tr("First confirmed completion: {0} NEAR, converted to QGOLD at settlement.", {0:q.nearPrize.amountNear})}>{tr("QGOLD for the first finisher")}</span>}
       {q.activity?.safety.instruction && !q.completed && open && <span title={q.activity.safety.instruction}><ShieldCheck aria-hidden="true" />{tr("Public paths only")}</span>}
     </div>
-    {q.walk && <WalkBrief walk={q.walk} here={!q.completed && open && online && here} choice={choice} disabled={busy} onChoose={onChoose} />}
     {!q.completed && open && here && q.clue && <LandmarkClue clue={q.clue} choice={choice} disabled={busy} onChoose={onChoose} />}
     {!!q.completed && q.clue?.result && <LandmarkClue clue={q.clue} choice={q.clue.result.choice} disabled onChoose={() => {}} />}
     {!!q.completed && q.story?.reveal && <LocalStory story={q.story} />}

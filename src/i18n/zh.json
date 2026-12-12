@@ -3407,6 +3407,8 @@
   "Notebook": "笔记本",
   "Right!": "答对了！",
   "Right: {0}": "答对：{0}",
-  "{0} km · {1} stops": "{0} 公里 · {1} 站",
-  "{0} of {1} answers right": "答对 {0}/{1} 题"
+  "{0} of {1} answers right": "答对 {0}/{1} 题",
+  "Finale": "终点",
+  "Look for": "留意",
+  "Ends at {0}": "终点：{0}"
 }

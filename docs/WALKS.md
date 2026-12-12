@@ -75,6 +75,11 @@ with the same brief, validation and author split as the Plzeň batch.
   (local story photo), the on-site clue and the question once the player is there, and a
   **notebook** of the stops reached: the English text, the original on tap, the source, and how
   each answer went. The reward dialog shows the notebook and "N of M answers right".
+- Look (12 Dec 2026, `src/WalkBrief.tsx`, `src/walk.css`): a trail of dots for the route, the stop ahead as a
+  photo card (name and "Stop N of M" over the photo, credit in a pill on it), a "Look for" callout, A/B/C answer
+  tiles, the notebook as a timeline with each stop's photo and credit, and the walk's photos as postcards in the
+  reward moment. `walkView` sends each notebook stop's photo; `/api/story-photo` asks Commons for the 500 px
+  thumbnail first and falls back to the stored 330 px one.
 
 ## Rewards
 

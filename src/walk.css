@@ -1,30 +1,100 @@
-/* Themed walk in the quest detail (src/WalkBrief.tsx, server/walks.mjs). */
+/* Themed walk in the quest detail and the reward moment (src/WalkBrief.tsx, server/walks.mjs).
+   A walking guide: trail of dots, the stop ahead as a photo card, answer tiles, a notebook timeline. */
 .walk-brief { display: grid; gap: 12px; text-align: start; }
-.walk-meta { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 4px 6px; margin: 0; font-size: var(--text-meta); color: var(--ink-secondary); }
-.walk-meta svg, .walk-brief h3 svg, .walk-look svg, .walk-answer svg, .walk-notebook h3 svg { width: 18px; height: 18px; flex: none; }
-.walk-stop { display: grid; gap: 8px; padding: 12px; border-radius: var(--radius-item); background: var(--surface-soft); }
-.walk-brief h3 { display: flex; align-items: center; gap: 6px; margin: 0; font-size: var(--text-title); }
-.walk-stop h3 svg { color: var(--action); }
-.walk-look { display: flex; gap: 6px; margin: 0; font-size: var(--text-body); }
-.walk-look svg { margin-top: 3px; color: var(--action); }
-.walk-game { display: grid; gap: 6px; margin: 0; padding: 0; border: 0; }
-.walk-game legend { margin-bottom: 6px; font-weight: 700; }
-.walk-brief .walk-game .clue-option { color: var(--ink); font-size: var(--text-body); display: flex; align-items: center; gap: 10px; min-height: 48px; padding: 8px 12px; border: 1px solid var(--control-border); border-radius: var(--radius-control); background: var(--surface-raised); cursor: pointer; }
-.walk-brief .walk-game .clue-option:has(input:checked) { border-color: var(--action); box-shadow: inset 0 0 0 1px var(--action); }
-.walk-brief .walk-game .clue-option input[type="radio"] { flex: none; width: 18px; height: 18px; min-height: 0; margin: 0; padding: 0; accent-color: var(--action); }
+.game-dialog-map .quest-brief > p.walk-teaser { margin: 0; font-size: var(--text-body); line-height: 1.45; text-align: start; color: var(--ink); }
+
+/* Trail: one dot per stop, joined by a dashed path. */
+.walk-trail { display: flex; align-items: center; margin: 0; padding: 0; list-style: none; }
+.walk-trail li { display: flex; flex: 1; align-items: center; }
+.walk-trail li:last-child { flex: none; }
+.walk-trail li::after { content: ""; flex: 1; height: 0; margin: 0 4px; border-top: 3px dotted var(--decorative-border); }
+.walk-trail li:last-child::after { display: none; }
+.walk-trail li[data-state="done"]::after { border-top-style: solid; border-color: var(--success); }
+.walk-trail span { display: grid; place-items: center; width: 30px; height: 30px; flex: none; border: 2px solid var(--decorative-border); border-radius: 50%; background: var(--surface-raised); color: var(--ink-secondary); font-size: var(--text-meta); font-weight: 700; }
+.walk-trail svg { width: 16px; height: 16px; }
+.walk-trail [data-state="done"] span { border-color: var(--success); background: var(--success); color: #fff; }
+.walk-trail [data-state="done"][data-wrong] span { border-color: var(--success); background: var(--success-surface); color: var(--success); }
+.walk-trail [data-state="here"] span { width: 36px; height: 36px; border-color: var(--action); background: var(--action); color: var(--on-action); box-shadow: 0 0 0 5px color-mix(in srgb, var(--action) 20%, transparent); }
+.walk-meta { margin: -4px 0 0; font-size: var(--text-meta); color: var(--ink-secondary); }
+
+/* The stop ahead: photo card with the stop's name over it. */
+.walk-stop { display: grid; gap: 12px; }
+.walk-hero { position: relative; overflow: hidden; min-height: 132px; border-radius: 16px; background: linear-gradient(140deg, var(--action), #2a0b5c); color: #fff; }
+.walk-hero .local-story-photo { display: block; }
+.walk-hero .local-story-photo img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; max-height: 260px; object-fit: cover; border-radius: 0; }
+.walk-hero .photo-credit { position: absolute; top: 8px; inset-inline-end: 8px; max-width: 70%; padding: 2px 8px; border-radius: 999px; background: rgb(26 3 53 / 0.55); color: #fff; font-size: 10px; line-height: 1.5; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.walk-hero .photo-credit a { color: inherit; }
+.walk-hero-emblem { display: grid; place-items: center; height: 132px; opacity: 0.35; }
+.walk-hero-emblem svg { width: 72px; height: 72px; }
+.walk-hero-caption { position: absolute; inset: auto 0 0; display: grid; gap: 6px; justify-items: start; padding: 40px 14px 12px; background: linear-gradient(transparent, rgb(26 3 53 / 0.85)); }
+.walk-hero-chip { display: inline-flex; align-items: center; gap: 4px; padding: 2px 10px; border-radius: 999px; background: var(--coin); color: var(--on-coin); font-size: var(--text-note); font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; }
+.walk-hero-chip svg { width: 14px; height: 14px; }
+.walk-brief .walk-hero h3 { display: flex; align-items: center; gap: 6px; margin: 0; color: #fff; font-size: var(--text-title); line-height: 1.25; text-shadow: 0 1px 2px rgb(0 0 0 / 0.4); }
+.walk-hero h3 svg { width: 20px; height: 20px; flex: none; color: var(--coin); }
+
+/* What to look for on the spot. */
+.walk-look { display: flex; gap: 10px; margin: 0; padding: 10px 12px; border-inline-start: 4px solid var(--discovery); border-radius: var(--radius-control); background: var(--surface-soft); font-size: var(--text-body); line-height: 1.45; color: var(--ink); }
+.walk-look svg { width: 22px; height: 22px; flex: none; margin-top: 1px; color: var(--action); }
+.walk-brief .walk-look span { color: var(--ink); }
+.walk-look strong { display: block; font-size: var(--text-note); text-transform: uppercase; letter-spacing: 0.05em; color: var(--action); }
+
+/* The stop's question: big answer tiles. */
+.walk-game { display: grid; gap: 8px; margin: 0; padding: 0; border: 0; min-width: 0; }
+.walk-game legend { margin-bottom: 8px; padding: 0; font-size: var(--text-body); font-weight: 700; line-height: 1.35; }
+.walk-option { position: relative; display: flex; align-items: center; gap: 12px; min-height: 52px; padding: 8px 12px; border: 2px solid var(--decorative-border); border-radius: var(--radius-item); background: var(--surface-raised); color: var(--ink); font-size: var(--text-body); cursor: pointer; transition: border-color var(--motion-feedback) var(--ease-out), background var(--motion-feedback) var(--ease-out); }
+.walk-option input { position: absolute; opacity: 0; pointer-events: none; }
+.walk-option b { display: grid; place-items: center; width: 30px; height: 30px; flex: none; border-radius: 8px; background: var(--surface-soft); color: var(--action); font-size: var(--text-meta); }
+.walk-option:hover { border-color: var(--control-border); }
+.walk-option:has(input:focus-visible) { outline: 3px solid var(--focus); outline-offset: 2px; }
+.walk-option:has(input:checked) { border-color: var(--action); background: color-mix(in srgb, var(--action) 8%, var(--surface-raised)); }
+.walk-option:has(input:checked) b { background: var(--action); color: var(--on-action); }
+.walk-game:disabled .walk-option { cursor: default; opacity: 0.7; }
+.walk-locked { display: flex; align-items: center; gap: 8px; margin: 0; padding: 10px 12px; border: 2px dashed var(--decorative-border); border-radius: var(--radius-item); font-size: var(--text-meta); color: var(--ink-secondary); }
+.walk-locked svg { width: 20px; height: 20px; flex: none; color: var(--action); }
 .walk-brief .fine-print, .walk-notebook .fine-print { margin: 0; font-size: var(--text-note); color: var(--ink-secondary); }
-section.walk-notebook { display: grid; gap: 8px; text-align: start; }
+.game-dialog-map .quest-brief .walk-rewards { padding: 8px 12px; gap: 4px 12px; }
+.quest-brief .walk-rewards > span { font-size: var(--text-meta); }
+.quest-brief .walk-rewards svg { width: 18px; height: 18px; }
+
+/* Notebook: a timeline of the stops reached, newest first. */
+section.walk-notebook { display: grid; gap: 10px; padding: 12px; border-radius: 16px; background: color-mix(in srgb, var(--coin) 18%, var(--surface-raised)); text-align: start; }
 section.walk-notebook h3, .adventure-results-dialog .reward-moment .walk-notebook h3 { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 0; font-size: var(--text-body); }
-section.walk-notebook h3 svg { width: 18px; height: 18px; flex: none; }
-.walk-score { margin-inline-start: auto; font-size: var(--text-meta); font-weight: 400; color: var(--ink-secondary); }
-.walk-notebook ol { display: grid; gap: 10px; margin: 0; padding: 0; list-style: none; }
-.walk-notebook li { display: grid; gap: 4px; padding: 10px 12px; border: 1px solid var(--decorative-border); border-radius: var(--radius-item); }
-.walk-answer { display: inline-flex; align-items: center; gap: 4px; justify-self: start; padding: 2px 8px; border-radius: 999px; font-size: var(--text-note); background: var(--error-surface); color: var(--error); }
+section.walk-notebook h3 svg { width: 20px; height: 20px; flex: none; color: var(--action); }
+.walk-score { margin-inline-start: auto; padding: 2px 10px; border-radius: 999px; background: var(--success-surface); font-size: var(--text-meta); font-weight: 700; color: var(--success); }
+.walk-notebook ol { display: grid; margin: 0; padding: 0; list-style: none; }
+.walk-notebook li { position: relative; display: grid; grid-template-columns: 26px 1fr; gap: 10px; padding-bottom: 14px; }
+.walk-notebook li:last-child { padding-bottom: 0; }
+.walk-notebook li::before { content: ""; position: absolute; top: 28px; bottom: 2px; inset-inline-start: 12px; border-inline-start: 2px dotted var(--decorative-border); }
+.walk-notebook li:last-child::before { display: none; }
+.walk-entry-dot { display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: var(--surface-soft); color: var(--action); font-size: var(--text-note); font-weight: 700; }
+.walk-entry-dot svg { width: 14px; height: 14px; }
+.walk-notebook li[data-right="true"] .walk-entry-dot { background: var(--success); color: #fff; }
+.walk-notebook li[data-right="false"] .walk-entry-dot { background: var(--error-surface); color: var(--error); }
+.walk-entry { display: grid; gap: 6px; min-width: 0; padding: 10px 12px; border-radius: var(--radius-item); background: var(--surface-raised); box-shadow: 0 1px 0 var(--decorative-border); }
+.walk-entry-head { display: flex; align-items: center; gap: 10px; }
+.walk-entry-head img { width: 44px; height: 44px; flex: none; border-radius: 8px; object-fit: cover; }
+.walk-entry-head strong { font-size: var(--text-body); line-height: 1.3; }
+.walk-answer { justify-self: start; padding: 2px 8px; border-radius: 999px; font-size: var(--text-note); background: var(--error-surface); color: var(--error); }
 .walk-answer.right { background: var(--success-surface); color: var(--success); }
-.walk-brief .walk-look, .walk-notebook .walk-fact p { color: var(--ink); }
+.walk-notebook .walk-fact p { color: var(--ink); }
 .walk-fact p, .walk-fact blockquote { margin: 0; font-size: var(--text-body); line-height: 1.45; }
-.walk-fact details { margin-top: 4px; font-size: var(--text-meta); color: var(--ink-secondary); }
+.walk-fact details { margin-top: 2px; font-size: var(--text-meta); color: var(--ink-secondary); }
 .walk-fact summary { min-height: 32px; display: flex; align-items: center; cursor: pointer; }
-.walk-fact details blockquote { margin-bottom: 4px; font-size: var(--text-meta); color: var(--ink-secondary); }
-.walk-fact a, .walk-source { color: var(--ink-secondary); font-size: var(--text-note); }
+.walk-fact details blockquote { margin-bottom: 4px; padding-inline-start: 10px; border-inline-start: 2px solid var(--decorative-border); font-size: var(--text-meta); font-style: italic; color: var(--ink-secondary); }
+.walk-fact a, .walk-source, .walk-entry .photo-credit, .walk-entry .photo-credit a { color: var(--ink-secondary); font-size: var(--text-note); }
 .walk-source { margin: 4px 0 0; }
+
+/* Reward moment: the walk's photos as tilted postcards. */
+.walk-postcards { position: relative; height: 150px; margin: 4px auto 8px; width: min(100%, 260px); }
+.walk-postcards img { position: absolute; top: 10px; left: 50%; width: 150px; height: 112px; object-fit: cover; border: 5px solid #fff; border-radius: 6px; box-shadow: 0 6px 16px rgb(26 3 53 / 0.25); transform: translateX(-50%) rotate(var(--tilt, 0deg)); }
+.walk-postcards[data-count="2"] img:nth-child(1) { --tilt: -7deg; margin-left: -34px; }
+.walk-postcards[data-count="2"] img:nth-child(2) { --tilt: 6deg; margin-left: 34px; }
+.walk-postcards[data-count="3"] img:nth-child(1) { --tilt: -10deg; margin-left: -56px; }
+.walk-postcards[data-count="3"] img:nth-child(2) { --tilt: 8deg; margin-left: 56px; }
+.walk-postcards[data-count="3"] img:nth-child(3) { --tilt: -1deg; top: 22px; }
+@media (prefers-reduced-motion: no-preference) {
+  .walk-postcards img { animation: walk-postcard 420ms var(--ease-out) both; }
+  .walk-postcards img:nth-child(2) { animation-delay: 80ms; }
+  .walk-postcards img:nth-child(3) { animation-delay: 160ms; }
+}
+@keyframes walk-postcard { from { opacity: 0; transform: translateX(-50%) translateY(16px) rotate(0deg); } }

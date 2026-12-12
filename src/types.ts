@@ -469,6 +469,8 @@ export type WalkView = {
     index: number;
     name: string;
     category: string;
+    /** The stop's Commons photo (same credit rules as the stop ahead); older servers send none. */
+    photo?: { url: string; author: string; license: string; licenseUrl: string | null; page: string | null } | null;
     fact: WalkFact | null;
     about: WalkFact | null;
     question?: { prompt: string; answer: string; choice: string | null; correct: boolean };
