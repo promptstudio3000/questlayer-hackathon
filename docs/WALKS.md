@@ -51,6 +51,14 @@ Claude so the quality can be compared. 133 walks with 534 stops (155 of them in 
 - Stop questions here are written quizzes (`type` quiz) instead of the builder's rule games; the finale is
   the same notebook question.
 
+## Castles and chateaux across Czechia (from 12 Dec 2026)
+
+Owner ask (12 Dec 2026): keep going outward from Plzeň over the whole country, first every castle,
+chateau and castle ruin, then one quest per municipality. Castle walks (ids `walk-cz-*`) start in the
+village or town centre (its Wikipedia article is the first stop), pass one or two nearby places and end at
+the castle; they are built in batches ordered by distance from Plzeň (`cz-castles-<n>` NEAR AI requests),
+with the same brief, validation and author split as the Plzeň batch.
+
 ## In the game
 
 - `server/walks.mjs` `materializeWalks`: when a player loads a cell (street world: its own cell; city
