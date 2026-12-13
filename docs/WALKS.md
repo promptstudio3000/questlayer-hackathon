@@ -70,7 +70,7 @@ One walk per Czech municipality that has at least two other notable places withi
 then 2-3 nearby places; the walk is written to help the player get to know the place. 2,372 walks planned in
 15 batches (`KIND=obec mkbatch.py`, NEAR AI requests `cz-obce-1..15`); the Claude half (1,159) is in the pack.
 About 2,850 municipalities have fewer than two nearby places and get no walk yet. Pack state 13 Dec: 2,288 new
-walks / 8,574 stops (7,528 with a photo).
+walks / 8,574 stops (7,528 with a photo). Live on the Test Layer 13 Dec (7b1f769c); World retried the same day.
 
 ## In the game
 
