@@ -3407,6 +3407,8 @@
   "Notebook": "ノート",
   "Right!": "正解！",
   "Right: {0}": "正解：{0}",
-  "{0} km · {1} stops": "{0} km · {1} か所",
-  "{0} of {1} answers right": "{1} 問中 {0} 問正解"
+  "{0} of {1} answers right": "{1} 問中 {0} 問正解",
+  "Finale": "フィナーレ",
+  "Look for": "探してみよう",
+  "Ends at {0}": "ゴール: {0}"
 }

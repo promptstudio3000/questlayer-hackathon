@@ -252,6 +252,7 @@ export function walkView(db, q, walk, player) {
         index,
         name: s.name,
         category: s.category,
+        photo: photoOf(s.id),
         fact: s.fact || null,
         about: s.about || null,
         ...(s.game ? { question: { prompt: s.game.prompt, answer: s.game.answer, choice: a?.choice ?? null, correct: !!a?.correct } } : {}),

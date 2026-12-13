@@ -178,3 +178,20 @@ test("photo credits name the author, not a reuse request", async () => {
   assert.equal(creditName("Original uploader was Manka at cs.wikipedia"), "Manka");
   assert.equal(creditName("I would appreciate being notified if you use my work outside Wikimedia."), "Wikimedia Commons contributor");
 });
+
+test("a 330 px story photo is fetched at 500 px first, the stored size when that fails", async () => {
+  const photo = { thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Y.jpg/330px-Y.jpg", page: null, author: "Jana", license: "CC0", licenseUrl: null };
+  setLocalStoryPacks([{ country: "CZ", lang: "cs", stories: [{ ...STORY, id: "osm:n77", photo }, { ...STORY, id: "osm:n78", photo }] }]);
+  try {
+    const asked = [];
+    const ok = async (url) => { asked.push(url); return new Response(new Uint8Array([1]), { headers: { "content-type": "image/jpeg" } }); };
+    assert.ok(await localStoryPhoto("osm:n77", { fetcher: ok }));
+    assert.deepEqual(asked, [photo.thumb.replace("/330px-", "/500px-")]);
+    asked.length = 0;
+    const only330 = async (url) => { asked.push(url); return url.includes("/500px-") ? new Response("no", { status: 429 }) : ok(url); };
+    assert.ok(await localStoryPhoto("osm:n78", { fetcher: only330 }));
+    assert.equal(asked.at(-1), photo.thumb);
+  } finally {
+    setLocalStoryPacks(null);
+  }
+});

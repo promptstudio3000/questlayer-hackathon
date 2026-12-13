@@ -142,6 +142,17 @@ const photoCache = new Map();
  * last 400), so the player's device only talks to our server.
  * Returns { type, body } or null.
  */
+async function fetchPhoto(fetcher, url) {
+  const res = await fetcher(url, {
+    headers: { "User-Agent": "QuestLayer/1.0 (https://questlayer.promptstudio3000.com; place photos)" },
+    signal: AbortSignal.timeout(8000),
+  });
+  const type = res.headers.get("content-type") || "";
+  if (!res.ok || !/^image\/(jpeg|png|webp)$/.test(type)) return null;
+  const body = Buffer.from(await res.arrayBuffer());
+  return body.length > 400_000 ? null : { type, body };
+}
+
 export async function localStoryPhoto(id, { fetcher = fetch, fallback = () => null } = {}) {
   // fallback: a walk stop's own photo (server/walks.mjs walkStopPhoto) for places that are not stories.
   const photo = localStory(id)?.photo || fallback(id);
@@ -152,15 +163,11 @@ export async function localStoryPhoto(id, { fetcher = fetch, fallback = () => nu
     photoCache.set(id, hit);
     return hit;
   }
-  const res = await fetcher(photo.thumb, {
-    headers: { "User-Agent": "QuestLayer/1.0 (https://questlayer.promptstudio3000.com; place photos)" },
-    signal: AbortSignal.timeout(8000),
-  });
-  const type = res.headers.get("content-type") || "";
-  if (!res.ok || !/^image\/(jpeg|png|webp)$/.test(type)) return null;
-  const body = Buffer.from(await res.arrayBuffer());
-  if (body.length > 400_000) return null;
-  const hit = { type, body };
+  // The quest detail shows the photo full width: ask Commons for the 500 px step
+  // of the same thumbnail first, then the stored size.
+  const sharper = photo.thumb.replace(/\/330px-/, "/500px-");
+  const hit = (sharper !== photo.thumb && (await fetchPhoto(fetcher, sharper).catch(() => null))) || (await fetchPhoto(fetcher, photo.thumb));
+  if (!hit) return null;
   photoCache.set(id, hit);
   if (photoCache.size > 400) photoCache.delete(photoCache.keys().next().value);
   return hit;

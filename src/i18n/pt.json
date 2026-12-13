@@ -3407,6 +3407,8 @@
   "Notebook": "Caderno",
   "Right!": "Certo!",
   "Right: {0}": "Certo: {0}",
-  "{0} km · {1} stops": "{0} km · {1} paragens",
-  "{0} of {1} answers right": "{0} de {1} respostas certas"
+  "{0} of {1} answers right": "{0} de {1} respostas certas",
+  "Finale": "Final",
+  "Look for": "Procura",
+  "Ends at {0}": "Termina em {0}"
 }

@@ -28,7 +28,12 @@ export function LocalStoryPhoto({ story }: { story: NonNullable<Quest["story"]> 
   if (!story.photo || broken) return null;
   return <span className="local-story-photo">
       <img src={story.photo.url} alt={story.place} loading="lazy" decoding="async" onError={() => setBroken(true)} />
-      <small>{story.photo.page ? <a href={story.photo.page} target="_blank" rel="noopener noreferrer">{tr("Photo: {0}", { 0: story.photo.author })}</a> : tr("Photo: {0}", { 0: story.photo.author })}{" · "}
-        {story.photo.licenseUrl ? <a href={story.photo.licenseUrl} target="_blank" rel="noopener noreferrer">{story.photo.license}</a> : story.photo.license}{", Wikimedia Commons"}</small>
+      <PhotoCredit photo={story.photo} />
     </span>;
+}
+
+/** Author and licence of a Commons photo, as its licence asks. */
+export function PhotoCredit({ photo }: { photo: NonNullable<NonNullable<Quest["story"]>["photo"]> }) {
+  return <small className="photo-credit">{photo.page ? <a href={photo.page} target="_blank" rel="noopener noreferrer">{tr("Photo: {0}", { 0: photo.author })}</a> : tr("Photo: {0}", { 0: photo.author })}{" · "}
+    {photo.licenseUrl ? <a href={photo.licenseUrl} target="_blank" rel="noopener noreferrer">{photo.license}</a> : photo.license}{", Wikimedia Commons"}</small>;
 }

@@ -3407,6 +3407,8 @@
   "Notebook": "Notizbuch",
   "Right!": "Richtig!",
   "Right: {0}": "Richtig: {0}",
-  "{0} km · {1} stops": "{0} km · {1} Halte",
-  "{0} of {1} answers right": "{0} von {1} Antworten richtig"
+  "{0} of {1} answers right": "{0} von {1} Antworten richtig",
+  "Finale": "Finale",
+  "Look for": "Achte auf",
+  "Ends at {0}": "Endet bei {0}"
 }

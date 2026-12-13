@@ -3407,6 +3407,8 @@
   "Notebook": "Carnet",
   "Right!": "Bonne réponse !",
   "Right: {0}": "Juste : {0}",
-  "{0} km · {1} stops": "{0} km · {1} arrêts",
-  "{0} of {1} answers right": "{0} bonnes réponses sur {1}"
+  "{0} of {1} answers right": "{0} bonnes réponses sur {1}",
+  "Finale": "Finale",
+  "Look for": "Cherche",
+  "Ends at {0}": "Se termine à {0}"
 }

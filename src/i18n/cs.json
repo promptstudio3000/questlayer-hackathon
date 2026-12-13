@@ -3407,6 +3407,8 @@
   "Notebook": "Zápisník",
   "Right!": "Správně!",
   "Right: {0}": "Správně: {0}",
-  "{0} km · {1} stops": "{0} km · zastávek: {1}",
-  "{0} of {1} answers right": "Správně {0} z {1} odpovědí"
+  "{0} of {1} answers right": "Správně {0} z {1} odpovědí",
+  "Finale": "Cíl",
+  "Look for": "Hledej",
+  "Ends at {0}": "Končí u: {0}"
 }
