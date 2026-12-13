@@ -63,6 +63,15 @@ State 12 Dec 2026 ~03:00 UTC: all 1,707 castle walks are planned in 11 batches (
 Claude half (854 walks) is in the pack; with Plzeň that is 1,129 new walks / 4,354 stops (3,863 with a
 photo). The NEAR AI half (853 walks) is written on the server after deploy and merged in a later release.
 
+## Municipality walks (from 13 Dec 2026)
+
+One walk per Czech municipality that has at least two other notable places within 2 km
+(`scripts/quests/walks500/obcewalks.py`): the first stop is the municipality itself (its Wikipedia article),
+then 2-3 nearby places; the walk is written to help the player get to know the place. 2,372 walks planned in
+15 batches (`KIND=obec mkbatch.py`, NEAR AI requests `cz-obce-1..15`); the Claude half (1,159) is in the pack.
+About 2,850 municipalities have fewer than two nearby places and get no walk yet. Pack state 13 Dec: 2,288 new
+walks / 8,574 stops (7,528 with a photo).
+
 ## In the game
 
 - `server/walks.mjs` `materializeWalks`: when a player loads a cell (street world: its own cell; city
