@@ -3410,5 +3410,10 @@
   "{0} of {1} answers right": "Správně {0} z {1} odpovědí",
   "Finale": "Cíl",
   "Look for": "Hledej",
-  "Ends at {0}": "Končí u: {0}"
+  "Ends at {0}": "Končí u: {0}",
+  "Walks": "Vycházky",
+  "Stories": "Příběhy",
+  "Filter map": "Filtr mapy",
+  "Filter map ({0} hidden)": "Filtr mapy (skryto: {0})",
+  "Looking for quests here…": "Hledám tady questy…"
 }

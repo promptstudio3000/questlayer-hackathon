@@ -116,8 +116,8 @@ export type GameMapProps = {
   onZone: (z: Zone) => void;
   follow: boolean;
   onPan: () => void;
-  /** Map centre after a player pan or zoom ends (not after follow moves). */
-  onMoveEnd?: (center: Point, zoom: number) => void;
+  /** Map centre after a player pan or zoom ends (not after follow moves), with the visible box [west, south, east, north]. */
+  onMoveEnd?: (center: Point, zoom: number, bounds: [number, number, number, number]) => void;
   /** A tapped area label of the coins overlay: the map flies there and this
    *  loads that area's quests without walking (same as Search this area). */
   onPickArea?: (center: Point) => void;
@@ -519,8 +519,9 @@ export function GameMap(props: GameMapProps) {
       clearTimeout(settle);
       settle = setTimeout(() => {
         if (map.current !== m) return;
-        const c = m.getCenter();
-        latest.current.onMoveEnd?.({ lat: c.lat, lng: c.lng }, m.getZoom());
+        const c = m.getCenter(),
+          b = m.getBounds();
+        latest.current.onMoveEnd?.({ lat: c.lat, lng: c.lng }, m.getZoom(), [b.getWest(), b.getSouth(), b.getEast(), b.getNorth()]);
       }, 700);
     };
     m.on("dragend", ended);

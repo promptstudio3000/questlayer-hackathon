@@ -1,0 +1,55 @@
+/* Map filter (src/MapFilter.tsx): a round button stacked above Actions, with
+   a small list of place kinds that opens upwards. */
+.map-filter {
+  position: fixed; z-index: 26; right: calc(var(--hud-gap, 12px) + 4px);
+  bottom: calc(var(--hud-gap, 12px) + 68px + env(safe-area-inset-bottom));
+}
+.map-filter-toggle {
+  position: relative; display: grid; place-items: center; width: 48px; height: 48px; padding: 0;
+  border: 0; border-radius: 50%; background: var(--surface-raised); color: var(--action);
+  box-shadow: 0 2px 12px #1a033526; cursor: pointer;
+}
+.map-filter.open .map-filter-toggle { background: var(--action); color: var(--on-action); }
+.map-filter-toggle:focus-visible, .map-filter-option:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+.map-filter-badge {
+  position: absolute; top: -2px; right: -2px; display: grid; place-items: center; min-width: 20px; height: 20px;
+  padding: 0 5px; border-radius: 10px; background: var(--discovery); color: var(--on-discovery);
+  font-size: 11px; font-weight: 700; box-shadow: 0 0 0 2px var(--surface-raised);
+}
+.map-filter-panel {
+  position: absolute; right: 0; bottom: 58px; width: 224px; padding: 10px; border-radius: 16px;
+  background: var(--surface-raised); box-shadow: 0 6px 24px #1a033533;
+  animation: map-action-in 0.16s ease-out both;
+}
+.map-filter-title { margin: 2px 6px 6px; font-size: var(--text-note); font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: var(--ink-secondary); }
+.map-filter-panel ul { display: grid; gap: 4px; margin: 0; padding: 0; list-style: none; }
+.map-filter-option {
+  display: flex; align-items: center; gap: 10px; width: 100%; min-height: 48px; padding: 0 10px;
+  border: 0; border-radius: 12px; background: none; color: var(--ink-secondary); font: inherit; text-align: start; cursor: pointer;
+}
+.map-filter-option[aria-pressed="true"] { background: var(--surface-soft); color: var(--ink); }
+.map-filter-option > svg { flex: none; color: var(--action); }
+.map-filter-option > span:first-of-type { flex: 1; font-size: var(--text-body); font-weight: 600; }
+.map-filter-option small { font-size: var(--text-meta); color: var(--ink-secondary); }
+.map-filter-check {
+  display: grid; place-items: center; width: 22px; height: 22px; flex: none; border: 2px solid var(--control-border); border-radius: 6px;
+}
+.map-filter-option[aria-pressed="true"] .map-filter-check { border-color: var(--action); background: var(--action); color: var(--on-action); }
+.map-filter-all { display: block; margin: 6px auto 0; min-height: 40px; }
+.app-shell.sheet-open .map-filter, .app-shell.map-full .map-filter { visibility: hidden; pointer-events: none; }
+@media (max-width: 600px) {
+  .app-shell[data-screen] .map-filter { bottom: calc(var(--hud-tabbar) + var(--hud-gap) + var(--hud-card, 0px) + 68px + env(safe-area-inset-bottom)); transition: bottom 0.15s ease-out; }
+  /* The map attribution moves up above the filter button. */
+  body:has(.app-shell[data-screen] .map-filter) .maplibregl-ctrl-bottom-right {
+    bottom: calc(var(--hud-tabbar) + var(--hud-gap) + var(--hud-card, 0px) + 124px + env(safe-area-inset-bottom)) !important;
+  }
+}
+@media (min-width: 901px) and (min-height: 501px) {
+  .map-filter { right: calc(var(--hud-gap, 12px) + 12px); bottom: calc(var(--hud-gap, 12px) + 84px + env(safe-area-inset-bottom)); }
+}
+@media (prefers-reduced-motion: reduce) { .map-filter-panel { animation: none; } .app-shell[data-screen] .map-filter { transition: none; } }
+/* "Looking for quests here…" while the map searches what it shows (src/map-explore.ts). */
+.map-search-here.map-searching { margin: 0; cursor: default; color: var(--ink-secondary); border-color: var(--decorative-border); box-shadow: 0 2px 8px #1a033526; font-weight: 600; pointer-events: none; }
+.map-searching svg { color: var(--action); animation: map-searching-spin 0.9s linear infinite; }
+@keyframes map-searching-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .map-searching svg { animation: none; } }

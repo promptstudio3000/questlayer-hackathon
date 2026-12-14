@@ -3410,5 +3410,10 @@
   "{0} of {1} answers right": "Верных ответов: {0} из {1}",
   "Finale": "Финал",
   "Look for": "Найди",
-  "Ends at {0}": "Финиш: {0}"
+  "Ends at {0}": "Финиш: {0}",
+  "Walks": "Прогулки",
+  "Stories": "Истории",
+  "Filter map": "Фильтр карты",
+  "Filter map ({0} hidden)": "Фильтр карты (скрыто: {0})",
+  "Looking for quests here…": "Ищем квесты здесь…"
 }

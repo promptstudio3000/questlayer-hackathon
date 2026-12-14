@@ -70,6 +70,9 @@ export const DEMO_WALK_MPS = 5;
 // The demo arena is exempt from the GPS travel cap (about 15 km/h).
 export const DEMO_RUN_MPS = 14;
 export const DEMO_BACK_FACTOR = 0.6;
+// The Test Layer is for trying the game, not for a workout: its explorer walks
+// and runs five times faster (owner, 14 Dec 2026). Turning stays the same.
+export const TEST_LAYER_PACE = 5;
 export const DEMO_TURN_DPS = 150;
 // Facing the camera at the starting map bearing (-14°), so the face shows.
 export const DEMO_START_HEADING = 166;
@@ -114,6 +117,8 @@ export type DemoInput = {
   turn?: number;
   /** Joystick: -1 (back) to 1 (forward), added to the arrow keys' walk. */
   walk?: number;
+  /** Speed multiplier (TEST_LAYER_PACE on the Test Layer); 1 when absent. */
+  pace?: number;
 };
 /** One movement tick: turn first, then walk along the new facing. */
 export function demoTick(
@@ -131,7 +136,7 @@ export function demoTick(
         (stickWalk < 0 ? stickWalk * DEMO_BACK_FACTOR : stickWalk),
     ),
     next = normalizeHeading(heading + turn * DEMO_TURN_DPS * seconds),
-    meters = walk * (input.run ? DEMO_RUN_MPS : DEMO_WALK_MPS) * seconds;
+    meters = walk * (input.run ? DEMO_RUN_MPS : DEMO_WALK_MPS) * (input.pace ?? 1) * seconds;
   return {
     heading: next,
     position: meters ? stepFrom(from, next, meters) : from,

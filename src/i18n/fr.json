@@ -3410,5 +3410,10 @@
   "{0} of {1} answers right": "{0} bonnes réponses sur {1}",
   "Finale": "Finale",
   "Look for": "Cherche",
-  "Ends at {0}": "Se termine à {0}"
+  "Ends at {0}": "Se termine à {0}",
+  "Walks": "Balades",
+  "Stories": "Histoires",
+  "Filter map": "Filtrer la carte",
+  "Filter map ({0} hidden)": "Filtrer la carte ({0} masqués)",
+  "Looking for quests here…": "Recherche de quêtes ici…"
 }

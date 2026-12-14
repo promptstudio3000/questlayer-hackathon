@@ -261,7 +261,7 @@ export const CHAPTERS: Chapter[] = [
       {
         list: [
           "**GPS play:** no tap-to-walk anywhere. The character and the follow camera use your moving course; stationary jitter, stale or inaccurate fixes and big jumps never invent a turn. Manual panning pauses follow; My location or walking on restores it.",
-          "**City demo:** a collapsible joystick (drag the knob: up walks the way you face, sideways turns, down steps back at 0.6× speed); arrows and WASD work too. A Run toggle, on by default, moves at 14 m/s; walking is 5 m/s. The demo is exempt from the GPS travel cap (about 15 km/h).",
+          "**City demo:** a collapsible joystick (drag the knob: up walks the way you face, sideways turns, down steps back at 0.6× speed); arrows and WASD work too. A Run toggle, on by default, moves at 14 m/s; walking is 5 m/s. On the Test Layer both are five times faster (70 and 25 m/s) so a tester can cross the city, and coins nearby are checked every 0.2 s instead of 0.6 s. The demo is exempt from the GPS travel cap (about 15 km/h).",
           "**Start where you are:** after sign-in the game asks for location and opens the world around you: POI quests and backed coins of your street cell anywhere on Earth (funded cell zones in Czechia). The Plzeň city demo is the fallback when location is refused or unavailable, or when you pick Demo in Settings → Map; that choice is remembered until you pick Use GPS again. A refused start-up request keeps the demo without a warning.",
           "Opening a dialog releases held movement; closing it never resumes an old key press.",
           "Quest buttons only turn the explorer toward the target; within 3 m the demo snaps onto it so thin path zones count.",
@@ -286,7 +286,8 @@ export const CHAPTERS: Chapter[] = [
         list: [
           "Street finds are bonus objects next to paths. Lurker monsters hide next to them (60 m reveal).",
           "A newcomer anywhere in Czechia gets a coach: nearest find, first coin, first chest, an Aura to try on, then the nearest quest with a pin and a numbered route.",
-          "Search this area plans the cell you panned to, and tapping an area's coin label on the zoomed-out map (for example 10 coins · 5,000 G) flies there and loads that area's quests without walking; walking 650 m from searched spots searches automatically.",
+          "**Quests load as the map moves:** when a pan or zoom settles at zoom 12.5 or closer, the map searches what it shows by itself, the spot in the middle first and then up to three more about 1.2 km apart (within 2.6 km of the middle), one every 2.5 s, quietly with a small \"Looking for quests here…\" note; a newer view cancels the rest. Further out, tapping an area's coin label (for example 10 coins · 5,000 G) flies there and loads its quests. Search this area stays as the fallback when a search failed, and walking 650 m from searched spots searches automatically (every 6 s at most on the Test Layer, 20 s elsewhere).",
+          "**Map filter:** the round filter button above Actions shows or hides four kinds of quest places with their counts: Walks, Stories (places with a local story), Places (other quest places) and Zones (the big city zones). The choice is kept on the device; hidden places still count, and the place that is open, guided to or recommended always stays on the map.",
         ],
       },
       { h: "Reward ledgers and other explorers" },

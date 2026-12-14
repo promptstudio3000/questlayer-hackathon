@@ -3410,5 +3410,10 @@
   "{0} of {1} answers right": "{0} de {1} respostas certas",
   "Finale": "Final",
   "Look for": "Procura",
-  "Ends at {0}": "Termina em {0}"
+  "Ends at {0}": "Termina em {0}",
+  "Walks": "Passeios",
+  "Stories": "Histórias",
+  "Filter map": "Filtrar mapa",
+  "Filter map ({0} hidden)": "Filtrar mapa ({0} ocultos)",
+  "Looking for quests here…": "A procurar missões aqui…"
 }

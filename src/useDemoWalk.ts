@@ -1,7 +1,9 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import type { Point } from "./types";
+import { TEST_LAYER } from "./play-here";
 import {
   DEMO_START_HEADING,
+  TEST_LAYER_PACE,
   DEMO_TICK_MS,
   demoTick,
   type DemoInput,
@@ -157,6 +159,7 @@ export function useDemoWalk({
         right: keys.has("right"),
         run: running,
         ...(vector ? { turn: vector.x, walk: vector.y } : {}),
+        ...(TEST_LAYER ? { pace: TEST_LAYER_PACE } : {}),
       };
       const step = demoTick({ lat: 0, lng: 0 }, from, input, seconds);
       if (step.heading !== from) {

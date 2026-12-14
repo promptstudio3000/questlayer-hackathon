@@ -3410,5 +3410,10 @@
   "{0} of {1} answers right": "{0} من {1} إجابات صحيحة",
   "Finale": "الختام",
   "Look for": "ابحث عن",
-  "Ends at {0}": "تنتهي عند {0}"
+  "Ends at {0}": "تنتهي عند {0}",
+  "Walks": "جولات",
+  "Stories": "حكايات",
+  "Filter map": "تصفية الخريطة",
+  "Filter map ({0} hidden)": "تصفية الخريطة ({0} مخفية)",
+  "Looking for quests here…": "نبحث عن مهام هنا…"
 }

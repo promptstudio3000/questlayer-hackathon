@@ -3410,5 +3410,10 @@
   "{0} of {1} answers right": "答对 {0}/{1} 题",
   "Finale": "终点",
   "Look for": "留意",
-  "Ends at {0}": "终点：{0}"
+  "Ends at {0}": "终点：{0}",
+  "Walks": "漫步",
+  "Stories": "故事",
+  "Filter map": "筛选地图",
+  "Filter map ({0} hidden)": "筛选地图（已隐藏 {0}）",
+  "Looking for quests here…": "正在这里寻找任务…"
 }

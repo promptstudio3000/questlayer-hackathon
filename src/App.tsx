@@ -8,6 +8,9 @@ import { nearbyAction, type NearbyActor } from "./nearby-action";
 import type { Coin } from "./types";
 import { WorldSwitcher, type GameLayerConfig } from "./WorldSwitcher";
 import { StakeTierChip } from "./StakeTierChip";
+import { MapFilter } from "./MapFilter";
+import { AUTO_SEARCH_MAX, AUTO_SEARCH_SPACING_M, AUTO_SEARCH_ZOOM, autoSearchSpots } from "./map-explore";
+import { filterMapWorld, loadHiddenKinds, mapKindCounts, saveHiddenKinds, type MapKind } from "./map-filter";
 import type { TourTarget } from "./TourHelper";
 import type { SettingsMap } from "./SettingsScreen";
 import { questDisplayTitle } from "./quest-copy";
@@ -232,6 +235,7 @@ import {
   WifiSlash,
   Flame,
   MagnifyingGlass,
+  CircleNotch,
   ArrowsOut,
   ArrowsIn,
   SlidersHorizontal,
@@ -510,6 +514,12 @@ export default function App() {
   const [inventoryStart, setInventoryStart] = useState<InventoryTab>("all");
   const [wearableMoment, setWearableMoment] = useState<{scope: string; id: number; name: string; detail: string; chain?: ChainRef | null} | null>(null);
   const [startedQuestKey, setStartedQuestKey] = useState("");
+  // Kinds of quest places the player hid on the map (src/map-filter.ts).
+  const [hiddenKinds, setHiddenKinds] = useState<ReadonlySet<MapKind>>(loadHiddenKinds);
+  const changeHiddenKinds = (next: Set<MapKind>) => {
+    saveHiddenKinds(next);
+    setHiddenKinds(next);
+  };
   const [catalogView, setCatalogView] = useState<{ scope: string; zoneId: string | null; questId: string | null } | null>(null);
   const [rewardNote, setRewardNote] = useState("");
   const [rewardIntent, setRewardIntent] = useState<"reward" | "share">("reward");
@@ -1522,6 +1532,8 @@ export default function App() {
     location: Point,
     asArena: boolean,
     explore?: Point,
+    /** Map-driven search (src/App.tsx "Quests load as the map moves"): no busy state, no toast. */
+    quiet = false,
   ) {
     if (asArena !== arenaIntent.current) return;
     collectionRun.current?.abort();
@@ -1530,7 +1542,7 @@ export default function App() {
       JSON.stringify([ownerContext(), asArena, "replace"]),
     );
     worldLoading.current = true;
-    setBusy("world");
+    if (!quiet) setBusy("world");
     try {
       const w = await api<World>("/world", {
         location,
@@ -1551,7 +1563,7 @@ export default function App() {
           spots.points = [];
         }
         spots.points.push(explore || location);
-        if (explore) {
+        if (explore && !quiet) {
           const before = latest.current.world;
           const added =
             before?.id === w.id
@@ -1567,7 +1579,7 @@ export default function App() {
         setWorld(w);
       }
     } catch (e) {
-      if (worldReads.current.isCurrent(token, worldContext("replace")))
+      if (!quiet && worldReads.current.isCurrent(token, worldContext("replace")))
         notify(
           e instanceof Error
             ? e.message
@@ -1736,10 +1748,49 @@ export default function App() {
   useEffect(() => {
     if (!player || !world?.cityId || nativePlay || busy === "world") return;
     if (searchedNear(position, SEARCH_SPACING_M)) return;
-    if (Date.now() - exploreAt.current < 20_000) return;
+    // The Test Layer explorer runs five times faster: search new ground sooner.
+    if (Date.now() - exploreAt.current < (TEST_LAYER ? 6_000 : 20_000)) return;
     exploreAt.current = Date.now();
-    void loadWorld(arena ? demoHome() : position, arena, position);
+    void loadWorld(arena ? demoHome() : position, arena, position, true);
   }, [player?.id, world?.id, position, nativePlay]);
+  // Quests load as the map moves (src/map-explore.ts): once a pan or zoom
+  // settles, the spots the map shows are searched one after another, nearest
+  // to the middle first, quietly; a newer view cancels the rest.
+  const [mapView, setMapView] = useState<{ center: Point; zoom: number; bounds: [number, number, number, number] } | null>(null);
+  const [autoSearching, setAutoSearching] = useState(false);
+  const autoRun = useRef(0);
+  useEffect(() => {
+    const run = ++autoRun.current;
+    const view = mapView;
+    if (!view || !player || !world?.cityId || nativePlay || globe || tab !== "explore" || view.zoom < AUTO_SEARCH_ZOOM) {
+      setAutoSearching(false);
+      return;
+    }
+    const worldId = world.id;
+    const spots = autoSearchSpots(view.center, view.bounds)
+      .filter((p) => !searchedNear(p, AUTO_SEARCH_SPACING_M))
+      .slice(0, AUTO_SEARCH_MAX);
+    if (!spots.length) {
+      setAutoSearching(false);
+      return;
+    }
+    setAutoSearching(true);
+    void (async () => {
+      try {
+        for (const spot of spots) {
+          // At most one area every 2.5 s (the server allows 30 a minute).
+          const wait = exploreAt.current + 2500 - Date.now();
+          if (wait > 0) await new Promise((done) => setTimeout(done, wait));
+          if (autoRun.current !== run || latest.current.world?.id !== worldId) return;
+          if (searchedNear(spot, AUTO_SEARCH_SPACING_M)) continue;
+          exploreAt.current = Date.now();
+          await loadWorld(arena ? demoHome() : latest.current.position, arena, spot, true);
+        }
+      } finally {
+        if (autoRun.current === run) setAutoSearching(false);
+      }
+    })();
+  }, [mapView, world?.id, tab, globe, nativePlay]);
   const searchHere =
     !!player &&
     !!world?.cityId &&
@@ -1748,6 +1799,7 @@ export default function App() {
     tab === "explore" &&
     !!mapCenter &&
     busy !== "world" &&
+    !autoSearching &&
     !searchedNear(mapCenter, SEARCH_SPACING_M)
       ? mapCenter
       : null;
@@ -1877,7 +1929,9 @@ export default function App() {
         clearTimeout(timeout);
         if (collectionRun.current === request) collectionRun.current = null;
       }
-    }, 600);
+      // The Test Layer explorer runs five times faster (src/map-motion.ts):
+      // look for coins more often so none is skipped between two checks.
+    }, TEST_LAYER ? 200 : 600);
     return () => clearInterval(collect);
   }, [player?.id]);
   useEffect(() => {
@@ -3966,6 +4020,19 @@ export default function App() {
       ? coachChest.zone.id
       : poiNext?.zone.id || null
     : recommendedZone?.id || null;
+  // The map filter never hides the place that is open, guided or recommended.
+  const startedPrefix = player && world ? `${player.id}:${world.id}:` : null;
+  const startedQuestId = startedPrefix && startedQuestKey.startsWith(startedPrefix) ? startedQuestKey.slice(startedPrefix.length) : null;
+  const mapKeepKey = [
+    selected?.id,
+    nextZoneId,
+    ...[startedQuestId, demoTarget?.questId].map((id) => id && world?.quests.find((q) => q.id === id)?.zone_id),
+  ].filter(Boolean).join("|");
+  const mapWorld = useMemo(
+    () => (nativePlay ? displayWorld : filterMapWorld(displayWorld, hiddenKinds, new Set(mapKeepKey.split("|")))),
+    [displayWorld, hiddenKinds, mapKeepKey, nativePlay],
+  );
+  const mapCounts = useMemo(() => mapKindCounts(nativePlay ? null : world), [world, nativePlay]);
   const zoneQuests = questsInZone(world?.quests || [], selected);
   const browsing = sheetExpanded && catalogView?.scope === `${player?.id}:${world?.id}` ? catalogView : null;
   const detailZone = browsing ? world?.zones.find(z => z.id === browsing.zoneId) || null : selected;
@@ -4321,7 +4388,7 @@ export default function App() {
                 : "route"
               : "discovery"
           }
-          world={displayWorld}
+          world={mapWorld}
           position={position}
           arena={arena && !nativePlay}
           globe={globe}
@@ -4358,7 +4425,10 @@ export default function App() {
           }
           follow={follow}
           onPan={() => { gpsResumeOnMovement.current = false; setFollow(false); }}
-          onMoveEnd={(center, zoom) => setMapCenter(zoom >= 13 ? center : null)}
+          onMoveEnd={(center, zoom, bounds) => {
+            setMapCenter(zoom >= 13 ? center : null);
+            setMapView({ center, zoom, bounds });
+          }}
           // Tapping an area label loads its quests from afar, like Search this
           // area: the server only adds quest places, the player stays put.
           onPickArea={
@@ -5510,6 +5580,12 @@ export default function App() {
       </button>}
       {player && (
         <>
+          {autoSearching && tab === "explore" && !globe && (
+            <p className="map-search-here map-searching" role="status">
+              <CircleNotch size={16} weight="bold" aria-hidden="true" />
+              {tr("Looking for quests here…")}
+            </p>
+          )}
           {searchHere && (
             <button
               className="map-search-here"
@@ -5614,6 +5690,19 @@ export default function App() {
               resolve={tourResolve}
               onGo={tourGo}
               onRunning={setTourRunning}
+            />
+          )}
+          {tab === "explore" && !globe && !nativePlay && world && (
+            <MapFilter
+              hidden={hiddenKinds}
+              counts={mapCounts}
+              onToggle={(kind) => {
+                const next = new Set(hiddenKinds);
+                if (next.has(kind)) next.delete(kind);
+                else next.add(kind);
+                changeHiddenKinds(next);
+              }}
+              onShowAll={() => changeHiddenKinds(new Set())}
             />
           )}
           {tab === "explore" && !globe && (
