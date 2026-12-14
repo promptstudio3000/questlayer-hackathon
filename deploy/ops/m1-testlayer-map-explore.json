@@ -1,0 +1,6 @@
+{
+  "id": "m1-testlayer-map-explore",
+  "deployTarget": "testlayer",
+  "installKeys": [],
+  "note": "Test Layer at the same release: quests load as the map moves, map filter, five times faster demo explorer."
+}
