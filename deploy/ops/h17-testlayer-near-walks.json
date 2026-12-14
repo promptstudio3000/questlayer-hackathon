@@ -1,0 +1,6 @@
+{
+  "id": "h17-testlayer-near-walks",
+  "deployTarget": "testlayer",
+  "installKeys": [],
+  "note": "Test Layer at the same release: castle and municipality walks now include the NEAR AI half (about 4,190 new walks in total)."
+}
