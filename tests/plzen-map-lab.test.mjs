@@ -77,15 +77,16 @@ test("wrong revision, wrong tile and truncated files never enter renderer", asyn
   await assert.rejects(decodeTile("2_2", read("2_2.bin").subarray(0, 256)));
 });
 test("moving across a seam keeps both districts and stays in the transfer budget", () => {
-  assert.deepEqual(tileKeys([0, 0]), ["2_2"]);
+  assert.deepEqual(tileKeys([0, 0], 155), ["2_2"]);
+  assert.ok(tileKeys([0, 0]).length > 4 && tileKeys([0, 0]).includes("2_2"));
   assert.deepEqual(tileKeys([-201, 0]), tileKeys([-199, 0]));
   const bounds = footprintMask(tileKeys([-200, 0])).coordinates[0];
   assert.ok(local(bounds[0])[0] < -585 && local(bounds[2])[0] > 190);
   for (let x = -999; x <= 999; x += 19)
     for (let y = -999; y <= 999; y += 19) {
       const keys = tileKeys([x, y]);
-      assert.ok(keys.length >= 1 && keys.length <= 4);
-      assert.ok(keys.reduce((n, k) => n + manifest.tiles[k].bytes, 0) < 2e6);
+      assert.ok(keys.length >= 1 && keys.length <= 16);
+      assert.ok(keys.reduce((n, k) => n + (manifest.tiles[k]?.bytes ?? 0), 0) < 2e6);
     }
 });
 test("day and night share vertices, light changes, and reduced detail saves triangles", async () => {
@@ -184,6 +185,10 @@ test("abort, missing tile, world change, re-entry and teardown preserve original
         new Promise((resolve, reject) =>
           callbacks.push({ k, signal, resolve, reject }),
         ),
+      undefined,
+      undefined,
+      // The pilot's single-cell reach keeps one request per rebuild here.
+      155,
     );
     lab.select("classic");
     assert.equal(callbacks.length, 0);
@@ -447,7 +452,7 @@ test("04 warm lighting and projected shadows are baked into the same local groun
   plane.material.map.dispose();
   plane.material.dispose();
 });
-test("region coverage is sparse and the map asks for at most four cells", () => {
+test("region coverage is sparse and the map asks for at most sixteen cells", () => {
   const keys = Object.keys(manifest.tiles);
   assert.deepEqual(JSON.parse(read("cells.json")), keys);
   let largest = 0,
@@ -459,7 +464,7 @@ test("region coverage is sparse and the map asks for at most four cells", () => 
       for (const z of [t + 1, (t + b) / 2, b - 1]) {
         const group = tileKeys([x, z]);
         assert.ok(
-          group.length >= 1 && group.length <= 4 && group.includes(key),
+          group.length >= 1 && group.length <= 16 && group.includes(key),
         );
         const bytes = group.reduce(
           (n, k) => n + (manifest.tiles[k]?.bytes ?? 0),

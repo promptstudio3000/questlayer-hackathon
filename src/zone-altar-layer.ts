@@ -18,6 +18,8 @@ type Input = {
   now: number;
   playerTier?: number;
   visible: boolean;
+  /** Aura curtains along zone edges (off since 19 Dec 2026). */
+  walls?: boolean;
   selectedQuestId?: string | null;
 };
 export type ZoneAltarLayer = { update(input: Input): void; destroy(): void };
@@ -206,7 +208,7 @@ export function attachZoneAltars(map: GameMap): ZoneAltarLayer {
         input.zones[0].lat,
       ]);
       units = origin.meterInMercatorCoordinateUnits();
-      for (const feature of zoneWallFeatures(
+      for (const feature of input.walls === false ? [] : zoneWallFeatures(
         input.zones,
         input.quests,
         input.now,

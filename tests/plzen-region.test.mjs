@@ -216,7 +216,7 @@ test("every OSM footprint has valid triangles, lighting and facade indices", nee
   );
   console.log({ buildings, triangles, maxBuildings });
 });
-test("four-cell cap and coalesced transfer budget include all mixed edges", () => {
+test("sixteen-cell cap and coalesced transfer budget include all mixed edges", () => {
   let largest = 0,
     maxRural = 0,
     shared = 0,
@@ -226,7 +226,7 @@ test("four-cell cap and coalesced transfer budget include all mixed edges", () =
     for (const x of [l + 1, (l + r) / 2, r - 1])
       for (const z of [t + 1, (t + b) / 2, b - 1]) {
         const keys = tileKeys([x, z]);
-        assert(keys.length <= 4 && keys.includes(k));
+        assert(keys.length <= 16 && keys.includes(k));
         const urls = new Map(keys.map(asset));
         const sum = [...urls.values()].reduce((a, b) => a + b, 0);
         if (keys.some((v) => region.tiles[v])) {
@@ -237,7 +237,7 @@ test("four-cell cap and coalesced transfer budget include all mixed edges", () =
         largest = Math.max(largest, sum);
       }
   }
-  assert(shared > 0 && mixed > 0 && largest < 1000000);
+  assert(shared > 0 && mixed > 0 && largest < 2000000);
   console.log({ largest, maxRural, shared, mixed });
 });
 test("adjacent requests share one transfer, reject corrupt and aborted packets", needsMapData, async () => {

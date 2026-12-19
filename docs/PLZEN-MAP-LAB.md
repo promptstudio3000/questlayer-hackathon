@@ -112,7 +112,9 @@ illustrative. No national terrain or surveyed national roof data is implied.
 * Only the optional map chunk imports the packed occupancy mask. One
   bit indexes each position in its bounding rectangle. The original view
   needs neither a list of regional URLs nor the national place catalogue.
-* A camera requires at most four cells, grouped into at most four packets.
+* A camera requires at most sixteen cells (every 400 m cell within 600 m of
+  the map centre, `TILE_REACH_M`, 19 Dec 2026; it was four within 155 m),
+  under 2 MB in the densest centre of Plzeň.
   Packets normally span six by six cells. Groups over 130 kB split into
   three by three cell packets. The current revision uses 13,820 regional packets totalling
   190,825,086 bytes. Store the complete
@@ -415,8 +417,8 @@ At this revision the 25 compressed assets contain 4,457 building records,
 268,866 mesh triangles before decorative geometry, 3,769 tree records and
 2,826 light positions. The compressed centre cell is 239,675 bytes. All
 25 together occupy 2,102,348 bytes. These are file sizes, not a network
-measurement. Up to four cells load for the current camera. Seven decoded
-cells are retained after a successful refresh. Each batch builds one mesh.
+measurement. Up to sixteen cells load for the current camera (600 m reach).
+Thirty-six decoded cells are retained after a successful refresh. Each batch builds one mesh.
 The game does not need the standalone study or its local software renderer.
 
 The cathedral, town hall and Great Synagogue use municipal object IDs ending

@@ -50,6 +50,7 @@ export function attachMapLab(
   read: TileReader,
   assembler?: Assembler,
   scenery?: import("./scenery.mjs").Scenery,
+  reach?: number,
 ): MapLab {
   const root = map.getContainer();
   const scene = new Scene(),
@@ -173,7 +174,7 @@ export function attachMapLab(
         look === "classic" ? "original" : failed ? "failed" : "outside",
       );
     try {
-      const needed = tileKeys(toMeters(map.getCenter().toArray()));
+      const needed = tileKeys(toMeters(map.getCenter().toArray()), reach);
       const detail = map.getZoom() >= 16.45;
       const origin = toMeters(map.getCenter().toArray());
       const focus: [number, number] = origin.map(
@@ -231,7 +232,7 @@ export function attachMapLab(
         release();
         keys = needed;
         for (const k of cache.keys())
-          if (cache.size > 7 && !keys.includes(k)) cache.delete(k);
+          if (cache.size > 36 && !keys.includes(k)) cache.delete(k);
         // Combine the translation on the CPU before WebGL rounds the matrix.
         sceneOrigin
           .copy(local)

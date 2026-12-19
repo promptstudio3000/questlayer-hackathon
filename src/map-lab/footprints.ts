@@ -46,13 +46,16 @@ export function tileBounds(key: string) {
   const [col, row] = key.split("_").map(Number);
   return [col * 400 - 1000, row * 400 - 1000, col * 400 - 600, row * 400 - 600];
 }
+// 3D blocks load this far around the middle of the map (Lubos 19 Dec 2026:
+// "only a few blocks" at 155 m; 600 m is up to 4 x 4 cells of 400 m).
+export const TILE_REACH_M = 600;
 // Sparse west and north edges have no empty stand-in cells. Visit only
-// the four possible neighbours, independent of the total archive size.
-export function tileKeys([x, z]: XY) {
+// the cells within reach, independent of the total archive size.
+export function tileKeys([x, z]: XY, reach = TILE_REACH_M) {
   const keys: string[] = [];
   if (!occupied(index(x), index(z))) return keys;
-  for (let i = index(x - 155); i <= index(x + 155); i++)
-    for (let j = index(z - 155); j <= index(z + 155); j++) {
+  for (let i = index(x - reach); i <= index(x + reach); i++)
+    for (let j = index(z - reach); j <= index(z + reach); j++) {
       const k = i + "_" + j;
       if (occupied(i, j)) keys.push(k);
     }

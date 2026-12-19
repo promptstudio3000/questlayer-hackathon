@@ -68,6 +68,10 @@ import type { MapLab } from "./map-lab/layer";
 import "./map-kit.css";
 import "./map-hud.css";
 import { questStopMarkers } from "./quest-route";
+// Lubos 19 Dec 2026: zone areas are not drawn on the map (no fill, edge,
+// glow or aura curtains); zones keep their pin, totem and the notice when
+// you walk in, and quests load around the explorer.
+const ZONE_OUTLINES = false;
 type PawnScene = ReturnType<
   typeof import("./character-3d-scene").createCharacterScene
 >;
@@ -990,7 +994,7 @@ export function GameMap(props: GameMapProps) {
       zoneQuests = props.world.quests;
     (m.getSource("zones") as GeoJSONSource)?.setData({
       type: "FeatureCollection",
-      features: props.world.zones.map((z) => ({
+      features: (ZONE_OUTLINES ? props.world.zones : []).map((z) => ({
         type: "Feature",
         properties: {
           color: zoneAuraColor(z.tier),
@@ -1017,7 +1021,7 @@ export function GameMap(props: GameMapProps) {
     const collection = (features: unknown[]) =>
       ({ type: "FeatureCollection", features }) as Parameters<GeoJSONSource["setData"]>[0];
     (m.getSource("zone-walls") as GeoJSONSource)?.setData(
-      collection(zoneWallFeatures(props.world.zones, zoneQuests, zoneNow)),
+      collection(ZONE_OUTLINES ? zoneWallFeatures(props.world.zones, zoneQuests, zoneNow) : []),
     );
     (m.getSource("zone-totems") as GeoJSONSource)?.setData(
       collection(zoneTotemFeatures(props.world.zones, zoneQuests, objectContext)),
@@ -1098,7 +1102,7 @@ export function GameMap(props: GameMapProps) {
     let gone = false;
     const sync = () => {
       const p = latest.current;
-      altars.current?.update({ zones: p.world?.zones || [], quests: p.world?.quests || [], now: p.now ?? Date.now(), playerTier: p.playerTier, visible: !p.globe, selectedQuestId: p.selectedQuestId });
+      altars.current?.update({ zones: p.world?.zones || [], quests: p.world?.quests || [], now: p.now ?? Date.now(), playerTier: p.playerTier, visible: !p.globe, walls: ZONE_OUTLINES, selectedQuestId: p.selectedQuestId });
     };
     import("./zone-altar-layer").then(({ attachZoneAltars }) => {
       if (gone) return;
@@ -1107,7 +1111,7 @@ export function GameMap(props: GameMapProps) {
     return () => { gone = true; altars.current?.destroy(); altars.current = null; };
   }, [ready]);
   useEffect(() => {
-    altars.current?.update({ zones: props.world?.zones || [], quests: props.world?.quests || [], now: objectContext.now, playerTier: props.playerTier, visible: !props.globe, selectedQuestId: props.selectedQuestId });
+    altars.current?.update({ zones: props.world?.zones || [], quests: props.world?.quests || [], now: objectContext.now, playerTier: props.playerTier, visible: !props.globe, walls: ZONE_OUTLINES, selectedQuestId: props.selectedQuestId });
   }, [ready, props.world, zoneArtKey, props.globe, props.playerTier, props.selectedQuestId]);
   // Countdown chips tick with the app clock; only their text changes.
   useEffect(() => {

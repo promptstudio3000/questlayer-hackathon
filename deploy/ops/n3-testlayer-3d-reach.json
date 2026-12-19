@@ -1,0 +1,6 @@
+{
+  "id": "n3-testlayer-3d-reach",
+  "deployTarget": "testlayer",
+  "installKeys": [],
+  "note": "Test Layer at the same release: 3D buildings load 600 m around the map centre, zone areas no longer drawn."
+}
