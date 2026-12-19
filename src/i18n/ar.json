@@ -586,7 +586,6 @@
   "Evidence draft kept for this wallet and task. Public consent must be confirmed again.": "حُفظت مسودة الدليل لهذه المحفظة وهذه المهمة. يجب تأكيد الموافقة العامة مجددًا.",
   "Evidence remains in this tab; browser storage is unavailable.": "يبقى الدليل في هذا التبويب؛ تخزين المتصفح غير متاح.",
   "Exit all your stake. It stops counting toward tiers immediately. Unlocking usually takes an estimated 1–7 days; the pool sets the release epoch.": "اسحب حصتك كاملة. تتوقف عن الاحتساب ضمن الفئات فورًا. يستغرق فك القفل عادةً نحو 1–7 أيام؛ والمجمع يحدد حقبة الإفراج.",
-  "Exit full map": "الخروج من الخريطة الكاملة",
   "Exit requested": "طُلب الخروج",
   "Exit requested: this stake no longer counts toward a tier.": "طُلب الخروج: هذه الحصة لم تعد تُحتسب ضمن أي فئة.",
   "Exit this position": "الخروج من هذا المركز",
@@ -662,7 +661,6 @@
   "Fueling isn't open on this server yet. You can keep exploring for free.": "التغذية غير متاحة على هذا الخادم بعد. يمكنك مواصلة الاستكشاف مجانًا.",
   "Fueling the prize pool": "يغذي مجمع الجوائز",
   "Full exit requested. This stake no longer counts toward native tiers.": "طُلب الخروج الكامل. هذه الحصة لم تعد تُحتسب ضمن الفئات الأصلية.",
-  "Full map": "الخريطة كاملة",
   "Fund sponsored task": "موّل مهمة برعاية",
   "Funded by sponsors": "بتمويل من الرعاة",
   "Funded by sponsors and realized yield": "بتمويل من الرعاة والعائد المحقَّق",
@@ -3415,5 +3413,7 @@
   "Stories": "حكايات",
   "Filter map": "تصفية الخريطة",
   "Filter map ({0} hidden)": "تصفية الخريطة ({0} مخفية)",
-  "Looking for quests here…": "نبحث عن مهام هنا…"
+  "Looking for quests here…": "نبحث عن مهام هنا…",
+  "Explore mode": "وضع الاستكشاف",
+  "Show navigation": "إظهار التنقل"
 }

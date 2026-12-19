@@ -331,7 +331,7 @@ function PhoneHud() {
           <b>Logo and today's board.</b> Three small goals a day; finishing all three pays +50 XP once.
         </li>
         <li>
-          <b>Avatar + QGOLD bubble</b> opens Profile. The gear opens Map settings: city demo or GPS, My location, Turn the map with me, Full map, City overview, Globe.
+          <b>Avatar + QGOLD bubble</b> opens Profile. The gear opens Map settings: city demo or GPS, My location, Turn the map with me, Explore mode, City overview, Globe.
         </li>
         <li>
           <b>Coins collect themselves</b> when you pass them. A confirmed coin flies to the QGOLD counter.

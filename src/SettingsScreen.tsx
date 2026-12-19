@@ -121,7 +121,7 @@ export function SettingsScreen({
         </div>
         <div className="settings-tiles">
           {tile(Crosshair, tr("My location"), map.onLocate, undefined, "map-recenter")}
-          {tile(ArrowsOut, tr("Full map"), map.onFull, undefined, "map-full-toggle")}
+          {tile(ArrowsOut, tr("Explore mode"), map.onFull, undefined, "map-full-toggle")}
           {tile(MapTrifold, tr("City overview"), map.onOverview, map.overview)}
           {tile(GlobeHemisphereWest, tr("Globe"), map.onGlobe, map.globe)}
         </div>

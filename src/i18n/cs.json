@@ -586,7 +586,6 @@
   "Evidence draft kept for this wallet and task. Public consent must be confirmed again.": "Koncept důkazu je uložený pro tuto peněženku a úkol. Veřejný souhlas je třeba potvrdit znovu.",
   "Evidence remains in this tab; browser storage is unavailable.": "Důkaz zůstává jen v této kartě; úložiště prohlížeče není k dispozici.",
   "Exit all your stake. It stops counting toward tiers immediately. Unlocking usually takes an estimated 1–7 days; the pool sets the release epoch.": "Vyber celý vklad. Okamžitě se přestane počítat do stupňů. Odemčení obvykle trvá odhadem 1–7 dní; epochu uvolnění určuje pool.",
-  "Exit full map": "Ukončit celou mapu",
   "Exit requested": "Výstup požádán",
   "Exit requested: this stake no longer counts toward a tier.": "Výstup požádán: tento vklad se už nepočítá do stupně.",
   "Exit this position": "Opustit tuto pozici",
@@ -662,7 +661,6 @@
   "Fueling isn't open on this server yet. You can keep exploring for free.": "Přikládání paliva na tomto serveru zatím není otevřené. Objevovat můžeš dál zdarma.",
   "Fueling the prize pool": "Pohání fond výher",
   "Full exit requested. This stake no longer counts toward native tiers.": "Požádáno o úplný výstup. Tento vklad se už nepočítá do stupňů.",
-  "Full map": "Celá mapa",
   "Fund sponsored task": "Financovat sponzorovaný úkol",
   "Funded by sponsors": "Financováno sponzory",
   "Funded by sponsors and realized yield": "Financováno sponzory a skutečným výnosem",
@@ -3415,5 +3413,7 @@
   "Stories": "Příběhy",
   "Filter map": "Filtr mapy",
   "Filter map ({0} hidden)": "Filtr mapy (skryto: {0})",
-  "Looking for quests here…": "Hledám tady questy…"
+  "Looking for quests here…": "Hledám tady questy…",
+  "Explore mode": "Režim průzkumu",
+  "Show navigation": "Zobrazit navigaci"
 }

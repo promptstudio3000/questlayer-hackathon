@@ -586,7 +586,6 @@
   "Evidence draft kept for this wallet and task. Public consent must be confirmed again.": "Rascunho de prova salvo para esta carteira e tarefa. O consentimento público precisa ser confirmado de novo.",
   "Evidence remains in this tab; browser storage is unavailable.": "A prova continua nesta aba; o armazenamento do navegador está indisponível.",
   "Exit all your stake. It stops counting toward tiers immediately. Unlocking usually takes an estimated 1–7 days; the pool sets the release epoch.": "Saia de todo o seu stake. Ele deixa de contar para os tiers na hora. O desbloqueio costuma levar cerca de 1–7 dias; o pool define a época de liberação.",
-  "Exit full map": "Sair do mapa inteiro",
   "Exit requested": "Saída solicitada",
   "Exit requested: this stake no longer counts toward a tier.": "Saída solicitada: este stake não conta mais para nenhum tier.",
   "Exit this position": "Sair desta posição",
@@ -662,7 +661,6 @@
   "Fueling isn't open on this server yet. You can keep exploring for free.": "Abastecer ainda não está aberto neste servidor. Você pode continuar explorando de graça.",
   "Fueling the prize pool": "Abastecendo o pote de prêmios",
   "Full exit requested. This stake no longer counts toward native tiers.": "Saída total solicitada. Este stake não conta mais para os níveis nativos.",
-  "Full map": "Mapa inteiro",
   "Fund sponsored task": "Financiar tarefa patrocinada",
   "Funded by sponsors": "Financiado por patrocinadores",
   "Funded by sponsors and realized yield": "Financiado por patrocinadores e rendimento realizado",
@@ -3415,5 +3413,7 @@
   "Stories": "Histórias",
   "Filter map": "Filtrar mapa",
   "Filter map ({0} hidden)": "Filtrar mapa ({0} ocultos)",
-  "Looking for quests here…": "A procurar missões aqui…"
+  "Looking for quests here…": "A procurar missões aqui…",
+  "Explore mode": "Modo exploração",
+  "Show navigation": "Mostrar navegação"
 }

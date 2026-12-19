@@ -4627,7 +4627,7 @@ export default function App() {
         </div>
       </header>
       </>)}
-      {player && zonePresence && !selected && mapInteractive && !mapFullOn && <ZonePresence presence={zonePresence} arena={arena} onOpen={() => selectZone(zonePresence.zone)} />}
+      {player && zonePresence && !selected && mapInteractive && <ZonePresence presence={zonePresence} arena={arena} onOpen={() => selectZone(zonePresence.zone)} />}
       {player && tab !== "explore" && (
         // Desktop: Inventory, Community and Profile open as a card over the
         // map; a click beside the card closes it like the panel's close button.
@@ -5624,14 +5624,28 @@ export default function App() {
           {mapFullOn && (
             <button
               className="map-full-exit"
-              aria-label={tr("Exit full map")}
-              title={tr("Exit full map")}
+              aria-label={tr("Show navigation")}
+              title={tr("Show navigation")}
               onClick={() => {
                 setMapFull(false);
                 requestAnimationFrame(() => window.dispatchEvent(new Event("resize")));
               }}
             >
               <ArrowsIn size={22} weight="bold" />
+            </button>
+          )}
+          {/* Explore mode: only the map, the bottom menu and one button back. */}
+          {player && tab === "explore" && !globe && !sheetExpanded && !mapFullOn && (
+            <button
+              className="map-explore-mode"
+              aria-label={tr("Explore mode")}
+              title={tr("Explore mode")}
+              onClick={() => {
+                setMapFull(true);
+                requestAnimationFrame(() => window.dispatchEvent(new Event("resize")));
+              }}
+            >
+              <ArrowsOut size={20} weight="bold" />
             </button>
           )}
           {tab === "explore" && !globe && !communityGoal && creatorView.page === "edit" && (

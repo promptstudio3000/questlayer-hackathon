@@ -586,7 +586,6 @@
   "Evidence draft kept for this wallet and task. Public consent must be confirmed again.": "已为此钱包和任务保留证据草稿。公开同意需要重新确认。",
   "Evidence remains in this tab; browser storage is unavailable.": "证据保留在此标签页中；浏览器存储不可用。",
   "Exit all your stake. It stops counting toward tiers immediately. Unlocking usually takes an estimated 1–7 days; the pool sets the release epoch.": "退出你的全部质押。它将立即停止计入档位。解锁通常预计需要 1–7 天；释放周期由资金池决定。",
-  "Exit full map": "退出全屏地图",
   "Exit requested": "已申请退出",
   "Exit requested: this stake no longer counts toward a tier.": "已申请退出：这笔质押不再计入档位。",
   "Exit this position": "退出此仓位",
@@ -662,7 +661,6 @@
   "Fueling isn't open on this server yet. You can keep exploring for free.": "此服务器尚未开放注入燃料。你可以继续免费探索。",
   "Fueling the prize pool": "正在为奖池注入燃料",
   "Full exit requested. This stake no longer counts toward native tiers.": "已申请全部退出。此质押不再计入原生等阶。",
-  "Full map": "全屏地图",
   "Fund sponsored task": "资助赞助任务",
   "Funded by sponsors": "由赞助商出资",
   "Funded by sponsors and realized yield": "由赞助商和已实现收益出资",
@@ -3415,5 +3413,7 @@
   "Stories": "故事",
   "Filter map": "筛选地图",
   "Filter map ({0} hidden)": "筛选地图（已隐藏 {0}）",
-  "Looking for quests here…": "正在这里寻找任务…"
+  "Looking for quests here…": "正在这里寻找任务…",
+  "Explore mode": "探索模式",
+  "Show navigation": "显示导航"
 }

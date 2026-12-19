@@ -586,7 +586,6 @@
   "Evidence draft kept for this wallet and task. Public consent must be confirmed again.": "Черновик доказательства сохранён для этого кошелька и задания. Публичное согласие нужно подтвердить снова.",
   "Evidence remains in this tab; browser storage is unavailable.": "Доказательство остаётся в этой вкладке; хранилище браузера недоступно.",
   "Exit all your stake. It stops counting toward tiers immediately. Unlocking usually takes an estimated 1–7 days; the pool sets the release epoch.": "Вывести весь стейк. Он сразу перестаёт засчитываться в уровни. Разблокировка обычно занимает примерно 1–7 дней; эпоху выпуска задаёт пул.",
-  "Exit full map": "Выйти из полной карты",
   "Exit requested": "Выход запрошен",
   "Exit requested: this stake no longer counts toward a tier.": "Выход запрошен: этот стейк больше не засчитывается в уровень.",
   "Exit this position": "Выйти из этой позиции",
@@ -662,7 +661,6 @@
   "Fueling isn't open on this server yet. You can keep exploring for free.": "Пополнение на этом сервере ещё не открыто. Можешь продолжать исследовать бесплатно.",
   "Fueling the prize pool": "Пополнение призового фонда",
   "Full exit requested. This stake no longer counts toward native tiers.": "Запрошен полный выход. Этот стейк больше не засчитывается в нативные уровни.",
-  "Full map": "Вся карта",
   "Fund sponsored task": "Профинансировать спонсорское задание",
   "Funded by sponsors": "Финансируется спонсорами",
   "Funded by sponsors and realized yield": "Финансируется спонсорами и полученным доходом",
@@ -3415,5 +3413,7 @@
   "Stories": "Истории",
   "Filter map": "Фильтр карты",
   "Filter map ({0} hidden)": "Фильтр карты (скрыто: {0})",
-  "Looking for quests here…": "Ищем квесты здесь…"
+  "Looking for quests here…": "Ищем квесты здесь…",
+  "Explore mode": "Режим исследования",
+  "Show navigation": "Показать навигацию"
 }

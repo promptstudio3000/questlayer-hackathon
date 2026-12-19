@@ -1,0 +1,6 @@
+{
+  "id": "n1-testlayer-calm-top",
+  "deployTarget": "testlayer",
+  "installKeys": [],
+  "note": "Test Layer at the same release: calm phone top bar (zone notice and messages drop in from the top, chips keep their places) and Explore mode (only the map and the bottom menu)."
+}

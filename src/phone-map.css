@@ -71,7 +71,7 @@
 .zone-presence strong { font-size: 16px; color: var(--ink); overflow-wrap: anywhere; }
 .zone-presence small { font-size: 14px; color: var(--ink-secondary); line-height: 1.3; }
 .zone-presence-uncertain > button, .zone-presence-closed > button, .zone-presence-locked > button { border-color: var(--control-border); box-shadow: none; }
-.app-shell.map-full .zone-presence, .app-shell.sheet-open .zone-presence { display: none; }
+.app-shell.sheet-open .zone-presence { display: none; }
 @media (max-width: 600px) {
   .app-shell .nav-rail { left: 12px; right: 12px; bottom: calc(12px + env(safe-area-inset-bottom)); }
   .app-shell .nav-rail .rail-links { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; padding: 4px; border: 1px solid var(--control-border); border-radius: 16px; background: var(--surface); }
@@ -114,7 +114,6 @@
   outline-offset: 2px;
 }
 .app-shell.map-full .topbar,
-.app-shell.map-full .nav-rail,
 .app-shell.map-full .main-panel,
 .app-shell.map-full .map-sky-chip,
 body:has(.app-shell.map-full) .pwa-install {

@@ -586,7 +586,6 @@
   "Evidence draft kept for this wallet and task. Public consent must be confirmed again.": "इस वॉलेट और टास्क के लिए सबूत का ड्राफ़्ट रखा गया। पब्लिक सहमति फिर से पक्की करनी होगी।",
   "Evidence remains in this tab; browser storage is unavailable.": "सबूत इस टैब में बना है; ब्राउज़र स्टोरेज उपलब्ध नहीं है।",
   "Exit all your stake. It stops counting toward tiers immediately. Unlocking usually takes an estimated 1–7 days; the pool sets the release epoch.": "अपना पूरा स्टेक निकालो। यह तुरंत टियर में गिना जाना बंद हो जाता है। अनलॉक में आमतौर पर अनुमानित 1–7 दिन लगते हैं; रिलीज़ epoch पूल तय करता है।",
-  "Exit full map": "पूरे नक्शे से बाहर निकलें",
   "Exit requested": "निकासी की रिक्वेस्ट की",
   "Exit requested: this stake no longer counts toward a tier.": "निकासी की रिक्वेस्ट की: यह स्टेक अब किसी टियर में नहीं गिना जाता।",
   "Exit this position": "इस पोज़िशन से निकलो",
@@ -662,7 +661,6 @@
   "Fueling isn't open on this server yet. You can keep exploring for free.": "इस सर्वर पर ईंधन डालना अभी खुला नहीं है। तुम मुफ़्त में खोज जारी रख सकते हो।",
   "Fueling the prize pool": "इनाम पूल को ईंधन",
   "Full exit requested. This stake no longer counts toward native tiers.": "पूरी निकासी की रिक्वेस्ट की। यह स्टेक अब नेटिव टियर में नहीं गिना जाता।",
-  "Full map": "पूरा नक्शा",
   "Fund sponsored task": "स्पॉन्सर्ड टास्क को फ़ंड करो",
   "Funded by sponsors": "स्पॉन्सर की फ़ंडिंग",
   "Funded by sponsors and realized yield": "स्पॉन्सर और मिली यील्ड से फ़ंडिंग",
@@ -3415,5 +3413,7 @@
   "Stories": "कहानियाँ",
   "Filter map": "नक्शा फ़िल्टर करें",
   "Filter map ({0} hidden)": "नक्शा फ़िल्टर करें ({0} छिपे)",
-  "Looking for quests here…": "यहाँ क्वेस्ट खोज रहे हैं…"
+  "Looking for quests here…": "यहाँ क्वेस्ट खोज रहे हैं…",
+  "Explore mode": "खोज मोड",
+  "Show navigation": "नेविगेशन दिखाएँ"
 }

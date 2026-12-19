@@ -586,7 +586,6 @@
   "Evidence draft kept for this wallet and task. Public consent must be confirmed again.": "このウォレットとタスクの証拠の下書きを保持しました。公開の同意は再度確認が必要です。",
   "Evidence remains in this tab; browser storage is unavailable.": "証拠はこのタブに残っています。ブラウザのストレージは使えません。",
   "Exit all your stake. It stops counting toward tiers immediately. Unlocking usually takes an estimated 1–7 days; the pool sets the release epoch.": "ステークをすべて引き出します。直ちにティアへのカウントが止まります。ロック解除には通常1〜7日ほどかかり、解放エポックはプールが決めます。",
-  "Exit full map": "マップ全画面を終了",
   "Exit requested": "引き出しをリクエスト済み",
   "Exit requested: this stake no longer counts toward a tier.": "引き出しをリクエスト済み：このステークはティアにカウントされなくなりました。",
   "Exit this position": "このポジションから出る",
@@ -662,7 +661,6 @@
   "Fueling isn't open on this server yet. You can keep exploring for free.": "このサーバーではまだ燃料の追加ができません。無料で探索を続けられます。",
   "Fueling the prize pool": "賞金プールに燃料を追加中",
   "Full exit requested. This stake no longer counts toward native tiers.": "全額引き出しをリクエストしました。このステークはネイティブティアの対象外になります。",
-  "Full map": "マップ全画面",
   "Fund sponsored task": "スポンサータスクに資金を出す",
   "Funded by sponsors": "スポンサー提供",
   "Funded by sponsors and realized yield": "スポンサーと確定済み利回りで運営",
@@ -3415,5 +3413,7 @@
   "Stories": "物語",
   "Filter map": "マップを絞り込む",
   "Filter map ({0} hidden)": "マップを絞り込む（{0} 件非表示）",
-  "Looking for quests here…": "このあたりのクエストを探しています…"
+  "Looking for quests here…": "このあたりのクエストを探しています…",
+  "Explore mode": "探索モード",
+  "Show navigation": "ナビを表示"
 }
