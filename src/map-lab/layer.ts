@@ -200,7 +200,7 @@ export function attachMapLab(
         const task = (controller = new AbortController());
         const timer = window.setTimeout(() => {
           if (task === controller) fail();
-        }, 12000);
+        }, 20000);
         Promise.all(missing.map((k) => read(k, task.signal)))
           .then((parts) => {
             if (task.signal.aborted || task !== controller || destroyed) return;
