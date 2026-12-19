@@ -1,0 +1,6 @@
+{
+  "id": "n4-testlayer-3d-timeout",
+  "deployTarget": "testlayer",
+  "installKeys": [],
+  "note": "Test Layer at the same release: 20 s for a 3D block load."
+}
