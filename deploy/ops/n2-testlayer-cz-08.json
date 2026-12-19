@@ -1,0 +1,6 @@
+{
+  "id": "n2-testlayer-cz-08",
+  "deployTarget": "testlayer",
+  "installKeys": [],
+  "note": "Test Layer at the same release: Czech 08.1 map layer with shared tile data."
+}

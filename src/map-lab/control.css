@@ -1,0 +1,66 @@
+.ql-lab-lines {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  width: 100%;
+  pointer-events: none;
+  fill: none;
+  stroke: #513084bd;
+  stroke-width: 2;
+  stroke-dasharray: 4 3;
+}
+.game-map:not([data-map-lab="arcade"]) .ql-lab-lines {
+  display: none;
+}
+.game-map[data-map-lab="arcade"]
+  .actor-marker:not(:hover, :focus-visible)
+  .actor-label {
+  opacity: 0;
+}
+.game-map[data-map-lab="arcade"]
+  .zone-totem-marker:not(:has([data-next="true"], [aria-pressed="true"])):not(
+    :hover,
+    :focus-within
+  )
+  .zone-countdown {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.ql-site-labels {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+.ql-site-labels span,
+.ql-site-labels i {
+  position: absolute;
+  pointer-events: none;
+}
+.ql-site-labels span {
+  box-sizing: border-box;
+  height: 25px;
+  padding: 0 6px;
+  text-align: center;
+  border-radius: 6px;
+  border: 1.5px solid #2b193d;
+  background: #fff8e6;
+  color: #221832;
+  box-shadow: 0 2px #321846;
+  font: 700 12px/22px system-ui;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.ql-site-labels .hero {
+  background: #eaff8e;
+}
+.ql-site-labels .post {
+  background: #ffd293;
+}
+.ql-site-labels i {
+  width: 1.5px;
+  background: #452451;
+  transform-origin: top left;
+}

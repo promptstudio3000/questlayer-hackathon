@@ -1,0 +1,64 @@
+.ql-style {
+  display: grid;
+  gap: 6px;
+  min-width: 0;
+  margin-block: 6px;
+  color: var(--ink);
+}
+.ql-style > span {
+  font-size: var(--text-meta, 13px);
+  font-weight: 700;
+  color: var(--ink-secondary);
+}
+.ql-style > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3px;
+  padding: 3px;
+  border-radius: 14px;
+  background: var(--surface-soft);
+}
+.ql-style button {
+  flex: 1 0 auto;
+  min-height: 48px;
+  min-width: 48px;
+  border: 0;
+  border-radius: 11px;
+  padding: 0 6px;
+  font: inherit;
+  font-weight: 700;
+  font-size: var(--text-meta, 13px);
+  color: var(--ink);
+  background: transparent;
+  cursor: pointer;
+}
+.ql-style button[aria-pressed="true"] {
+  color: var(--on-action);
+  background: var(--action);
+}
+.ql-style button:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: -3px;
+}
+.map-filter .map-filter-panel:has(.ql-style) {
+  width: min(292px, calc(100vw - 42px));
+  max-height: calc(
+    100svh - var(--hud-tabbar, 64px) - var(--hud-card, 0px) - 155px -
+      env(safe-area-inset-bottom)
+  );
+  min-height: 110px;
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+.map-filter .ql-style {
+  margin: 0 0 10px;
+}
+
+.ql-style .ql-views:not([hidden]) {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 4px;
+}
+.ql-views button {
+  background: var(--surface-soft);
+}

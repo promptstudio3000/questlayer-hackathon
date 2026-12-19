@@ -61,6 +61,10 @@ import { mapKitUrl, questPinKind, questPinMarkup, mapGuidePoints } from "./map-k
 import { placeEmblem } from "./place-emblem";
 import { representativeZoneQuest } from "./game-object-art-data";
 import type { ZoneAltarLayer } from "./zone-altar-layer";
+import { TEST_LAYER } from "./play-here";
+import { nearCzechia, requested as mapLabRequested } from "./map-lab/gate";
+import { readLook, subscribeLook, previewLook } from "./map-lab/preferences";
+import type { MapLab } from "./map-lab/layer";
 import "./map-kit.css";
 import "./map-hud.css";
 import { questStopMarkers } from "./quest-route";
@@ -343,6 +347,38 @@ export function GameMap(props: GameMapProps) {
   useEffect(() => {
     if (ready && map.current) paintMapSky(map.current, sky.phase);
   }, [ready, sky.phase]);
+  // The chosen city style shares this camera in demo and outdoor mode.
+  // Never move a player or start GPS to enter an illustrated area.
+  const lab = useRef<MapLab | null>(null);
+  const localView = ready && !props.globe && !props.overview;
+  useEffect(() => {
+    const m = map.current;
+    if (!m || !localView) return;
+    if (mapLabRequested(location.search, TEST_LAYER, import.meta.env.DEV)) previewLook();
+    let gone = false, loading = false;
+    const sync = () => {
+      const style = readLook();
+      if (style === "classic") {
+        lab.current?.destroy(); lab.current = null;
+        return;
+      }
+      if (lab.current) return lab.current.select(style);
+      if (loading || !nearCzechia(m.getCenter().toArray(),m.getZoom())) return;
+      loading = true;
+      void import("./map-lab/control").then(({ mountLab }) => {
+        if (gone || m !== map.current || readLook() === "classic") return;
+        lab.current = mountLab(m, skyRef.current.phase);
+        lab.current.select(readLook());
+      }).catch(() => { /* Keep the normal basemap if the optional chunk is unavailable. */ })
+        .finally(() => { loading = false; });
+    };
+    const enter = () => { if (!lab.current) sync(); };
+    const unsubscribe = subscribeLook(sync);
+    m.on("moveend", enter);
+    sync();
+    return () => { gone = true; m.off("moveend", enter); unsubscribe(); lab.current?.destroy(); lab.current = null; };
+  }, [localView]);
+  useEffect(() => { lab.current?.paint(sky.phase); }, [sky.phase]);
   const realText = skyLabel(realSky, props.now ?? skyTick);
   const skyText = skyOverride === "day"
     ? { short: tr("Day"), long: tr("Day view, chosen by you. Tap to follow the real sun again.") }
@@ -466,7 +502,7 @@ export function GameMap(props: GameMapProps) {
         // Quest places come from the POI database (docs/POI-PIPELINE.md);
         // ODbL asks for this notice wherever produced content is shown.
         customAttribution:
-          "Places © OpenStreetMap contributors (ODbL), Overture Maps, Wikidata, GeoNames",
+          'Places and buildings © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap contributors</a> (ODbL), Overture Maps, Wikidata, GeoNames · Plzeň / GEOPREAL',
       }),
       "bottom-right",
     );

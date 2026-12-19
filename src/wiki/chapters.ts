@@ -174,11 +174,12 @@ export const CHAPTERS: Chapter[] = [
     ],
     hero: "phone-hud",
     status: "live",
-    updated: "2026-11-14",
-    sources: ["docs/ARCHITECTURE.md", "docs/GAME-RULES.md", "docs/SOURCES-AND-INTEGRATIONS.md", "README.md", "server/index.mjs", "src/main.tsx", "src/App.tsx", "src/DemoControls.tsx", "src/useDemoWalk.ts", "src/MapSurface.tsx", "src/nearby-action.ts", "src/Dialog.tsx", "src/QuestBrief.tsx", "src/activity-view.ts", "src/GameIntro.tsx", "src/learning-store.ts", "src/activity-help.ts", "src/FirstSession.tsx", "src/AdventureResults.tsx", "src/WearableMoment.tsx", "src/zone-presence.ts", "src/ZonePresence.tsx", "src/MapSettings.tsx", "src/SettingsScreen.tsx", "src/MapActions.tsx", "src/InfoTip.tsx", "src/PotRow.tsx", "src/useHudCard.ts", "src/screens.tsx", "src/nearby-list.ts"],
+    updated: "2026-12-18",
+    sources: ["src/map-lab/MapStyle.tsx", "src/map-lab/control.ts", "docs/ARCHITECTURE.md", "docs/GAME-RULES.md", "docs/SOURCES-AND-INTEGRATIONS.md", "README.md", "server/index.mjs", "src/main.tsx", "src/App.tsx", "src/DemoControls.tsx", "src/useDemoWalk.ts", "src/MapSurface.tsx", "src/nearby-action.ts", "src/Dialog.tsx", "src/QuestBrief.tsx", "src/activity-view.ts", "src/GameIntro.tsx", "src/learning-store.ts", "src/activity-help.ts", "src/FirstSession.tsx", "src/AdventureResults.tsx", "src/WearableMoment.tsx", "src/zone-presence.ts", "src/ZonePresence.tsx", "src/MapSettings.tsx", "src/SettingsScreen.tsx", "src/MapActions.tsx", "src/InfoTip.tsx", "src/PotRow.tsx", "src/useHudCard.ts", "src/screens.tsx", "src/nearby-list.ts"],
     blocks: [
       { h: "Where everything lives" },
       { viz: "screen-map" },
+      { p: "**Czechia in 3D.** Open Settings → Map to choose Original, City or QuestLayer. Zoom to street level to explore mapped buildings across Czechia. Within the Plzeň municipal 3D survey you see local roof geometry. Beyond it, mapped OpenStreetMap outlines use modelled roofs and estimated heights when details are missing. Choose City view or Low angle to see landmarks from above or across the hills. Labels show a few local names and trail signs. Terrain adds a shaded height surface using locally served data. At a distance the detailed buildings give way to the basemap. Your choice stays on this device. Changing the style leaves location, quests and rewards alone." },
       {
         list: [
           "**Explore** opens the Nearby list: a row with today's unclaimed coins (within 10 km or everywhere; later waves not counted) and what is left in today's pot, then one list of everything around you. Chips filter All, Zones, Quests, NPCs and Community, each with its count. Sort by Nearest (default), Most XP or Top reward; the choice is remembered on the device.",

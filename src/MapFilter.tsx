@@ -1,6 +1,7 @@
 // Map filter (owner, 14 Dec 2026): a round button above Actions opens a small
 // list of the kinds of quest places with how many the map holds; each one is
 // shown or hidden with one tap. Remembered on this device (src/map-filter.ts).
+import { MapStyle } from "./map-lab/MapStyle";
 import { Check, FunnelSimple, MapPinLine, Path, BookOpenText, Hexagon } from "@phosphor-icons/react";
 import { tr } from "./i18n";
 import { MAP_KINDS, type MapKind } from "./map-filter";
@@ -22,6 +23,7 @@ export function MapFilter({ hidden, counts, onToggle, onShowAll }: {
     <div className={`map-filter${open ? " open" : ""}`} ref={root}>
       {open && (
         <div className="map-filter-panel" role="group" aria-label={tr("Show on map")}>
+          <MapStyle />
           <p className="map-filter-title">{tr("Show on map")}</p>
           <ul>
             {MAP_KINDS.map((kind) => {

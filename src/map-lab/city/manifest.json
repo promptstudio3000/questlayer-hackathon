@@ -1,0 +1,5150 @@
+{
+  "version": 2,
+  "origin": [
+    13.377612,
+    49.747447
+  ],
+  "side": null,
+  "offset": 1000,
+  "tileSize": 400,
+  "sheets": [
+    "KML/Plzen_633_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Plzen_641_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Plzen_642_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Plzen_643_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Plzen_644_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Plzen_651_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Plzen_713_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Plzen_721_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Plzen_731_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Plzen_732_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Plzen_733_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Plzen_734_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Plzen_741_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Plzen_742_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Plzen_743_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Plzen_744_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Plzen_751_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Plzen_752_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Plzen_753_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Plzen_754_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Plzen_761_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Plzen_762_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Plzen_763_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Plzen_764_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Plzen_771_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Plzen_772_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Plzen_773_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Plzen_781_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Plzen_783_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Plzen_814_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Plzen_822_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Plzen_824_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Plzen_831_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Plzen_832_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Plzen_834_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Plzen_841_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Plzen_842_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Plzen_843_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Plzen_844_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Plzen_851_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Plzen_852_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Plzen_853_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Plzen_854_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Plzen_861_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Plzen_862_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Plzen_863_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Plzen_864_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Plzen_871_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Plzen_872_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Plzen_873_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Plzen_874_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Plzen_881_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Plzen_882_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Plzen_883_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Plzen_884_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Plzen_932_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Plzen_933_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Plzen_934_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Plzen_941_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Plzen_942_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Plzen_943_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Plzen_944_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Plzen_951_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Plzen_952_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Plzen_953_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Plzen_954_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Plzen_961_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Plzen_962_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Plzen_963_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Plzen_964_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Plzen_971_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Plzen_972_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Plzen_973_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Stribro_023_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Stribro_031_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Stribro_032_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Stribro_033_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Stribro_034_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Stribro_041_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Stribro_042_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Stribro_043_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Stribro_044_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Stribro_051_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Stribro_052_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Stribro_053_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Stribro_054_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Stribro_061_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Stribro_062_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Stribro_063_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Stribro_064_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Stribro_071_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Stribro_072_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Stribro_073_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Stribro_074_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Stribro_081_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Stribro_082_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Stribro_122_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Stribro_124_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Stribro_132_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Stribro_134_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Stribro_142_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Stribro_144_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Stribro_152_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Stribro_154_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Stribro_162_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Stribro_164_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Stribro_172_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Stribro_174_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/Stribro_182_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/plzen_823_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/plzen_833_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/plzen_924_2024_11_budovy_3D_MultiPatch.kml",
+    "KML/plzen_931_2024_11_budovy_3D_MultiPatch.kml"
+  ],
+  "sources": [
+    {
+      "name": "2024_3D_Plzen_KML.zip",
+      "source": "https://opendata.plzen.eu/public/opendata/detail/238",
+      "sha256": "ead5c1c9480c91d12545039e459e1bf740bb405761d6a9506ed9bbe082f78c85"
+    },
+    {
+      "name": "stromy_KML.zip",
+      "source": "https://opendata.plzen.eu/public/opendata/detail/163",
+      "sha256": "bea6fb1394080bfc91341b89a716e1c3f83f4e11d57886b725afb755b8ae599b"
+    },
+    {
+      "name": "svetelnamista_KML.zip",
+      "source": "https://opendata.plzen.eu/public/opendata/detail/130",
+      "sha256": "029d391e89b6e1ff0a5b959770c30d1a8c928db3c40547e954a6fadeb2610861"
+    }
+  ],
+  "tiles": {
+    "-10_-1": {
+      "buildings": 162,
+      "triangles": 5237,
+      "trees": 22,
+      "lights": 43,
+      "bytes": 43706,
+      "sha256": "2f14d9168ab4616280e24cf2bc69ebaf618226183fc3a3e11b93ece9951622bd"
+    },
+    "-10_-2": {
+      "buildings": 14,
+      "triangles": 403,
+      "trees": 0,
+      "lights": 5,
+      "bytes": 3486,
+      "sha256": "fe9873c8b9ec435e70400c62d6f8ae7aee45b11318efe080a19c5b44c9d3f340"
+    },
+    "-10_-5": {
+      "buildings": 1,
+      "triangles": 19,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 292,
+      "sha256": "4db8b8e464825df5a57b5a438c362eefee213fd037f61e8591a1cc537b3443ed"
+    },
+    "-10_-6": {
+      "buildings": 28,
+      "triangles": 1220,
+      "trees": 0,
+      "lights": 32,
+      "bytes": 10836,
+      "sha256": "5da7e0c6eade290cbb058840093a073966df86b168b7cf5583d77b3b6001ab6d"
+    },
+    "-10_-8": {
+      "buildings": 6,
+      "triangles": 79,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 831,
+      "sha256": "c29cb29d1b0658f240ced0a7d5b8d2ea878713ab09f3ef4a54e39869d91daa0d"
+    },
+    "-10_0": {
+      "buildings": 55,
+      "triangles": 1927,
+      "trees": 0,
+      "lights": 23,
+      "bytes": 14831,
+      "sha256": "a71ea589360f24d1a59aa281719abdc35b2deef8c30991df4a1e903c33a1d33e"
+    },
+    "-10_1": {
+      "buildings": 31,
+      "triangles": 623,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 5412,
+      "sha256": "4138c563d7ee257f4f787e29ada65d708847ee36cf07417f4853a895e2a8f617"
+    },
+    "-10_13": {
+      "buildings": 21,
+      "triangles": 456,
+      "trees": 0,
+      "lights": 2,
+      "bytes": 4186,
+      "sha256": "9bc4d993fa888411087080c614ef229badb4d5de4b6f85f0a38fb20d3c1ab667"
+    },
+    "-10_18": {
+      "buildings": 2,
+      "triangles": 28,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 362,
+      "sha256": "67ebe177d913dcafcfddbda0018afc0c093916695f62b8061a029644875e78b4"
+    },
+    "-10_20": {
+      "buildings": 8,
+      "triangles": 202,
+      "trees": 0,
+      "lights": 5,
+      "bytes": 2045,
+      "sha256": "3ff5e34bca66b7a431d2a803a89ca97f46b0f749e912bfb64110d05335e1aac3"
+    },
+    "-10_4": {
+      "buildings": 43,
+      "triangles": 1175,
+      "trees": 0,
+      "lights": 5,
+      "bytes": 10585,
+      "sha256": "205f4011710d4eb544cf177f635270617e9255c3091897b14bed20a22c5346f2"
+    },
+    "-10_5": {
+      "buildings": 45,
+      "triangles": 1122,
+      "trees": 0,
+      "lights": 8,
+      "bytes": 10172,
+      "sha256": "e4a296bcec252864b1d7d716fe80e63bab5805630fcdcbb0ee1dee99a3dca6d2"
+    },
+    "-10_6": {
+      "buildings": 166,
+      "triangles": 5473,
+      "trees": 103,
+      "lights": 64,
+      "bytes": 43907,
+      "sha256": "59d2b309f3106139c8f5f8e038fea59d71232b22316ec4c9fc964049965318cf"
+    },
+    "-10_7": {
+      "buildings": 412,
+      "triangles": 11379,
+      "trees": 83,
+      "lights": 61,
+      "bytes": 91983,
+      "sha256": "9befdfa56a413de19eefc0c48bd040af350ff8e3cc62d679a4d75e6a03e37470"
+    },
+    "-10_8": {
+      "buildings": 52,
+      "triangles": 1034,
+      "trees": 0,
+      "lights": 17,
+      "bytes": 8690,
+      "sha256": "e32fdf83b7053890b945e282e03c96daf0819183428779f3ac8e02e548a3df28"
+    },
+    "-11_-1": {
+      "buildings": 144,
+      "triangles": 5784,
+      "trees": 66,
+      "lights": 45,
+      "bytes": 48573,
+      "sha256": "2152943a7a16ebac39a836929246c8710e9fee3c13c7f366bacde1e47c79ff5d"
+    },
+    "-11_-2": {
+      "buildings": 3,
+      "triangles": 77,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 827,
+      "sha256": "fe08ea47de4c46daf874f2e7979a47cb2a117f04aedad87f0dce8b945f65d4d7"
+    },
+    "-11_-5": {
+      "buildings": 89,
+      "triangles": 4386,
+      "trees": 0,
+      "lights": 22,
+      "bytes": 37510,
+      "sha256": "a01040eafbe32c373fc11d7075c285871ae1f257eae281bf53e6450deb896e81"
+    },
+    "-11_-6": {
+      "buildings": 29,
+      "triangles": 1381,
+      "trees": 0,
+      "lights": 10,
+      "bytes": 12224,
+      "sha256": "564d39f4e9f2daeaab540f7f4037f9690565bb99a5a7cc18629aec200bc4a847"
+    },
+    "-11_-8": {
+      "buildings": 1,
+      "triangles": 45,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 472,
+      "sha256": "743fe23d412f255d5360c8a7325dbc7c767c9172d6bcd1acc065b6349daea750"
+    },
+    "-11_0": {
+      "buildings": 406,
+      "triangles": 11140,
+      "trees": 25,
+      "lights": 82,
+      "bytes": 88656,
+      "sha256": "c0c061905121f50841d81a41c520aed653458f479dd4e54bdf48e8d85d86a395"
+    },
+    "-11_1": {
+      "buildings": 152,
+      "triangles": 4187,
+      "trees": 0,
+      "lights": 30,
+      "bytes": 31076,
+      "sha256": "908d2019dac28e4cf94a0c9e7d746a17b1d85894d567ec88a062b0c3f3582607"
+    },
+    "-11_13": {
+      "buildings": 5,
+      "triangles": 70,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 795,
+      "sha256": "a2c883130527bcd4ac1a20ed4405f7f3b20c989953f4d4054dc35c0b52fdcf5f"
+    },
+    "-11_18": {
+      "buildings": 4,
+      "triangles": 66,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 647,
+      "sha256": "beecad7b26625b588d72d81a703253c2bd3d271366589972bd2d278d29baba64"
+    },
+    "-11_20": {
+      "buildings": 3,
+      "triangles": 111,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 1090,
+      "sha256": "8566b7dedff67671d7bd5000062168b229ce5077da1e8e2679ee909dcad0c504"
+    },
+    "-11_5": {
+      "buildings": 67,
+      "triangles": 1910,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 16349,
+      "sha256": "a9ddb36ff7d13fb061b69a6cfd6c6669790ffbf0453980faae9c16574cf24aa2"
+    },
+    "-11_7": {
+      "buildings": 56,
+      "triangles": 1552,
+      "trees": 11,
+      "lights": 16,
+      "bytes": 12529,
+      "sha256": "66152deaddaedb0b3e37106258a70373b472d46edfba63c9593e69f361d9135a"
+    },
+    "-12_-1": {
+      "buildings": 51,
+      "triangles": 1592,
+      "trees": 0,
+      "lights": 12,
+      "bytes": 13709,
+      "sha256": "79bbd394f7bd6895d961b9b11f420f32fea0a872db524bffe34ead6dc5d7e987"
+    },
+    "-12_-3": {
+      "buildings": 1,
+      "triangles": 10,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 200,
+      "sha256": "b49568ab83b0aea51f66b1e1c95956a48f99936c04e920c3ad23bfbb1bf616e5"
+    },
+    "-12_-4": {
+      "buildings": 133,
+      "triangles": 3883,
+      "trees": 0,
+      "lights": 18,
+      "bytes": 33291,
+      "sha256": "2b1134a80c508398161a9c0451ebd0c219ff3a55873b3831e44d2be0c72175be"
+    },
+    "-12_-5": {
+      "buildings": 312,
+      "triangles": 8843,
+      "trees": 0,
+      "lights": 45,
+      "bytes": 72670,
+      "sha256": "592a33c61185685c131852bdfb4598c8fc8e5b38697b96cd3697dd675ecbabe4"
+    },
+    "-12_-6": {
+      "buildings": 59,
+      "triangles": 1630,
+      "trees": 4,
+      "lights": 13,
+      "bytes": 14075,
+      "sha256": "f1bae326f60c69a673e65dfba6167f0149ab31cc10c50ee151f26d415fda23d6"
+    },
+    "-12_0": {
+      "buildings": 228,
+      "triangles": 6736,
+      "trees": 0,
+      "lights": 54,
+      "bytes": 53997,
+      "sha256": "124109d195a01aa3b99c41d1a056af514c024c2f9cb6212fc2c4ffe204a52cc8"
+    },
+    "-12_1": {
+      "buildings": 178,
+      "triangles": 3946,
+      "trees": 0,
+      "lights": 53,
+      "bytes": 30424,
+      "sha256": "1a84c2f2f86b3c68c289368e875aaf547d2c31541858af017159a8f5670c51d8"
+    },
+    "-12_12": {
+      "buildings": 12,
+      "triangles": 572,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 4775,
+      "sha256": "fe8007016c8d0459286f00ef126d192e34a3c66951fe7459aa9ab1af1a7db294"
+    },
+    "-12_13": {
+      "buildings": 5,
+      "triangles": 110,
+      "trees": 0,
+      "lights": 2,
+      "bytes": 1135,
+      "sha256": "ff6040028ddacc9fdf9eec68d6e3bfd70ba5ac23dc60b34d2afd007f70ae4e3c"
+    },
+    "-12_2": {
+      "buildings": 12,
+      "triangles": 210,
+      "trees": 0,
+      "lights": 2,
+      "bytes": 1884,
+      "sha256": "749c2c8cd38b01aa8a5000c17d55b85dbc25708e0d43afc21d466a9855b09b43"
+    },
+    "-12_5": {
+      "buildings": 99,
+      "triangles": 3097,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 26256,
+      "sha256": "2dcee1381300ffa8ab1aa2083fbee34fad8fb44d274e2889190c74c6ef1684b1"
+    },
+    "-13_-1": {
+      "buildings": 4,
+      "triangles": 97,
+      "trees": 0,
+      "lights": 5,
+      "bytes": 964,
+      "sha256": "9a23c98d115d4f3e7e8671ec4d0644af2225a6e5d9c1a7967febe2737a5a23cb"
+    },
+    "-13_-4": {
+      "buildings": 77,
+      "triangles": 2640,
+      "trees": 0,
+      "lights": 5,
+      "bytes": 22203,
+      "sha256": "9680797e06fb38e0dd83f21a64ecd7f1edbff589313a2c268e6c1447e0554be2"
+    },
+    "-13_-5": {
+      "buildings": 35,
+      "triangles": 1630,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 13814,
+      "sha256": "8bfaa542f862953b765655e345f4563d50c22394aa14d6adc80c2889184bff0f"
+    },
+    "-13_-6": {
+      "buildings": 6,
+      "triangles": 162,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 1315,
+      "sha256": "572c32e96db9ca5229b3250e177c417cb3c8fedb03fbe9d14330413554c6e17e"
+    },
+    "-13_1": {
+      "buildings": 15,
+      "triangles": 408,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 3516,
+      "sha256": "d47d0dd94e6fec8257640698c0a39e124e0c167996ea33beef780a27f4d16595"
+    },
+    "-13_2": {
+      "buildings": 13,
+      "triangles": 396,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 3247,
+      "sha256": "dc26c530d6cbdc9073d5cc5be62a8326e9411122a51fbcf7888b48b04702740b"
+    },
+    "-13_5": {
+      "buildings": 11,
+      "triangles": 308,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 2851,
+      "sha256": "ad9834da0a625d77d8ebc1127e8c343484e86f77a7201bb92d82e865029a60e2"
+    },
+    "-14_-1": {
+      "buildings": 2,
+      "triangles": 41,
+      "trees": 6,
+      "lights": 0,
+      "bytes": 488,
+      "sha256": "8207487831b7c57948ad3cc95d2cc0d8c56395f9b03c0a85d5ee434b989a4548"
+    },
+    "-14_-7": {
+      "buildings": 4,
+      "triangles": 88,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 979,
+      "sha256": "989a65630cbe7af607aec4d550608d35635dbee3a10c5dd94f177b1ceca4aaa0"
+    },
+    "-14_-8": {
+      "buildings": 77,
+      "triangles": 2485,
+      "trees": 0,
+      "lights": 12,
+      "bytes": 21726,
+      "sha256": "55cea7c22b338e3749569fb02273e9c14df58774389f35dc9e47dcef8b3f2fc9"
+    },
+    "-14_-9": {
+      "buildings": 17,
+      "triangles": 402,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 3866,
+      "sha256": "c313464938453be3c000e8ef19ddee87cd0433bdcb210772bcfef04efbad10cf"
+    },
+    "-14_5": {
+      "buildings": 2,
+      "triangles": 46,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 507,
+      "sha256": "e72d17c195a03dd1c67f2082d1a25a34336fc9684ed96d3460595aff326530b2"
+    },
+    "-15_-5": {
+      "buildings": 4,
+      "triangles": 70,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 767,
+      "sha256": "acaf3444111abc4b6c127b558384a9188853783abd038cfb91245b94d87ee5a4"
+    },
+    "-15_-8": {
+      "buildings": 80,
+      "triangles": 2833,
+      "trees": 0,
+      "lights": 21,
+      "bytes": 25337,
+      "sha256": "55684376983746e909b1e5dcfac2f4e6eafae73d59cae8630c238e6a341daba6"
+    },
+    "-15_-9": {
+      "buildings": 1,
+      "triangles": 10,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 197,
+      "sha256": "faf3448f395583565cef299a01f30fe8b57e443041cddd02fa86897c0deb51c3"
+    },
+    "-1_-1": {
+      "buildings": 74,
+      "triangles": 2404,
+      "trees": 174,
+      "lights": 42,
+      "bytes": 21201,
+      "sha256": "d7cf659c3773cc7215792569ef10caa1ce0606a59d4e8f5a499138b30ea66749"
+    },
+    "-1_-2": {
+      "buildings": 60,
+      "triangles": 2446,
+      "trees": 465,
+      "lights": 88,
+      "bytes": 21991,
+      "sha256": "ed05c3d5d24e532e3fae81578c67fe9d18b90d381caca5f7846e98b6010597f8"
+    },
+    "-1_-3": {
+      "buildings": 166,
+      "triangles": 4779,
+      "trees": 180,
+      "lights": 52,
+      "bytes": 35824,
+      "sha256": "5c2834bd5dcc66bd4e35872afd1c4a41db87187971def36d68f8916b59b6a79f"
+    },
+    "-1_-4": {
+      "buildings": 196,
+      "triangles": 7456,
+      "trees": 252,
+      "lights": 97,
+      "bytes": 58963,
+      "sha256": "0936e2a0a1d5a2e3da4813f9adb54e73a42b7736a586ac9eadbacb275c5884ea"
+    },
+    "-1_-5": {
+      "buildings": 288,
+      "triangles": 11123,
+      "trees": 88,
+      "lights": 84,
+      "bytes": 94935,
+      "sha256": "14bd94a329ba896dd9704a037fbc9cda93ba44bc59cbb1e9b27c987c1ea83370"
+    },
+    "-1_-6": {
+      "buildings": 96,
+      "triangles": 5349,
+      "trees": 446,
+      "lights": 137,
+      "bytes": 43861,
+      "sha256": "3ebb79c8f2d20e4a32c8cf5369542e7e54fbbd134238c5d0f32ae1f4a1ce8a38"
+    },
+    "-1_-7": {
+      "buildings": 76,
+      "triangles": 3266,
+      "trees": 442,
+      "lights": 75,
+      "bytes": 26721,
+      "sha256": "b6247b1ce9f46c694146a1b725dd5db9be1f2f2440236a93576c30452c9f6175"
+    },
+    "-1_-8": {
+      "buildings": 14,
+      "triangles": 355,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 3291,
+      "sha256": "9259f2458b969a725a92f29fac31237cd3cf036fbd2910fb3ec30efc500de8f3"
+    },
+    "-1_-9": {
+      "buildings": 1,
+      "triangles": 23,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 340,
+      "sha256": "44b68b386009918317b7bdb1d5de2fbdc0483832bbcbde7ab5e8c9286207f14d"
+    },
+    "-1_0": {
+      "buildings": 44,
+      "triangles": 1053,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 8576,
+      "sha256": "5656478bb9e249955b644f686bdd0e4d416f589a0fb2eaab8f3cb500283e705b"
+    },
+    "-1_1": {
+      "buildings": 35,
+      "triangles": 760,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 6817,
+      "sha256": "71731532c5f14d02f02a660cf7e5f287bd2da44cb11f80fc1e2ceb871153444d"
+    },
+    "-1_10": {
+      "buildings": 20,
+      "triangles": 619,
+      "trees": 24,
+      "lights": 39,
+      "bytes": 5760,
+      "sha256": "61369fce4426ebc2f228673a5008702264378fd5e7a9921cfc7fe976b738bb13"
+    },
+    "-1_11": {
+      "buildings": 76,
+      "triangles": 2022,
+      "trees": 0,
+      "lights": 21,
+      "bytes": 17454,
+      "sha256": "b90ce58e8dfffe6f2f6a32142567f45ce26ff1e5d7f59c24afaac627c438192f"
+    },
+    "-1_12": {
+      "buildings": 94,
+      "triangles": 2650,
+      "trees": 0,
+      "lights": 6,
+      "bytes": 22112,
+      "sha256": "135e55b554bdf00dfabb4bf4ffe2d8fdcb963abc572bfe63e70277600583b4ba"
+    },
+    "-1_13": {
+      "buildings": 26,
+      "triangles": 885,
+      "trees": 0,
+      "lights": 12,
+      "bytes": 7367,
+      "sha256": "acb6ab04d9e456a0a363c87a01a5342e6d9f565d04bab00192f8223a897a1866"
+    },
+    "-1_15": {
+      "buildings": 43,
+      "triangles": 1289,
+      "trees": 0,
+      "lights": 7,
+      "bytes": 10868,
+      "sha256": "663a0f3228f76987d13de8d6c4fe797a0d7f0c41e149ce7edeffbba13939ebcb"
+    },
+    "-1_16": {
+      "buildings": 70,
+      "triangles": 2246,
+      "trees": 0,
+      "lights": 21,
+      "bytes": 19031,
+      "sha256": "a1949c530836a9497109420ac0e725baf9b28d4cff5bb012dad63197e126c245"
+    },
+    "-1_2": {
+      "buildings": 195,
+      "triangles": 9834,
+      "trees": 144,
+      "lights": 83,
+      "bytes": 70747,
+      "sha256": "3c63c15f8ba302c3b78931f53fbda455d1f70d1b1ac1b98ff62775360f6cd921"
+    },
+    "-1_3": {
+      "buildings": 32,
+      "triangles": 4990,
+      "trees": 14,
+      "lights": 28,
+      "bytes": 40413,
+      "sha256": "4423d1f6311a7a7c22250c6a4ee4adb2b79a45f37e6f3e92c784e70600425a48"
+    },
+    "-1_4": {
+      "buildings": 61,
+      "triangles": 6437,
+      "trees": 21,
+      "lights": 96,
+      "bytes": 51071,
+      "sha256": "3419f3a153b192b35888be2377f5bdd8b24e4f668a6c174e4fe0926c50c44726"
+    },
+    "-1_5": {
+      "buildings": 59,
+      "triangles": 1823,
+      "trees": 76,
+      "lights": 48,
+      "bytes": 15312,
+      "sha256": "bb464491185f15240f25e6e98e94b569d9d6fbbaeeb139b14629fc2b922fb3fe"
+    },
+    "-1_6": {
+      "buildings": 137,
+      "triangles": 4703,
+      "trees": 355,
+      "lights": 84,
+      "bytes": 37893,
+      "sha256": "2178b8370a1a2d55c6f2c0dce332cb2989aafd793060a91181442065e6d46e4d"
+    },
+    "-1_7": {
+      "buildings": 77,
+      "triangles": 1748,
+      "trees": 188,
+      "lights": 131,
+      "bytes": 13871,
+      "sha256": "50fb201a9e68bc6301be97accea6437ccddd173177df345fef93a26ef8b8b8f3"
+    },
+    "-1_8": {
+      "buildings": 79,
+      "triangles": 3704,
+      "trees": 170,
+      "lights": 110,
+      "bytes": 30479,
+      "sha256": "291b15e17bd0be80fd6d7062678a4e8d8b4779afb858d76f8ea226098c205448"
+    },
+    "-1_9": {
+      "buildings": 131,
+      "triangles": 3778,
+      "trees": 69,
+      "lights": 19,
+      "bytes": 29363,
+      "sha256": "cd8c93e907057ac0f3f1fc1b067676870949cb39900ecb03b2a24b818e3fa775"
+    },
+    "-2_-1": {
+      "buildings": 77,
+      "triangles": 2700,
+      "trees": 96,
+      "lights": 47,
+      "bytes": 24100,
+      "sha256": "b3b693fcc43a3f43844f9f84a8e495aaae87e6bf19199cffd145625f47689ec5"
+    },
+    "-2_-2": {
+      "buildings": 135,
+      "triangles": 5747,
+      "trees": 375,
+      "lights": 130,
+      "bytes": 38778,
+      "sha256": "779ae200d05ded5fe0a60314592802c314d12edf6d555872db5609fd032a35ac"
+    },
+    "-2_-3": {
+      "buildings": 30,
+      "triangles": 684,
+      "trees": 1,
+      "lights": 3,
+      "bytes": 6295,
+      "sha256": "3f036ba9a291da825d76a275916dece91892e132eb636e2f48c12cee27d0eb67"
+    },
+    "-2_-4": {
+      "buildings": 132,
+      "triangles": 7083,
+      "trees": 105,
+      "lights": 62,
+      "bytes": 58564,
+      "sha256": "5671078cc9dbefa935f6d2e8ebb16879a0f72d7819fb8735499f7fdc464d203d"
+    },
+    "-2_-5": {
+      "buildings": 169,
+      "triangles": 7798,
+      "trees": 276,
+      "lights": 59,
+      "bytes": 65605,
+      "sha256": "3df09116dd257004e179ac17aba5198e6a0b201bbe72e3e33ada3cc2b65dbafb"
+    },
+    "-2_-6": {
+      "buildings": 83,
+      "triangles": 5395,
+      "trees": 337,
+      "lights": 112,
+      "bytes": 44011,
+      "sha256": "b6018f5269067cd3c8e2f2e1adcb3768e98ee9f71ce9f6d91f0982c1a346dc6f"
+    },
+    "-2_-7": {
+      "buildings": 26,
+      "triangles": 862,
+      "trees": 189,
+      "lights": 39,
+      "bytes": 7751,
+      "sha256": "13f91b1f73a6c6c0e81cb5a12b1887fa59fa75660c03676fef7ebc660670bbea"
+    },
+    "-2_0": {
+      "buildings": 37,
+      "triangles": 1142,
+      "trees": 0,
+      "lights": 2,
+      "bytes": 9337,
+      "sha256": "e7f7bb04a0010664ee7816e50512e10c14d8276f5e7f90fb168db64eaee54fea"
+    },
+    "-2_1": {
+      "buildings": 17,
+      "triangles": 555,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 4935,
+      "sha256": "f5b3afe0f52742ec2d15ac786964b6240050055f81873850893a964bc6d5597d"
+    },
+    "-2_10": {
+      "buildings": 1,
+      "triangles": 12,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 220,
+      "sha256": "e74588a2375e03c1806ce331f53236168a2c02cb13d8ccbe6359178aa89a8980"
+    },
+    "-2_11": {
+      "buildings": 74,
+      "triangles": 2349,
+      "trees": 0,
+      "lights": 25,
+      "bytes": 20027,
+      "sha256": "b461c3f124d6255b4d572ae292f0eff49e539907da35b7f8d48c882842831252"
+    },
+    "-2_12": {
+      "buildings": 123,
+      "triangles": 4521,
+      "trees": 0,
+      "lights": 21,
+      "bytes": 38862,
+      "sha256": "89054966d9cb313e936847b88a05f74b2e773e2e361bfb01cf1b7dfec534cf1f"
+    },
+    "-2_13": {
+      "buildings": 85,
+      "triangles": 2822,
+      "trees": 0,
+      "lights": 32,
+      "bytes": 23920,
+      "sha256": "30d70e652d1dd6696cc2851ef256426b26efe1d5af035794f029143fb2516c9b"
+    },
+    "-2_14": {
+      "buildings": 45,
+      "triangles": 1582,
+      "trees": 0,
+      "lights": 15,
+      "bytes": 12126,
+      "sha256": "532b5daa7f2dd204f48e98c268881346507c39c97ea3d8bd594a407e60045600"
+    },
+    "-2_15": {
+      "buildings": 178,
+      "triangles": 6974,
+      "trees": 0,
+      "lights": 72,
+      "bytes": 58149,
+      "sha256": "1f3f611bd4455304c29a616dd75b8316107fd9da7a2a1e551a58932cdded7f0b"
+    },
+    "-2_16": {
+      "buildings": 206,
+      "triangles": 8353,
+      "trees": 7,
+      "lights": 59,
+      "bytes": 71842,
+      "sha256": "954f9d609c51f2ac2f5030feace3343b446f2d60e83bc288a54267b07b0e9713"
+    },
+    "-2_17": {
+      "buildings": 52,
+      "triangles": 2606,
+      "trees": 12,
+      "lights": 14,
+      "bytes": 22314,
+      "sha256": "d810594793452fe332535eedf4755c0f6c365c971861b0b21d22086ff893d46c"
+    },
+    "-2_2": {
+      "buildings": 35,
+      "triangles": 687,
+      "trees": 21,
+      "lights": 40,
+      "bytes": 6361,
+      "sha256": "740d7bc46952823f2e80599f5daa3442467391b68a8460dfc6102f24c2681784"
+    },
+    "-2_3": {
+      "buildings": 33,
+      "triangles": 8053,
+      "trees": 20,
+      "lights": 26,
+      "bytes": 69485,
+      "sha256": "8ee3f713198477eb896507b6aa281387a3de387d767bad24d100188237d8dda7"
+    },
+    "-2_4": {
+      "buildings": 30,
+      "triangles": 3406,
+      "trees": 0,
+      "lights": 46,
+      "bytes": 28081,
+      "sha256": "6103220c7084d1ee0c5a74b23c810cbd67d00c167d30f91a48c7273a765f312a"
+    },
+    "-2_5": {
+      "buildings": 32,
+      "triangles": 1974,
+      "trees": 85,
+      "lights": 48,
+      "bytes": 16466,
+      "sha256": "e1457c42311449d51e5b658fbee4a58166ebcd89fc5a5e0c6c80c5be5d09023a"
+    },
+    "-2_6": {
+      "buildings": 37,
+      "triangles": 1608,
+      "trees": 6,
+      "lights": 49,
+      "bytes": 13222,
+      "sha256": "137f6d1200748eca3eb167357325fd00811c5501f9195f4e3a66344f1fb6fe6f"
+    },
+    "-2_7": {
+      "buildings": 25,
+      "triangles": 2546,
+      "trees": 0,
+      "lights": 68,
+      "bytes": 19714,
+      "sha256": "7973c844df95b803bae61d1544b1c2a7bff54ffacb825340bc9e87875611656a"
+    },
+    "-2_8": {
+      "buildings": 8,
+      "triangles": 416,
+      "trees": 118,
+      "lights": 68,
+      "bytes": 4656,
+      "sha256": "fd92c885619d19021257d72abe7d0d5e38a62250b53dcd515e9206d0fb91d419"
+    },
+    "-2_9": {
+      "buildings": 69,
+      "triangles": 1173,
+      "trees": 0,
+      "lights": 41,
+      "bytes": 8935,
+      "sha256": "1e87f0d1f00c1215c8aa2b444df98027d632d73f051c83a4540ee564f37022d2"
+    },
+    "-3_-1": {
+      "buildings": 131,
+      "triangles": 5673,
+      "trees": 106,
+      "lights": 60,
+      "bytes": 47250,
+      "sha256": "7c076826aa556cd61c26746e3923f4fd32ad7e25c0c7e860dcf8c3551dede419"
+    },
+    "-3_-2": {
+      "buildings": 132,
+      "triangles": 6297,
+      "trees": 457,
+      "lights": 186,
+      "bytes": 47341,
+      "sha256": "aeb1e662c989d8ed95693db851d1b8c9a7d42ee9bf34c627acc213a374f82a95"
+    },
+    "-3_-3": {
+      "buildings": 1,
+      "triangles": 20,
+      "trees": 0,
+      "lights": 13,
+      "bytes": 386,
+      "sha256": "a49bf648c33c8c0c9ea9e1a8fd07e8406305a887ee827b1b85fef4247c1fbfa3"
+    },
+    "-3_-4": {
+      "buildings": 35,
+      "triangles": 1106,
+      "trees": 2,
+      "lights": 4,
+      "bytes": 9584,
+      "sha256": "6b06248edcac6ba6ed59f5cb63931bcbe1a0195200591b19a8b5da5400cfff75"
+    },
+    "-3_-5": {
+      "buildings": 19,
+      "triangles": 893,
+      "trees": 11,
+      "lights": 36,
+      "bytes": 8158,
+      "sha256": "38dcd5f5f4f6fb9f94b9089c39b94029cfa40e8073318db627d83bafd13353db"
+    },
+    "-3_-6": {
+      "buildings": 20,
+      "triangles": 883,
+      "trees": 0,
+      "lights": 77,
+      "bytes": 7861,
+      "sha256": "328ad1bf9c0e6b962bbfff2f239242200ebd2e6125009f393572187e7ccf6150"
+    },
+    "-3_0": {
+      "buildings": 113,
+      "triangles": 2447,
+      "trees": 0,
+      "lights": 16,
+      "bytes": 20784,
+      "sha256": "c8ebead53654c64ceacc84b19c03c85d864a1f83493d14a362f9432b8ab61bc3"
+    },
+    "-3_1": {
+      "buildings": 28,
+      "triangles": 523,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 4817,
+      "sha256": "c6c3fc8abce19576c9e58961eb7a29e67b40705d44875935cb435b1008dd2e76"
+    },
+    "-3_10": {
+      "buildings": 2,
+      "triangles": 58,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 639,
+      "sha256": "806dee816c5e5d2e6a8e4ea734cea4a2042a5a6ec2e1128c9c6cb5a4cfcbd7ac"
+    },
+    "-3_11": {
+      "buildings": 9,
+      "triangles": 157,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 1427,
+      "sha256": "fa37651793100e7f396428c3aef5a784e818a9595cdf668374059ec0aa19dd15"
+    },
+    "-3_12": {
+      "buildings": 2,
+      "triangles": 95,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 918,
+      "sha256": "b610c0611994a929ede40c9f5a6a20b58a35af7f146110e3a4fa7f30755c4a1a"
+    },
+    "-3_13": {
+      "buildings": 50,
+      "triangles": 1600,
+      "trees": 0,
+      "lights": 10,
+      "bytes": 13752,
+      "sha256": "3ad5a1e7bfdc507735ac2b71716db6b887650dca77d118822175c44b0a0448a9"
+    },
+    "-3_14": {
+      "buildings": 16,
+      "triangles": 430,
+      "trees": 0,
+      "lights": 5,
+      "bytes": 3892,
+      "sha256": "788ffbaaf3cfd66a309e2050ec022b21e2f8d0524c5ef2fc2e1ddc75cf6dfb6b"
+    },
+    "-3_15": {
+      "buildings": 47,
+      "triangles": 1125,
+      "trees": 43,
+      "lights": 30,
+      "bytes": 9160,
+      "sha256": "213be2d560572deece3801a391dda3bbd70c6edf11f0e8cd9d2f537b57b8f9a5"
+    },
+    "-3_16": {
+      "buildings": 285,
+      "triangles": 10455,
+      "trees": 106,
+      "lights": 94,
+      "bytes": 84460,
+      "sha256": "d9d542647b06b4c6fb3ed86f7550e559afecb78b02c184f05de70c83135469c1"
+    },
+    "-3_17": {
+      "buildings": 154,
+      "triangles": 5643,
+      "trees": 46,
+      "lights": 57,
+      "bytes": 47566,
+      "sha256": "9ba8b092b86c0316fa301885862a657dd717f76714fd6eaef22bdf41e924e033"
+    },
+    "-3_18": {
+      "buildings": 10,
+      "triangles": 326,
+      "trees": 0,
+      "lights": 7,
+      "bytes": 2854,
+      "sha256": "b63b02f6bee0a6a04a8c253764ca8d364890534acc5be44dc1dfb36e46cf09e1"
+    },
+    "-3_2": {
+      "buildings": 98,
+      "triangles": 2858,
+      "trees": 200,
+      "lights": 74,
+      "bytes": 23117,
+      "sha256": "6048451c59d36bbbe54a1d2e2ef6042b7e7855e2ea3a1a7bcd6b81f2da7ba9ba"
+    },
+    "-3_3": {
+      "buildings": 48,
+      "triangles": 2066,
+      "trees": 146,
+      "lights": 101,
+      "bytes": 17527,
+      "sha256": "d2e5cd20bb2afa43e6908e56f7e1de6aff3ddeb792e801a752a47b3b17f9bca2"
+    },
+    "-3_4": {
+      "buildings": 48,
+      "triangles": 4899,
+      "trees": 7,
+      "lights": 41,
+      "bytes": 38853,
+      "sha256": "b02fff9ff4dafa0dd61a005d4060107ccbc4ae57238f5a3fbdabc9123eaebfa2"
+    },
+    "-3_5": {
+      "buildings": 30,
+      "triangles": 1677,
+      "trees": 46,
+      "lights": 51,
+      "bytes": 13660,
+      "sha256": "8a167dc42fa76ae2b45a0c5c66d4a39ae7e4141ccef1360bae59d31fda4ded71"
+    },
+    "-3_6": {
+      "buildings": 92,
+      "triangles": 2269,
+      "trees": 6,
+      "lights": 19,
+      "bytes": 18780,
+      "sha256": "c61d9c745529139edf09ddb0b4d2fd3d3bb3eaf9a53076e15e5c180715485a58"
+    },
+    "-3_7": {
+      "buildings": 27,
+      "triangles": 1653,
+      "trees": 0,
+      "lights": 64,
+      "bytes": 14209,
+      "sha256": "b5cdcd584be330852e98b71c3a824f97e6497df0591b60a78e0d851e3c7e5819"
+    },
+    "-3_8": {
+      "buildings": 44,
+      "triangles": 2396,
+      "trees": 144,
+      "lights": 45,
+      "bytes": 19937,
+      "sha256": "d508f0480215440b1a7974d6a1ff8bf376ad868ba0948f44e5f569ec30e2d485"
+    },
+    "-3_9": {
+      "buildings": 309,
+      "triangles": 4109,
+      "trees": 0,
+      "lights": 48,
+      "bytes": 20944,
+      "sha256": "221bba66153f7cbc6c0b683447b60a60ffcd9944dd59c7da54c1f1cd302ff7ac"
+    },
+    "-4_-1": {
+      "buildings": 64,
+      "triangles": 1867,
+      "trees": 9,
+      "lights": 10,
+      "bytes": 16928,
+      "sha256": "888c2bf8b5eae0d865d3ee477568e4e50cc00039d0b251184159dbe782f90daa"
+    },
+    "-4_-2": {
+      "buildings": 221,
+      "triangles": 10695,
+      "trees": 57,
+      "lights": 60,
+      "bytes": 80470,
+      "sha256": "29f87ac9cbced04d06e133acf0de6a084dea3b37d1b86d3e5c571b9cdf133cc2"
+    },
+    "-4_-3": {
+      "buildings": 2,
+      "triangles": 44,
+      "trees": 0,
+      "lights": 12,
+      "bytes": 627,
+      "sha256": "f1f5b23dfe6e1d6fcfb9ab3d34b3cd4c3acac82b3be57effcd8a05bf502aec2d"
+    },
+    "-4_-4": {
+      "buildings": 40,
+      "triangles": 891,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 8053,
+      "sha256": "f0f8d80a0b4132787ce4b69e930481bc2a5f53936840b46981276d2923d82f08"
+    },
+    "-4_-5": {
+      "buildings": 2,
+      "triangles": 304,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 2375,
+      "sha256": "9fcbbc0e926e8ade5dd52768d5a990c4a1cc7ecbffaacddc9c6206b412b37094"
+    },
+    "-4_0": {
+      "buildings": 65,
+      "triangles": 1293,
+      "trees": 0,
+      "lights": 1,
+      "bytes": 11482,
+      "sha256": "983beee22feb174e7cc95aaf04bf60acb1bb16a20fb2a903ca3acc4a8302229f"
+    },
+    "-4_1": {
+      "buildings": 2,
+      "triangles": 34,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 425,
+      "sha256": "e9a0d0d91bd59ac8bb4e319327286b3d52965ca1f403668e400c7dcc228c1f7c"
+    },
+    "-4_10": {
+      "buildings": 5,
+      "triangles": 214,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 1926,
+      "sha256": "545d43ba1fc3296d15397aae1cb73fb8ec96b4ce225fc37cfa9a974934555ba8"
+    },
+    "-4_12": {
+      "buildings": 4,
+      "triangles": 168,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 1587,
+      "sha256": "ec282793f700c7b1a7d97b0a02d1178b7186bb98d11cb35891fb6791b4941630"
+    },
+    "-4_13": {
+      "buildings": 97,
+      "triangles": 2832,
+      "trees": 0,
+      "lights": 15,
+      "bytes": 24647,
+      "sha256": "717b8b5ab97b3c46be8c9e5582ddb952df0950fc601458f25d6afe7d4234f97e"
+    },
+    "-4_14": {
+      "buildings": 90,
+      "triangles": 2886,
+      "trees": 0,
+      "lights": 14,
+      "bytes": 25098,
+      "sha256": "bb42f3968ea9aa651f7fde09c98cbf02e061ed7c42c4d71192f2dcea427be83f"
+    },
+    "-4_15": {
+      "buildings": 10,
+      "triangles": 203,
+      "trees": 13,
+      "lights": 5,
+      "bytes": 1898,
+      "sha256": "44c9bd64a50d1ca35c5994fa4147a65306a73912504943f703c785170f7f8258"
+    },
+    "-4_16": {
+      "buildings": 113,
+      "triangles": 4359,
+      "trees": 30,
+      "lights": 63,
+      "bytes": 37755,
+      "sha256": "242b4386a9bbf12721677c560bb24daf1191fe5add0ad993c2cf8376c085be38"
+    },
+    "-4_17": {
+      "buildings": 24,
+      "triangles": 830,
+      "trees": 25,
+      "lights": 8,
+      "bytes": 7294,
+      "sha256": "accca16fb0c5aefa4f372e4aa6f0ebbfa6cb777392275b0359fb0baff3f9ae11"
+    },
+    "-4_19": {
+      "buildings": 2,
+      "triangles": 28,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 398,
+      "sha256": "1c93cc317b70c211e89cb3c82cd304ad94705b7e64651a6000525da68739510e"
+    },
+    "-4_2": {
+      "buildings": 218,
+      "triangles": 5719,
+      "trees": 296,
+      "lights": 62,
+      "bytes": 40754,
+      "sha256": "1e90e90918d4f168fde48c77948cd7353d01c5a36b16fa1a496d0412354d940f"
+    },
+    "-4_20": {
+      "buildings": 6,
+      "triangles": 103,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 1052,
+      "sha256": "0380497216bf02cafaa4b1cd819d3131e4b9acbe36a02f074585c074c4b59c67"
+    },
+    "-4_3": {
+      "buildings": 158,
+      "triangles": 4535,
+      "trees": 245,
+      "lights": 96,
+      "bytes": 37244,
+      "sha256": "61eb49164a6ff2f7d787fd066662927160c01ebf293e525932cbea29e84d3a2b"
+    },
+    "-4_4": {
+      "buildings": 121,
+      "triangles": 6219,
+      "trees": 62,
+      "lights": 62,
+      "bytes": 45875,
+      "sha256": "a06618261709d5ab7cbc98123641ff7c6d22cc8e7d9df077a132102aa9464b1a"
+    },
+    "-4_5": {
+      "buildings": 29,
+      "triangles": 2142,
+      "trees": 0,
+      "lights": 30,
+      "bytes": 16980,
+      "sha256": "c7b7b26708e38bc4b2f715c97820258ff17be556832005f492ddeeb185133990"
+    },
+    "-4_6": {
+      "buildings": 24,
+      "triangles": 777,
+      "trees": 0,
+      "lights": 27,
+      "bytes": 6357,
+      "sha256": "2612c1c328a8ce42b8407db1a1fb551cb7633e4079980f8cce4761d864c4a8df"
+    },
+    "-4_7": {
+      "buildings": 12,
+      "triangles": 4719,
+      "trees": 0,
+      "lights": 52,
+      "bytes": 37102,
+      "sha256": "9e3e7a654ba11e9658b7a135fe016a3087139ee9196da2257ce251315d1a196d"
+    },
+    "-4_8": {
+      "buildings": 37,
+      "triangles": 1834,
+      "trees": 20,
+      "lights": 60,
+      "bytes": 14478,
+      "sha256": "f62b1e7fd9667a90aca9f228605e282f27beeefc74390dcee6e2d491d8e61daf"
+    },
+    "-4_9": {
+      "buildings": 564,
+      "triangles": 6913,
+      "trees": 0,
+      "lights": 13,
+      "bytes": 27850,
+      "sha256": "77e01a1449c658d573df78a48fa9dfcaefcc75a52073fe98cafcb8f1471c19b3"
+    },
+    "-5_-1": {
+      "buildings": 23,
+      "triangles": 1052,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 9236,
+      "sha256": "ccfe24ff980fc88f34454fd63ef763d03c6556392bcc8cb4bf918f322233fd00"
+    },
+    "-5_-4": {
+      "buildings": 5,
+      "triangles": 68,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 728,
+      "sha256": "868a164c01f858d54f1897d4bd4600aa6933ef825f1bd7b6f8e8a7e325c79080"
+    },
+    "-5_0": {
+      "buildings": 20,
+      "triangles": 418,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 3796,
+      "sha256": "842a60528b2afb6d215f83e9eec4387619cb47cb82a605b4e50cdbc48b712bae"
+    },
+    "-5_1": {
+      "buildings": 28,
+      "triangles": 543,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 4786,
+      "sha256": "a373515e395c5626466885bf025cd8ef5f0d6adbaafde51c654e2ffa81edc1b2"
+    },
+    "-5_10": {
+      "buildings": 25,
+      "triangles": 783,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 7090,
+      "sha256": "4be09c958b1122291d7708ec3bfcdd3234a982a1df43f174c5d4ee169cfe9cb8"
+    },
+    "-5_11": {
+      "buildings": 4,
+      "triangles": 60,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 691,
+      "sha256": "6656704e08c9e0f37c281e36623c254f7154e129b8faee72578f427221324e50"
+    },
+    "-5_12": {
+      "buildings": 5,
+      "triangles": 427,
+      "trees": 0,
+      "lights": 6,
+      "bytes": 3622,
+      "sha256": "68fd5a516760376c2b60cfce35a684b7b316aba4ccae263c295758a5e816e021"
+    },
+    "-5_13": {
+      "buildings": 66,
+      "triangles": 2171,
+      "trees": 0,
+      "lights": 13,
+      "bytes": 19268,
+      "sha256": "2390fc166fe358ecb86fa3445306eac715590405c9d461528105b4328d469e87"
+    },
+    "-5_14": {
+      "buildings": 108,
+      "triangles": 2904,
+      "trees": 0,
+      "lights": 8,
+      "bytes": 24351,
+      "sha256": "1220e0cc9a25d36d5bbcdb00424e343042d2d6fbad1d84e754692af870fabb44"
+    },
+    "-5_15": {
+      "buildings": 4,
+      "triangles": 87,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 897,
+      "sha256": "b83b18511a2a24594c137642b9a39c14057191ce3c85e0820732a9f109873051"
+    },
+    "-5_16": {
+      "buildings": 7,
+      "triangles": 224,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 2049,
+      "sha256": "604796620ce129451c43300e7dae1ef4c25cafd452f35a2dd98bb921155a2e19"
+    },
+    "-5_2": {
+      "buildings": 67,
+      "triangles": 2450,
+      "trees": 33,
+      "lights": 22,
+      "bytes": 17794,
+      "sha256": "43b00c49eba5654b52dddd49a10bdc73e633d961e007138260369bd6b158e419"
+    },
+    "-5_20": {
+      "buildings": 6,
+      "triangles": 225,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 2113,
+      "sha256": "08aa642f86eaa5e40555232f970f71b109b334decdd41cfdf95672f908f33d53"
+    },
+    "-5_3": {
+      "buildings": 194,
+      "triangles": 6209,
+      "trees": 100,
+      "lights": 79,
+      "bytes": 48260,
+      "sha256": "12eb651d00f0961323cee4dced5715a0a72ea0e9e377151ff7e593e28d3e1e12"
+    },
+    "-5_4": {
+      "buildings": 137,
+      "triangles": 3550,
+      "trees": 43,
+      "lights": 46,
+      "bytes": 27794,
+      "sha256": "667db2f58d43dc4599c03e3e44c2730ef036737cb6fd928ef1f9bac2700952be"
+    },
+    "-5_5": {
+      "buildings": 24,
+      "triangles": 1421,
+      "trees": 3,
+      "lights": 16,
+      "bytes": 11993,
+      "sha256": "f09d5410f732a78ac2479012bf4a571048dbbb24777b397c8b17183fd27b2648"
+    },
+    "-5_6": {
+      "buildings": 17,
+      "triangles": 778,
+      "trees": 0,
+      "lights": 23,
+      "bytes": 6588,
+      "sha256": "1c68b904f2bd630823ff288753355314dbc7ce830680f4329e9f544a49387b12"
+    },
+    "-5_7": {
+      "buildings": 17,
+      "triangles": 445,
+      "trees": 0,
+      "lights": 59,
+      "bytes": 3794,
+      "sha256": "28a60710a1e4c02730dff40ab50dd02fd59dc90e745a900c9329163b28a99c70"
+    },
+    "-5_8": {
+      "buildings": 45,
+      "triangles": 3337,
+      "trees": 0,
+      "lights": 64,
+      "bytes": 25921,
+      "sha256": "e8847ee78105874290c1707f352ba4fde28cf3cbf976fcca7a84b38464049336"
+    },
+    "-5_9": {
+      "buildings": 41,
+      "triangles": 1928,
+      "trees": 16,
+      "lights": 24,
+      "bytes": 15287,
+      "sha256": "8c380ccf3d7a233cd08909a8b5a8461d79448cf96fc6fe906d5de969455d5062"
+    },
+    "-6_-1": {
+      "buildings": 1,
+      "triangles": 16,
+      "trees": 0,
+      "lights": 1,
+      "bytes": 230,
+      "sha256": "d0bc71cdf8e0f42eb2c0c69c2bc8ae9f27ae0b33fd7b65fc94dd2d26b9f04764"
+    },
+    "-6_-2": {
+      "buildings": 42,
+      "triangles": 1165,
+      "trees": 0,
+      "lights": 18,
+      "bytes": 8550,
+      "sha256": "e3752972f50d6c94a803d13ba2e46b3d320129ac129efc41cabc41758d7ae9ee"
+    },
+    "-6_-3": {
+      "buildings": 7,
+      "triangles": 141,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 1363,
+      "sha256": "c09a26c97cf72a6df3fb5142d0703aefab7696e4a946816a9f08405ffdb97a4c"
+    },
+    "-6_-4": {
+      "buildings": 19,
+      "triangles": 321,
+      "trees": 0,
+      "lights": 1,
+      "bytes": 3155,
+      "sha256": "7b15d92d6f384b3b657f8fb34a2c01cfa267197a12775478a42cc79c5285aee3"
+    },
+    "-6_0": {
+      "buildings": 36,
+      "triangles": 644,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 5280,
+      "sha256": "aebf913b2a4b4842db213966713d41bb19a867dd36143a43d577b5779ee647e2"
+    },
+    "-6_1": {
+      "buildings": 85,
+      "triangles": 1639,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 12900,
+      "sha256": "297ade536966f06fadd10d1569b7d6f5fceb51b21dc20d4ef4bc63131f5c44c2"
+    },
+    "-6_13": {
+      "buildings": 180,
+      "triangles": 6081,
+      "trees": 0,
+      "lights": 41,
+      "bytes": 51776,
+      "sha256": "9e9e78a5a21000a3b728920480da415114e33dc5b4a3fec31317973c679bb5d4"
+    },
+    "-6_14": {
+      "buildings": 308,
+      "triangles": 9513,
+      "trees": 0,
+      "lights": 43,
+      "bytes": 80673,
+      "sha256": "05bb429ac982499c6397d0c52286622c90efc6741ffa9177117e24617b74f8fd"
+    },
+    "-6_15": {
+      "buildings": 1,
+      "triangles": 10,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 217,
+      "sha256": "acda4576a1bc0024de0f72210f06a8d1136465f223e1ea74805b3a97d4abd402"
+    },
+    "-6_16": {
+      "buildings": 12,
+      "triangles": 282,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 2558,
+      "sha256": "f017ecc8d38be320ad3fbf08a1f16edb93c43b6e10c7000951b384ca74b09d2d"
+    },
+    "-6_17": {
+      "buildings": 1,
+      "triangles": 12,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 228,
+      "sha256": "c742e2b0100695e8da08f0b54b0c13c5129f9c88bce2fe1a784b32fc2da99557"
+    },
+    "-6_2": {
+      "buildings": 66,
+      "triangles": 1361,
+      "trees": 0,
+      "lights": 20,
+      "bytes": 11175,
+      "sha256": "23212bbb3328ef641088bc9fc7dbb312b77aedd1891ff4431cc31b192339ff73"
+    },
+    "-6_3": {
+      "buildings": 87,
+      "triangles": 3782,
+      "trees": 421,
+      "lights": 121,
+      "bytes": 30212,
+      "sha256": "24045b52b647eb75ca479263e5d0d7ddeb78ad9459775e94298ab032de3141be"
+    },
+    "-6_4": {
+      "buildings": 167,
+      "triangles": 5507,
+      "trees": 73,
+      "lights": 33,
+      "bytes": 43147,
+      "sha256": "f785c1423f3b3c096d4d0b793543d19ef9cca663bc366a015e67478696c47bf6"
+    },
+    "-6_5": {
+      "buildings": 246,
+      "triangles": 7580,
+      "trees": 240,
+      "lights": 76,
+      "bytes": 60429,
+      "sha256": "2715a6e7043af8e5954e7cf024e02b62cb952ee3ec4ce4653cdef0fe33a5deac"
+    },
+    "-6_6": {
+      "buildings": 114,
+      "triangles": 2798,
+      "trees": 15,
+      "lights": 19,
+      "bytes": 20978,
+      "sha256": "e448e408a24817941bf225e5823f89a1b80b34cd9520d99f3041251af0490de7"
+    },
+    "-6_7": {
+      "buildings": 36,
+      "triangles": 4585,
+      "trees": 0,
+      "lights": 47,
+      "bytes": 35407,
+      "sha256": "24a1bbb6a47e03a675aa6fe3229a15e49a9c8baf8f777fa6075cdfb1e0e17795"
+    },
+    "-6_8": {
+      "buildings": 57,
+      "triangles": 2863,
+      "trees": 0,
+      "lights": 81,
+      "bytes": 21576,
+      "sha256": "5adfcec7b36c282c904ba813691d8b1184e32504ec5c46cb2ee5543a65403c15"
+    },
+    "-6_9": {
+      "buildings": 64,
+      "triangles": 1682,
+      "trees": 0,
+      "lights": 55,
+      "bytes": 12198,
+      "sha256": "8fe9c39f4513bdc7e4863020b235506ea855af22f5b3595325f2703e95453cd0"
+    },
+    "-7_-2": {
+      "buildings": 273,
+      "triangles": 9457,
+      "trees": 60,
+      "lights": 38,
+      "bytes": 78344,
+      "sha256": "5b50a6cb5c6730e98fcfefff66fd8da4f7bbbe19ce3e01d542148f92a4ce83dc"
+    },
+    "-7_-3": {
+      "buildings": 159,
+      "triangles": 5288,
+      "trees": 2,
+      "lights": 30,
+      "bytes": 44168,
+      "sha256": "9445f39518df947b7daa630098f0d9f6d7dc4313999ba67fd33fd4eaa01e686b"
+    },
+    "-7_-4": {
+      "buildings": 16,
+      "triangles": 426,
+      "trees": 1,
+      "lights": 2,
+      "bytes": 3590,
+      "sha256": "d8d6ba43a2b9dede883ed558fdfe52e365abf4b92d8455bc90a0429e8e31245e"
+    },
+    "-7_1": {
+      "buildings": 122,
+      "triangles": 2475,
+      "trees": 0,
+      "lights": 9,
+      "bytes": 19634,
+      "sha256": "8d70894f06d702e17b3bfc38ecf945cc76b7bd28e1c4a3d3f26ab01821d406d7"
+    },
+    "-7_10": {
+      "buildings": 1,
+      "triangles": 45,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 501,
+      "sha256": "d09c00ce1436181357274f6e60646a03d5c4134d7035f10e24c70f653eddcfe6"
+    },
+    "-7_12": {
+      "buildings": 32,
+      "triangles": 1865,
+      "trees": 0,
+      "lights": 33,
+      "bytes": 13308,
+      "sha256": "23d52b42747704b1ff9b42bd0ec6beb93971eb16de91bf11e6ec8457f0518a5c"
+    },
+    "-7_13": {
+      "buildings": 192,
+      "triangles": 6656,
+      "trees": 0,
+      "lights": 46,
+      "bytes": 57609,
+      "sha256": "cda5df7cdf6b1d0b630a9564ba47043139f097064812bdffc4ec9e92327e77f6"
+    },
+    "-7_14": {
+      "buildings": 129,
+      "triangles": 4292,
+      "trees": 0,
+      "lights": 27,
+      "bytes": 37132,
+      "sha256": "97210c768c874e643ab37aa09c83e904ef43308193321ca995736689a87183e6"
+    },
+    "-7_15": {
+      "buildings": 51,
+      "triangles": 1802,
+      "trees": 0,
+      "lights": 4,
+      "bytes": 15799,
+      "sha256": "f06c92e398de259e57d1358332e3e8fffb71654ff95ccc4c1038a8cde48da5f0"
+    },
+    "-7_16": {
+      "buildings": 139,
+      "triangles": 3523,
+      "trees": 0,
+      "lights": 15,
+      "bytes": 30640,
+      "sha256": "26bb19feff8fb9cfe3121560933e069d324dbdb574a272d9132b4bbb78af3d03"
+    },
+    "-7_17": {
+      "buildings": 264,
+      "triangles": 7731,
+      "trees": 0,
+      "lights": 22,
+      "bytes": 66820,
+      "sha256": "23766821ebc48c301195d2876e333599cefed830dffec6ea46b21b04ec684d0f"
+    },
+    "-7_18": {
+      "buildings": 49,
+      "triangles": 2125,
+      "trees": 0,
+      "lights": 8,
+      "bytes": 18938,
+      "sha256": "fa8c2fa5e579aa7f5cb4321afe34a361fde5363472db88084721ca4b7c27ff44"
+    },
+    "-7_19": {
+      "buildings": 54,
+      "triangles": 1452,
+      "trees": 0,
+      "lights": 1,
+      "bytes": 12693,
+      "sha256": "ef745303ee1b78749597ea3e34b08c0a658f47dd22330f3d6cb5ba795f42c166"
+    },
+    "-7_2": {
+      "buildings": 248,
+      "triangles": 5724,
+      "trees": 283,
+      "lights": 140,
+      "bytes": 43737,
+      "sha256": "30c1025662a315732dec5ad7088b0b7df91d0745e15d67e335919432706545b2"
+    },
+    "-7_20": {
+      "buildings": 16,
+      "triangles": 451,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 3956,
+      "sha256": "767e201e9a79cf097c723abf00ded364deb3b5d7877492b382151ab246c0c935"
+    },
+    "-7_3": {
+      "buildings": 103,
+      "triangles": 4939,
+      "trees": 672,
+      "lights": 184,
+      "bytes": 36084,
+      "sha256": "7285563df54cb7e31f98c69739ec0aa80f32e90a30d94b852e0e77ec21a1eafb"
+    },
+    "-7_4": {
+      "buildings": 140,
+      "triangles": 4201,
+      "trees": 280,
+      "lights": 101,
+      "bytes": 31376,
+      "sha256": "bcadcd9d5b769da7febba7d57a8e609a422d1530525d5bd8565d443ed1fdc7b8"
+    },
+    "-7_5": {
+      "buildings": 193,
+      "triangles": 5476,
+      "trees": 256,
+      "lights": 77,
+      "bytes": 40799,
+      "sha256": "59384e03f209f24c0c4bcae814a67db6380a10fd321a76de1026ee3142144333"
+    },
+    "-7_6": {
+      "buildings": 173,
+      "triangles": 5052,
+      "trees": 57,
+      "lights": 47,
+      "bytes": 40664,
+      "sha256": "d1530d1144ddae65bec2a4d4621a289d40acd1118fa88fef497d4d64cc043900"
+    },
+    "-7_7": {
+      "buildings": 37,
+      "triangles": 5359,
+      "trees": 0,
+      "lights": 35,
+      "bytes": 40628,
+      "sha256": "b9e1c617a36d020f3bdc2f0d862be17c84ea7220607cca7dba11e9433ca44375"
+    },
+    "-7_8": {
+      "buildings": 48,
+      "triangles": 1839,
+      "trees": 0,
+      "lights": 69,
+      "bytes": 14361,
+      "sha256": "a409e7b27fa8f6c943a8e4f7f57ed780725ad96cea0ef0150a52d4913130bee6"
+    },
+    "-7_9": {
+      "buildings": 8,
+      "triangles": 316,
+      "trees": 0,
+      "lights": 1,
+      "bytes": 2628,
+      "sha256": "00ac65ad6f437b4ae602f8f013a995e5024c375d10408e8ba06a1dc588f55ead"
+    },
+    "-8_-1": {
+      "buildings": 1,
+      "triangles": 10,
+      "trees": 24,
+      "lights": 0,
+      "bytes": 324,
+      "sha256": "56374b6a8453792031269a67c2e9544d0ebde44790e56b4b9e50b6d3fe943bee"
+    },
+    "-8_-2": {
+      "buildings": 200,
+      "triangles": 6289,
+      "trees": 51,
+      "lights": 25,
+      "bytes": 51141,
+      "sha256": "ad07417149cb8e55579f8793d8607cd482d1a77191d6f83b297c80eb03640425"
+    },
+    "-8_-3": {
+      "buildings": 371,
+      "triangles": 12540,
+      "trees": 0,
+      "lights": 56,
+      "bytes": 100404,
+      "sha256": "ab9b989b1aab2e08462f91a220d1d1b39fd0ac24ff2501edba93f086a7fffe89"
+    },
+    "-8_-4": {
+      "buildings": 86,
+      "triangles": 2528,
+      "trees": 0,
+      "lights": 11,
+      "bytes": 21620,
+      "sha256": "e8fe3fae918792835dc3c05b0449e6fbbe51529c90f5d2e6b2aa3a4eb7ab2199"
+    },
+    "-8_-5": {
+      "buildings": 1,
+      "triangles": 39,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 446,
+      "sha256": "0dad9d118dc1f553f913b06d0d55144dc5156b0127102d4e530dcb8eb4425aca"
+    },
+    "-8_0": {
+      "buildings": 78,
+      "triangles": 1763,
+      "trees": 0,
+      "lights": 12,
+      "bytes": 14971,
+      "sha256": "550e9584dafbca81614ea53abe0482a5e48f1dac5fbfe43307de7bcf7b3ab09e"
+    },
+    "-8_1": {
+      "buildings": 58,
+      "triangles": 2831,
+      "trees": 0,
+      "lights": 31,
+      "bytes": 22789,
+      "sha256": "757825b8496f2faa05a565bea012d8369554420e748103e3b34113b52ab7e4bb"
+    },
+    "-8_11": {
+      "buildings": 3,
+      "triangles": 92,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 988,
+      "sha256": "9d14aa1b3ae992819ebda86de756d24bae13523328ff6353f765ec9e72b992c7"
+    },
+    "-8_12": {
+      "buildings": 90,
+      "triangles": 1949,
+      "trees": 0,
+      "lights": 27,
+      "bytes": 14258,
+      "sha256": "a5c573c950a9126ef8c49d4f3e324fa97f9d8512d32737c67c19ee34cca7694a"
+    },
+    "-8_13": {
+      "buildings": 205,
+      "triangles": 4915,
+      "trees": 0,
+      "lights": 63,
+      "bytes": 39892,
+      "sha256": "79d379de3458993b658b79ae00870c83a5a402f9e62f4239e3c2aa2f4f964fc4"
+    },
+    "-8_14": {
+      "buildings": 13,
+      "triangles": 353,
+      "trees": 0,
+      "lights": 1,
+      "bytes": 3187,
+      "sha256": "c588eb2f4e2e7484c8860bf71a379322666e1134ef6eedf0532943a447cf6c30"
+    },
+    "-8_15": {
+      "buildings": 25,
+      "triangles": 896,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 7707,
+      "sha256": "cef34ca9136e8d853236ab890cb9d4cb0475cfaeb511dc95b87c15f09396fdd2"
+    },
+    "-8_16": {
+      "buildings": 97,
+      "triangles": 3486,
+      "trees": 0,
+      "lights": 13,
+      "bytes": 30806,
+      "sha256": "bc423926462350f308add157e906717b7924d2f3408751ba4f061a769a562e1f"
+    },
+    "-8_17": {
+      "buildings": 215,
+      "triangles": 7100,
+      "trees": 0,
+      "lights": 26,
+      "bytes": 59954,
+      "sha256": "537952cf20dda7ba1da06d97778a5ae0028595c9cad64a6bcf6203c7bb74227b"
+    },
+    "-8_18": {
+      "buildings": 251,
+      "triangles": 7136,
+      "trees": 0,
+      "lights": 66,
+      "bytes": 62851,
+      "sha256": "2e7c58661ec2e681bce2332545bcce7cd1212f2696a39d3768b70dd771298a07"
+    },
+    "-8_19": {
+      "buildings": 132,
+      "triangles": 5208,
+      "trees": 0,
+      "lights": 35,
+      "bytes": 45116,
+      "sha256": "363efc9ff12b2e0edd0dd70759dd57ab559c495f504dcfe7e8e8f8d0be365789"
+    },
+    "-8_2": {
+      "buildings": 49,
+      "triangles": 1954,
+      "trees": 344,
+      "lights": 119,
+      "bytes": 14887,
+      "sha256": "b622043aaea6a5f1efd0d340665a2820818b5fb767cdee3d1ec432129247c44c"
+    },
+    "-8_20": {
+      "buildings": 37,
+      "triangles": 959,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 8359,
+      "sha256": "49d05dac80970e1532a8357bf398d6ab2361a75e6f6ec139d39f8dc116717474"
+    },
+    "-8_3": {
+      "buildings": 43,
+      "triangles": 1759,
+      "trees": 223,
+      "lights": 72,
+      "bytes": 14740,
+      "sha256": "786d482c45c5e6ad9885cca5addf79b13ceaa28354b2aef4e3f12df5bda73cd9"
+    },
+    "-8_4": {
+      "buildings": 171,
+      "triangles": 5588,
+      "trees": 223,
+      "lights": 81,
+      "bytes": 36215,
+      "sha256": "8e2d9cb9b223247f27c80879f392d1c43eaa63f964ae3f4e4f69633f589b79bb"
+    },
+    "-8_5": {
+      "buildings": 8,
+      "triangles": 538,
+      "trees": 0,
+      "lights": 28,
+      "bytes": 5046,
+      "sha256": "6d0480d8797faa250e050e478e9e36e1032c7b8f5f55dbcb49db4d645fd42441"
+    },
+    "-8_6": {
+      "buildings": 42,
+      "triangles": 1641,
+      "trees": 0,
+      "lights": 82,
+      "bytes": 13157,
+      "sha256": "77e69edb63a43a0e9b51a259c36c746cf6ba14ebc826a438576fc80a3d595c96"
+    },
+    "-8_7": {
+      "buildings": 42,
+      "triangles": 2456,
+      "trees": 0,
+      "lights": 41,
+      "bytes": 19176,
+      "sha256": "c29fded26d76643ba63483f117dcd4ad968d16792cad279c3c45f0e2abe65be0"
+    },
+    "-8_8": {
+      "buildings": 16,
+      "triangles": 1298,
+      "trees": 0,
+      "lights": 21,
+      "bytes": 9649,
+      "sha256": "2b749f9619664003b69cf216326aff293e2714d1aba39c6994a2c0fb940c378e"
+    },
+    "-9_-1": {
+      "buildings": 27,
+      "triangles": 766,
+      "trees": 0,
+      "lights": 10,
+      "bytes": 6619,
+      "sha256": "e69db2f39c420dc51f4efe0712acd604d4754dac5a674412e8f935abe7923d27"
+    },
+    "-9_-2": {
+      "buildings": 6,
+      "triangles": 128,
+      "trees": 0,
+      "lights": 1,
+      "bytes": 1291,
+      "sha256": "209aa7fe5c184a647dec85f6b2b0a53f382795adfa3a3c89920e356ff8900cf5"
+    },
+    "-9_-3": {
+      "buildings": 70,
+      "triangles": 2243,
+      "trees": 0,
+      "lights": 4,
+      "bytes": 18786,
+      "sha256": "203647b683d158ca75c6ae833a601656f17363a8723d1b9cf2ae22bd852dc165"
+    },
+    "-9_-4": {
+      "buildings": 24,
+      "triangles": 816,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 6698,
+      "sha256": "b99a5fcb175acde35688da781fad04eb4deae018f82e10bf476ec4dfe12306f7"
+    },
+    "-9_0": {
+      "buildings": 52,
+      "triangles": 1082,
+      "trees": 0,
+      "lights": 39,
+      "bytes": 9410,
+      "sha256": "296f903a5edb10177bd25b33169a953209447531b73fcedcccb148dd8065ce28"
+    },
+    "-9_1": {
+      "buildings": 43,
+      "triangles": 970,
+      "trees": 0,
+      "lights": 7,
+      "bytes": 8363,
+      "sha256": "e25d58a7d7e53b83fd11e82dd824b08ec8499756666c43d98816e37232c82add"
+    },
+    "-9_12": {
+      "buildings": 4,
+      "triangles": 73,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 759,
+      "sha256": "c14af6322cce33c499f26769696b364e7445ccc7b57b62d270194ab2b9390747"
+    },
+    "-9_13": {
+      "buildings": 85,
+      "triangles": 2768,
+      "trees": 0,
+      "lights": 29,
+      "bytes": 23689,
+      "sha256": "0bab328cd5450c250bf6997c9acd9b7429369f294cb609e2f6e27e8131b93d81"
+    },
+    "-9_16": {
+      "buildings": 1,
+      "triangles": 28,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 391,
+      "sha256": "6e1db74b1bb30da9fbfd0790e20dc8020d01bdfd6da1cfdbcaa0d38afc2999cb"
+    },
+    "-9_17": {
+      "buildings": 59,
+      "triangles": 2040,
+      "trees": 0,
+      "lights": 3,
+      "bytes": 17744,
+      "sha256": "d932615fd6418207f53903f5c9451db3b68e9c39cf6152eaf7ae072596108452"
+    },
+    "-9_18": {
+      "buildings": 54,
+      "triangles": 1996,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 17134,
+      "sha256": "7688b4ddd27153c0a326388ffb9b798112f20eb1b358cf91c3f1fa7b79c342df"
+    },
+    "-9_19": {
+      "buildings": 156,
+      "triangles": 6883,
+      "trees": 0,
+      "lights": 42,
+      "bytes": 59563,
+      "sha256": "e0f44ea09287cd2c410829e583faed88594155e397252d34f89f9a0e49f96272"
+    },
+    "-9_2": {
+      "buildings": 8,
+      "triangles": 840,
+      "trees": 12,
+      "lights": 34,
+      "bytes": 5819,
+      "sha256": "7f3f5b6104a32c57122fabe7397e09f2d0afa123cd8983db78cd352fa3d1c499"
+    },
+    "-9_20": {
+      "buildings": 232,
+      "triangles": 6096,
+      "trees": 0,
+      "lights": 2,
+      "bytes": 49178,
+      "sha256": "c0f079770eb58624edd64e800e28e6e2d36a74fed94f7ceed7372ae78effab0e"
+    },
+    "-9_21": {
+      "buildings": 26,
+      "triangles": 862,
+      "trees": 0,
+      "lights": 1,
+      "bytes": 7401,
+      "sha256": "cdff3fa4593362ad42dd3df5e25e73de6c3a34b86cb9b2c5c7ce2485798aa8ec"
+    },
+    "-9_4": {
+      "buildings": 113,
+      "triangles": 3613,
+      "trees": 0,
+      "lights": 5,
+      "bytes": 31097,
+      "sha256": "ea24039df7bfe10fb136619235d9bf4acbcdb4ff51c1507601eea3f19de3fa72"
+    },
+    "-9_5": {
+      "buildings": 86,
+      "triangles": 1640,
+      "trees": 0,
+      "lights": 4,
+      "bytes": 13921,
+      "sha256": "2571ebff3de69818a0ed787bfc4f96956635d9417f9a0afdc7d33cf3d5594365"
+    },
+    "-9_6": {
+      "buildings": 84,
+      "triangles": 3507,
+      "trees": 2,
+      "lights": 10,
+      "bytes": 28706,
+      "sha256": "90252c6400e7253d120040d2b16e05f06ebfc9eec902a81d2bb64639dfaba076"
+    },
+    "-9_7": {
+      "buildings": 31,
+      "triangles": 1467,
+      "trees": 12,
+      "lights": 28,
+      "bytes": 12057,
+      "sha256": "4659f2da112bd1be54c85c44a59070fd0c8a43b58eb695a14a8cc5c7f8dc0450"
+    },
+    "-9_8": {
+      "buildings": 12,
+      "triangles": 379,
+      "trees": 0,
+      "lights": 4,
+      "bytes": 2829,
+      "sha256": "ae6df95d92020bfdd04b93a5977958edae48d0264372781efad97e16370e9398"
+    },
+    "0_-1": {
+      "buildings": 74,
+      "triangles": 1140,
+      "trees": 194,
+      "lights": 12,
+      "bytes": 10887,
+      "sha256": "fe05cc1ee9ad4b0bf882a3428c4a5597699870e6db626867a4cb32821a006b8e"
+    },
+    "0_-2": {
+      "buildings": 82,
+      "triangles": 4593,
+      "trees": 694,
+      "lights": 137,
+      "bytes": 41381,
+      "sha256": "11900d11275c9829fb1ac39dc17dadee46e8cb9a1817354baeebb396531f6dd8"
+    },
+    "0_-3": {
+      "buildings": 252,
+      "triangles": 14537,
+      "trees": 272,
+      "lights": 105,
+      "bytes": 106292,
+      "sha256": "e260e6ac2aa044b3d9265710e985ac7737a40ba1d1df07d5fdd122dd59d815bb"
+    },
+    "0_-4": {
+      "buildings": 115,
+      "triangles": 4892,
+      "trees": 726,
+      "lights": 202,
+      "bytes": 38936,
+      "sha256": "f0bee2782cd17635b17f66a100cbe949cdf155f33ae306196e6d0a739a529007"
+    },
+    "0_-5": {
+      "buildings": 100,
+      "triangles": 4914,
+      "trees": 624,
+      "lights": 156,
+      "bytes": 43067,
+      "sha256": "73bf5d1e572fae780aa47f1fde1dd26604ea7bfa85901add710b3ecf85f51e3e"
+    },
+    "0_-6": {
+      "buildings": 88,
+      "triangles": 4080,
+      "trees": 617,
+      "lights": 160,
+      "bytes": 35143,
+      "sha256": "021d85942446b8992bdbe6685a53eeca3b2e2188c05a0a29b31db90aa7af4ec9"
+    },
+    "0_-7": {
+      "buildings": 110,
+      "triangles": 4512,
+      "trees": 685,
+      "lights": 104,
+      "bytes": 37243,
+      "sha256": "1602a3a8d0ae64cecae6ac398f24785f196f3b23986f988785fccda72e63d53e"
+    },
+    "0_-8": {
+      "buildings": 45,
+      "triangles": 1000,
+      "trees": 55,
+      "lights": 13,
+      "bytes": 8883,
+      "sha256": "b2e40a2b37f6c1d34be7d5e039bd6f39471be188c949e1a2ba829ce6e15806ae"
+    },
+    "0_0": {
+      "buildings": 33,
+      "triangles": 613,
+      "trees": 82,
+      "lights": 0,
+      "bytes": 5741,
+      "sha256": "be9c52b50ec517c4809d940c31102a5cb4712d2a656658df2491e4ba1a0ed927"
+    },
+    "0_1": {
+      "buildings": 139,
+      "triangles": 3089,
+      "trees": 137,
+      "lights": 28,
+      "bytes": 26773,
+      "sha256": "dc6f60d9253a848e9290b0ad775a0963f88639e8e0a6292c9fdc84556e771556"
+    },
+    "0_10": {
+      "buildings": 22,
+      "triangles": 499,
+      "trees": 8,
+      "lights": 37,
+      "bytes": 4872,
+      "sha256": "bf89ca488eaf861ad7a762e41da4090a226e52c360b913e7202a9235390dcabd"
+    },
+    "0_11": {
+      "buildings": 351,
+      "triangles": 8520,
+      "trees": 2,
+      "lights": 10,
+      "bytes": 68798,
+      "sha256": "c9b3f22d0a28fe00b2b6e051caf529afdf8606c0139d8a7d693019c32fbcaf48"
+    },
+    "0_12": {
+      "buildings": 171,
+      "triangles": 4576,
+      "trees": 0,
+      "lights": 5,
+      "bytes": 37392,
+      "sha256": "5f4ba31b9b6ea4f28196ecfe200c96ac2285c365753621f18d747deacb2a03ec"
+    },
+    "0_16": {
+      "buildings": 1,
+      "triangles": 19,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 271,
+      "sha256": "632bb7c772d1b1255689beb6365b2ec3fd8e52da2f1833adf96a4695f5d203cb"
+    },
+    "0_2": {
+      "buildings": 257,
+      "triangles": 11234,
+      "trees": 120,
+      "lights": 100,
+      "bytes": 86949,
+      "sha256": "aff52f8891317c8f4489f77d7aebc4ab45c7a532811aa8f2ae72ac6b67bc18ae"
+    },
+    "0_3": {
+      "buildings": 241,
+      "triangles": 17464,
+      "trees": 138,
+      "lights": 79,
+      "bytes": 136723,
+      "sha256": "978ca4dae4fdd9158d6cf258c1f4c26c3246891b0dea32c249c1b7164cc3b08a"
+    },
+    "0_4": {
+      "buildings": 310,
+      "triangles": 16879,
+      "trees": 140,
+      "lights": 117,
+      "bytes": 124627,
+      "sha256": "b230b4f0a7315f708b91741c9489f36b500e13e71089fd3dc49fc23ee2d974c2"
+    },
+    "0_5": {
+      "buildings": 189,
+      "triangles": 14079,
+      "trees": 507,
+      "lights": 136,
+      "bytes": 108161,
+      "sha256": "804ff5e320765f97286e64ed633c3f0be3c6d3d77f5a4f8b18bd8b16f2966501"
+    },
+    "0_6": {
+      "buildings": 254,
+      "triangles": 15354,
+      "trees": 569,
+      "lights": 142,
+      "bytes": 123325,
+      "sha256": "ef3d4f7fe5e9398b03466d8bf0464c9547bfd209d2a020a571f3adffabdf6bbc"
+    },
+    "0_7": {
+      "buildings": 329,
+      "triangles": 9589,
+      "trees": 544,
+      "lights": 165,
+      "bytes": 70531,
+      "sha256": "5348ec18410ae4e98af46b40480f229f396df576e8dd33a405c6d0caca8da1da"
+    },
+    "0_8": {
+      "buildings": 159,
+      "triangles": 8289,
+      "trees": 432,
+      "lights": 96,
+      "bytes": 64701,
+      "sha256": "a8598296a782d24e76c8136ceba7d89ede1c5d752ff5f8510f99fff5a9010aab"
+    },
+    "0_9": {
+      "buildings": 5,
+      "triangles": 113,
+      "trees": 362,
+      "lights": 9,
+      "bytes": 3008,
+      "sha256": "5900c7f3c12a9ab91a2872aa231af719d7446091d888078d684b33e4c1bcd1e8"
+    },
+    "10_-1": {
+      "buildings": 381,
+      "triangles": 8705,
+      "trees": 450,
+      "lights": 165,
+      "bytes": 66953,
+      "sha256": "3af363f49280472fd2dc69fcd76513c6072888be2e03ed6be9f71a101d0384b6"
+    },
+    "10_-2": {
+      "buildings": 191,
+      "triangles": 3954,
+      "trees": 215,
+      "lights": 35,
+      "bytes": 32689,
+      "sha256": "4f97b831e8c387c3862477f365dbd868d09993bcd604912d690d530b25ee99db"
+    },
+    "10_-3": {
+      "buildings": 1,
+      "triangles": 11,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 207,
+      "sha256": "5517102f2a736520f1ef99ebf5969fe3d19bf7dd86f08b73517b78d7d0ce8bf6"
+    },
+    "10_-4": {
+      "buildings": 8,
+      "triangles": 136,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 1392,
+      "sha256": "ec2422c5f93e942125e020590a522d108115513c8061de68b2aaed2a4ba19c75"
+    },
+    "10_-6": {
+      "buildings": 35,
+      "triangles": 1164,
+      "trees": 0,
+      "lights": 28,
+      "bytes": 10341,
+      "sha256": "401248224408580e1348e245b189908ca707414210bc5d81887d5d2d95c12794"
+    },
+    "10_-7": {
+      "buildings": 10,
+      "triangles": 262,
+      "trees": 0,
+      "lights": 3,
+      "bytes": 2400,
+      "sha256": "6a67cac418f7fc2721da239592480ce5ceee2c4c37fe8795d6907dbb4c243f70"
+    },
+    "10_0": {
+      "buildings": 505,
+      "triangles": 14769,
+      "trees": 253,
+      "lights": 98,
+      "bytes": 112436,
+      "sha256": "4389a3ff7812363ec80233441bf90867e44d6b6d64349360b47346cd33d8ee08"
+    },
+    "10_1": {
+      "buildings": 111,
+      "triangles": 4632,
+      "trees": 250,
+      "lights": 71,
+      "bytes": 38139,
+      "sha256": "19ebd20de1f99b7a31def6c30a445e7d34fd5f1c4db29fe4aa7bc6c1a815870e"
+    },
+    "10_11": {
+      "buildings": 45,
+      "triangles": 1237,
+      "trees": 2,
+      "lights": 17,
+      "bytes": 10915,
+      "sha256": "96837dda4ec4e197bcc1ada0e7c4d8c82183fa7bc3fdb74ec8ab60677c7bf385"
+    },
+    "10_12": {
+      "buildings": 21,
+      "triangles": 637,
+      "trees": 0,
+      "lights": 36,
+      "bytes": 5819,
+      "sha256": "9b55ea39fe690f481d30e4796d4b5cea77e9dcbc922e8fe76abc976cb3ec6564"
+    },
+    "10_13": {
+      "buildings": 63,
+      "triangles": 4414,
+      "trees": 17,
+      "lights": 72,
+      "bytes": 37014,
+      "sha256": "e72fc5cfe97446afef0c6df2f74145e404bb40cd672c163516f4ad01a1a40941"
+    },
+    "10_14": {
+      "buildings": 106,
+      "triangles": 4529,
+      "trees": 3,
+      "lights": 27,
+      "bytes": 38083,
+      "sha256": "b08ddf7f7c50e5ae91eb84c612c3efcd81edb9eb72d4401ac637a04d89275247"
+    },
+    "10_15": {
+      "buildings": 72,
+      "triangles": 2527,
+      "trees": 2,
+      "lights": 26,
+      "bytes": 20977,
+      "sha256": "200f382b41ec03dde78ef4c91df8d18b5ff353ef05a33bb5f25ec2fc12c44bd6"
+    },
+    "10_16": {
+      "buildings": 157,
+      "triangles": 6907,
+      "trees": 9,
+      "lights": 112,
+      "bytes": 54940,
+      "sha256": "62e176548bed0dda427d2a5123485cc1dc4d6bae1e7285a3547a6377ff0bc59d"
+    },
+    "10_17": {
+      "buildings": 80,
+      "triangles": 2337,
+      "trees": 0,
+      "lights": 33,
+      "bytes": 19781,
+      "sha256": "f4ffa399a15d873b2644972dae73de8f973e83d7cc3e219e58c6c4235eb9432f"
+    },
+    "10_18": {
+      "buildings": 73,
+      "triangles": 842,
+      "trees": 0,
+      "lights": 25,
+      "bytes": 4528,
+      "sha256": "a5199b0a9462e42d8c7b7b820cfbdda40a81e3596c0bd32e8424593f63dc0913"
+    },
+    "10_19": {
+      "buildings": 22,
+      "triangles": 887,
+      "trees": 0,
+      "lights": 14,
+      "bytes": 7761,
+      "sha256": "75c87b9ea4c71a18fd998cb4de7d1e538d29317bd776ac1e56a25ccfdb9c705d"
+    },
+    "10_2": {
+      "buildings": 73,
+      "triangles": 4325,
+      "trees": 70,
+      "lights": 61,
+      "bytes": 33562,
+      "sha256": "0e15efa80af4714d34008ee412b248d83939e1aa5d90ab9decfce9a9bf7dd8fe"
+    },
+    "10_3": {
+      "buildings": 1,
+      "triangles": 15,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 235,
+      "sha256": "4124bccfe0aa34b9abe91a9bcaf5e083197dd33e787e2d1645a80adb30ce91a0"
+    },
+    "10_4": {
+      "buildings": 13,
+      "triangles": 178,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 1526,
+      "sha256": "0a53cc37e23e55074643657b63eb643a519bc01740ca18c522d4be4cee3b2328"
+    },
+    "10_5": {
+      "buildings": 27,
+      "triangles": 588,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 5052,
+      "sha256": "f83c93eabb1ac4c1c8602b769eb4e87d262ffe29bfd4f12e0aeef16ca6e922b6"
+    },
+    "10_6": {
+      "buildings": 145,
+      "triangles": 4602,
+      "trees": 20,
+      "lights": 37,
+      "bytes": 39542,
+      "sha256": "2c09ca28974b9a11d495b65ed84934fd7a446e9e5fe4c4f895176120e94c25f1"
+    },
+    "10_7": {
+      "buildings": 220,
+      "triangles": 5975,
+      "trees": 78,
+      "lights": 50,
+      "bytes": 49338,
+      "sha256": "3830dfa8ce9150d8139262fddaa6415bdf0bd52a0a5e49b6d4502ae50ed28be4"
+    },
+    "10_8": {
+      "buildings": 43,
+      "triangles": 995,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 8589,
+      "sha256": "c597f1a888dc87ac384a651391d37750a3cec51875807e82ed0a2d6d76bd41b8"
+    },
+    "10_9": {
+      "buildings": 45,
+      "triangles": 742,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 5946,
+      "sha256": "393a88dde3ad01339b64ce0b16e3c6c60d035e582b52fdf61bf9278ea5b8d885"
+    },
+    "11_-1": {
+      "buildings": 407,
+      "triangles": 11565,
+      "trees": 108,
+      "lights": 61,
+      "bytes": 90877,
+      "sha256": "d1832beec6e4143fce4dc83307950b9e980a5bb71438a8d34de2919b340e98ad"
+    },
+    "11_-2": {
+      "buildings": 45,
+      "triangles": 1067,
+      "trees": 8,
+      "lights": 6,
+      "bytes": 9462,
+      "sha256": "85d055811df54fdff372cd7ba7cb9bf85a89df2883b641a424fdf1d73e84f3d4"
+    },
+    "11_-4": {
+      "buildings": 2,
+      "triangles": 51,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 591,
+      "sha256": "9ece178d53049674931a3590852aab1c616254cb5e52a88f9ce052d77fa94353"
+    },
+    "11_-5": {
+      "buildings": 4,
+      "triangles": 135,
+      "trees": 0,
+      "lights": 5,
+      "bytes": 1394,
+      "sha256": "dfc4892bd296c5d597c76cdc2e65e7d237344957a622401fc88eaeebc18071b5"
+    },
+    "11_-6": {
+      "buildings": 99,
+      "triangles": 2533,
+      "trees": 0,
+      "lights": 20,
+      "bytes": 21380,
+      "sha256": "a4fe4baae4dd7eafb439a1b8e854ab13028744c967703370ce643b761dcec7f0"
+    },
+    "11_-7": {
+      "buildings": 5,
+      "triangles": 79,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 848,
+      "sha256": "e4227aab87d70f9e4d872bac0bc2c1b14f682a290b74501cd8d3a175bcf67793"
+    },
+    "11_0": {
+      "buildings": 233,
+      "triangles": 6288,
+      "trees": 48,
+      "lights": 43,
+      "bytes": 48191,
+      "sha256": "0b3c07d03c75317b4bb8123a543e4bb5dd560be427e501ee9016dae5cdc41576"
+    },
+    "11_1": {
+      "buildings": 131,
+      "triangles": 4714,
+      "trees": 162,
+      "lights": 41,
+      "bytes": 37273,
+      "sha256": "ba98d74744c310bff63c82cd327883b6711fb8736e8c3ef15c59c8b543a1b047"
+    },
+    "11_11": {
+      "buildings": 324,
+      "triangles": 8680,
+      "trees": 36,
+      "lights": 59,
+      "bytes": 70430,
+      "sha256": "b78848cdb4ef82d6dd398ed9d08bb6ceb50bc1ad38956b87c8041570ff9c1efb"
+    },
+    "11_12": {
+      "buildings": 114,
+      "triangles": 3715,
+      "trees": 0,
+      "lights": 8,
+      "bytes": 30400,
+      "sha256": "7466568ec758aa494c7edc2b92185e236fb9138c43806d945673f4b99219252d"
+    },
+    "11_13": {
+      "buildings": 18,
+      "triangles": 1496,
+      "trees": 0,
+      "lights": 4,
+      "bytes": 12022,
+      "sha256": "9e98e526f7123c3c6b0f4e8989145a727250da67ba20c33e3ef57974db3084fd"
+    },
+    "11_14": {
+      "buildings": 21,
+      "triangles": 1009,
+      "trees": 0,
+      "lights": 27,
+      "bytes": 8241,
+      "sha256": "aea939c1edcf9cb53cbbb7b92cc20e2645f4991a9d684659a839f7c76c9e8b85"
+    },
+    "11_15": {
+      "buildings": 19,
+      "triangles": 2966,
+      "trees": 0,
+      "lights": 94,
+      "bytes": 24194,
+      "sha256": "4328b3546371150a8bd6a895480c96440853e1ea494f3f9756e5cdfb2e9991ae"
+    },
+    "11_16": {
+      "buildings": 25,
+      "triangles": 1151,
+      "trees": 0,
+      "lights": 21,
+      "bytes": 9430,
+      "sha256": "08d03744fe0a677da81dc952758932c1247b40e978c63bc75654d3b7a73c597c"
+    },
+    "11_17": {
+      "buildings": 42,
+      "triangles": 1409,
+      "trees": 0,
+      "lights": 3,
+      "bytes": 11887,
+      "sha256": "2b62dd3eb88fbefb2379d4a9158a3631c97fdb6937a4abd1aabbaa928de817a1"
+    },
+    "11_18": {
+      "buildings": 58,
+      "triangles": 1841,
+      "trees": 0,
+      "lights": 12,
+      "bytes": 15126,
+      "sha256": "dabc10e137541453e7cf043dd3108b40ed22892d1c45c36dc655f08b001bfcea"
+    },
+    "11_2": {
+      "buildings": 99,
+      "triangles": 3748,
+      "trees": 379,
+      "lights": 62,
+      "bytes": 31710,
+      "sha256": "f524161c00e7eb7c7da3d9359bd7d4211d441db4e45bdfdaf80813d0d963c2b8"
+    },
+    "11_3": {
+      "buildings": 65,
+      "triangles": 2052,
+      "trees": 0,
+      "lights": 1,
+      "bytes": 17143,
+      "sha256": "eef85597c68274d487650f2372b390b5d56f4b1b7ba124bda17f4ff73bad79dd"
+    },
+    "11_5": {
+      "buildings": 86,
+      "triangles": 2240,
+      "trees": 0,
+      "lights": 15,
+      "bytes": 19225,
+      "sha256": "d07c664f8c9b522cf004ea7ab2cd1295809387549766e35b2799d05229912c33"
+    },
+    "11_6": {
+      "buildings": 368,
+      "triangles": 10457,
+      "trees": 44,
+      "lights": 61,
+      "bytes": 87820,
+      "sha256": "ad6e3be32e3e633deb9254b3ac1690395a32d8682ab935f8f1ecdd66012ec847"
+    },
+    "11_7": {
+      "buildings": 23,
+      "triangles": 698,
+      "trees": 0,
+      "lights": 2,
+      "bytes": 6312,
+      "sha256": "702bf27bfd2c32858c070eab66d30a1b89c7d6ad1a88d4cae06b8b338f25b480"
+    },
+    "11_8": {
+      "buildings": 32,
+      "triangles": 545,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 5141,
+      "sha256": "588f02d0212b3cb81dcb49b424ef0154dfc901389129394f19aa78b8ef780652"
+    },
+    "12_-1": {
+      "buildings": 488,
+      "triangles": 15772,
+      "trees": 100,
+      "lights": 82,
+      "bytes": 125050,
+      "sha256": "eb2336720d7614e69aad7b2c214938f9e3001753288678b0539b51604918faca"
+    },
+    "12_-2": {
+      "buildings": 250,
+      "triangles": 8984,
+      "trees": 39,
+      "lights": 70,
+      "bytes": 75942,
+      "sha256": "90be794c72062cd69d60b549bbd28342284c6c7bea210e9971f577080740b878"
+    },
+    "12_-3": {
+      "buildings": 90,
+      "triangles": 2667,
+      "trees": 3,
+      "lights": 10,
+      "bytes": 22203,
+      "sha256": "ba61a86758a485495cf23f2b59de7163bdf35eaa5225ac12ef5ce1a6a02fb015"
+    },
+    "12_-4": {
+      "buildings": 7,
+      "triangles": 129,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 1289,
+      "sha256": "9a17522c4420163264a17e8358cecc1a59eb5a5aab2df41fac4603c9d9f0a4d7"
+    },
+    "12_-5": {
+      "buildings": 3,
+      "triangles": 41,
+      "trees": 0,
+      "lights": 10,
+      "bytes": 574,
+      "sha256": "b1a2c8770621ab82f2bbe8a9a20cd6ac6c1030df61d119569d7b4ced72983443"
+    },
+    "12_0": {
+      "buildings": 134,
+      "triangles": 6013,
+      "trees": 31,
+      "lights": 52,
+      "bytes": 47871,
+      "sha256": "690d4393047fe1dd24ef8a949b8f4887ff2939c5107eb5d12cf70e2eaaf782d8"
+    },
+    "12_1": {
+      "buildings": 61,
+      "triangles": 1346,
+      "trees": 102,
+      "lights": 0,
+      "bytes": 11835,
+      "sha256": "dd0909ac6ef0b8fefba5900bb5d2e541f28a898e05adbd2452eb2889ba20ff63"
+    },
+    "12_10": {
+      "buildings": 20,
+      "triangles": 544,
+      "trees": 0,
+      "lights": 4,
+      "bytes": 5103,
+      "sha256": "6422018c3ea978973627ab8d13c47ce88ea64232b9177cf656f60ac6e8233356"
+    },
+    "12_11": {
+      "buildings": 146,
+      "triangles": 3870,
+      "trees": 0,
+      "lights": 31,
+      "bytes": 30949,
+      "sha256": "df16d3e227ec54783bf11a31289fe21414021d469a8aa9b725afa5180560c168"
+    },
+    "12_12": {
+      "buildings": 10,
+      "triangles": 214,
+      "trees": 0,
+      "lights": 1,
+      "bytes": 2046,
+      "sha256": "ae423cdfaca4419fdc5c6435c47b2fb7c13f2556cb13c0d6516510467d19a4e1"
+    },
+    "12_13": {
+      "buildings": 6,
+      "triangles": 98,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 923,
+      "sha256": "31e82d7769c3d469cc569a7fb9a2c5a38227e190b0579b2199e96ba38a61aa51"
+    },
+    "12_2": {
+      "buildings": 76,
+      "triangles": 1998,
+      "trees": 748,
+      "lights": 25,
+      "bytes": 18897,
+      "sha256": "a7caba925a662be3eed4693d2c3f3d3c586365095cafb0f15409462d3abe1935"
+    },
+    "12_3": {
+      "buildings": 282,
+      "triangles": 4209,
+      "trees": 7,
+      "lights": 9,
+      "bytes": 29846,
+      "sha256": "fddd12ae8a2539372c93bec0866e293ebaf3c1ba48550dcb1f4ad2e10f20e20d"
+    },
+    "12_5": {
+      "buildings": 70,
+      "triangles": 1796,
+      "trees": 0,
+      "lights": 3,
+      "bytes": 15468,
+      "sha256": "70df9da859ab17a2c6819676984de031fa010ab55ad12dd0c1d89dab00999ae9"
+    },
+    "12_6": {
+      "buildings": 86,
+      "triangles": 2202,
+      "trees": 3,
+      "lights": 10,
+      "bytes": 19357,
+      "sha256": "d2d620ffe9295f45fab271cf167ec10bbc774409e73d8a34c8f052894034eda9"
+    },
+    "12_7": {
+      "buildings": 39,
+      "triangles": 1258,
+      "trees": 0,
+      "lights": 1,
+      "bytes": 11315,
+      "sha256": "5c7f1cb04661206a6c8e3d8b61e47de2ee9ca0310b93139c9ae624cb43dbf582"
+    },
+    "12_8": {
+      "buildings": 9,
+      "triangles": 209,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 2016,
+      "sha256": "f16122493d720327f5e27bf45aae0d32c46185532ee01bac59e3eb0ab44b6723"
+    },
+    "12_9": {
+      "buildings": 17,
+      "triangles": 449,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 3933,
+      "sha256": "5cdbcf9fab1433856fe1d49ea1186072eabef677df1819ee96357c6cc3bc5ead"
+    },
+    "13_-1": {
+      "buildings": 127,
+      "triangles": 4078,
+      "trees": 59,
+      "lights": 37,
+      "bytes": 31912,
+      "sha256": "2c137a8c67a9198c55a056e828e8868103056cbbb145aa3a5e8d157a4f0bd05e"
+    },
+    "13_-2": {
+      "buildings": 216,
+      "triangles": 6230,
+      "trees": 19,
+      "lights": 47,
+      "bytes": 50759,
+      "sha256": "dcdc67556473033ddada8a62e28ffd30f3735fe90f6e41913f067ac3451174aa"
+    },
+    "13_-3": {
+      "buildings": 254,
+      "triangles": 7942,
+      "trees": 16,
+      "lights": 45,
+      "bytes": 64476,
+      "sha256": "c30783c281cd72eb32d394f3c1b2425963baf407ce7861ba74dd6eae07af0a1c"
+    },
+    "13_-4": {
+      "buildings": 418,
+      "triangles": 5955,
+      "trees": 0,
+      "lights": 31,
+      "bytes": 35317,
+      "sha256": "9f859f766c28b30db3968a198bbe303c7e45b65655be66329943a9553adf960c"
+    },
+    "13_-5": {
+      "buildings": 114,
+      "triangles": 3482,
+      "trees": 0,
+      "lights": 27,
+      "bytes": 29790,
+      "sha256": "9ec439993ed2290278e071f30a0761c3b20b809529af7aa05f514577cc0ad04d"
+    },
+    "13_0": {
+      "buildings": 35,
+      "triangles": 1024,
+      "trees": 0,
+      "lights": 22,
+      "bytes": 7290,
+      "sha256": "89300500aaff0a1c9300e1f6851e53a895e6c7e910cdbd8266fc6b463cc0bd65"
+    },
+    "13_11": {
+      "buildings": 1,
+      "triangles": 20,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 295,
+      "sha256": "71b5038bef7c4d3682861debaf4a2cea6d0c711183d21c578a0ece42689dddcc"
+    },
+    "13_18": {
+      "buildings": 2,
+      "triangles": 72,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 729,
+      "sha256": "7e22836945803dec5dd5b5d156441c77289ec6b943c262fd9116db079ababb0f"
+    },
+    "13_19": {
+      "buildings": 14,
+      "triangles": 597,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 5327,
+      "sha256": "483bc86ff8d630e649203bc360ea5bc1f16773dbb0c1d0d9ecc60da1c02c07c5"
+    },
+    "13_2": {
+      "buildings": 7,
+      "triangles": 963,
+      "trees": 248,
+      "lights": 14,
+      "bytes": 8753,
+      "sha256": "c9f917abe1dbb779b4207e08840623d8e4a6a9385408e4d90d89119f70467903"
+    },
+    "13_20": {
+      "buildings": 17,
+      "triangles": 474,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 4337,
+      "sha256": "10eb5fba7bbe6aaef9fc2e774413982fae614883395975b47ef1590ea3440c0c"
+    },
+    "13_21": {
+      "buildings": 2,
+      "triangles": 38,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 477,
+      "sha256": "6499d08b197988cb82540bb8a640bd23191a40ba5fbd31cd41df35f83a26dd49"
+    },
+    "13_3": {
+      "buildings": 4,
+      "triangles": 508,
+      "trees": 0,
+      "lights": 37,
+      "bytes": 4045,
+      "sha256": "2fddf92fcb356574a4f09d405f29970390b914ae4b9a33229cc6e31dc1d1502a"
+    },
+    "13_4": {
+      "buildings": 2,
+      "triangles": 44,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 521,
+      "sha256": "ae6a31cdad3cdc3fef5ecc5f26dbae071734046699b07f84f0f8c912eae6daef"
+    },
+    "13_5": {
+      "buildings": 14,
+      "triangles": 389,
+      "trees": 109,
+      "lights": 0,
+      "bytes": 4031,
+      "sha256": "13d8085e21b4ac2e4437403634117b43d36bcc9afab96160ae8caa782d8d9a04"
+    },
+    "13_7": {
+      "buildings": 13,
+      "triangles": 249,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 2374,
+      "sha256": "d6ee55c91cfc61a0beeb565b71ebd56fd889c9cb3e8cfac29d59db985c7fdb50"
+    },
+    "13_8": {
+      "buildings": 25,
+      "triangles": 479,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 4400,
+      "sha256": "f0bac5cd2de5d363a6099cbda0580963757441fceed0944eeb7dfd873de6a0ab"
+    },
+    "13_9": {
+      "buildings": 1,
+      "triangles": 54,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 470,
+      "sha256": "fc031b782d93b4b57f1db314ebf596acb7ef1a34fb7c00b0c1c00795cc61f060"
+    },
+    "14_-1": {
+      "buildings": 30,
+      "triangles": 867,
+      "trees": 36,
+      "lights": 8,
+      "bytes": 7652,
+      "sha256": "ee3b85178aaf2d3082d5e9b2ebdd39d20904dba2966808307186a02db1bc812a"
+    },
+    "14_-2": {
+      "buildings": 7,
+      "triangles": 194,
+      "trees": 1,
+      "lights": 0,
+      "bytes": 1939,
+      "sha256": "42a6154ca0eeb269ee22e78d1349ef453c8ca57782696e3ec4cc7b0f44762ceb"
+    },
+    "14_-3": {
+      "buildings": 42,
+      "triangles": 1478,
+      "trees": 11,
+      "lights": 16,
+      "bytes": 11907,
+      "sha256": "705bb91d10fdfce09a84819733ba6b3ae827a8dac606efcd971de9877e5448bb"
+    },
+    "14_-4": {
+      "buildings": 46,
+      "triangles": 1403,
+      "trees": 0,
+      "lights": 13,
+      "bytes": 12100,
+      "sha256": "a5fc963536c41e6e9d7343552a2bba8011daae4c158a8dc666ef0c84e4ed61a2"
+    },
+    "14_-5": {
+      "buildings": 57,
+      "triangles": 1514,
+      "trees": 0,
+      "lights": 9,
+      "bytes": 12954,
+      "sha256": "53b87a112a26d78c3fff9ccc02215d8708725be137096242ac7b41e70fde134f"
+    },
+    "14_0": {
+      "buildings": 68,
+      "triangles": 4239,
+      "trees": 6,
+      "lights": 26,
+      "bytes": 36239,
+      "sha256": "27824a7f7a37ab82c9d4bdde2b13e37d3f99dd38bd1697ac0d661f63b47be9b8"
+    },
+    "14_10": {
+      "buildings": 2,
+      "triangles": 32,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 388,
+      "sha256": "b27d35a1f4207d5cb6e5805c808fe667529f56dd04b304324a57d69b2f3cef98"
+    },
+    "14_11": {
+      "buildings": 12,
+      "triangles": 282,
+      "trees": 0,
+      "lights": 3,
+      "bytes": 2648,
+      "sha256": "e0a7c301a23ff96124f3ebbb1cdeafa3276f67646d368fd23e3f90a567951070"
+    },
+    "14_19": {
+      "buildings": 4,
+      "triangles": 111,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 1101,
+      "sha256": "3bc6cd14921edcb0008c04ea31d22a7ea793838bb51329dab60e82a18bca70d0"
+    },
+    "14_2": {
+      "buildings": 37,
+      "triangles": 1192,
+      "trees": 8,
+      "lights": 20,
+      "bytes": 9059,
+      "sha256": "9b68d1bc553aec52d7f80960d31da9807e7c9342c09d73e336ac6a75cfa0f93f"
+    },
+    "14_20": {
+      "buildings": 19,
+      "triangles": 603,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 5439,
+      "sha256": "7d06062a5ca9543d2a921605bf63e5cd347d9b0ba464a6db59115787cd66129b"
+    },
+    "14_3": {
+      "buildings": 2,
+      "triangles": 32,
+      "trees": 0,
+      "lights": 27,
+      "bytes": 472,
+      "sha256": "8b96728a04e7b78455082dd146b72e066820fb8327ca99e98c6e273d6f86085b"
+    },
+    "14_7": {
+      "buildings": 1,
+      "triangles": 11,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 225,
+      "sha256": "fde3966b6b743e6dc6b220052f8d9dfb810284ef116b207113e1269308d1c06c"
+    },
+    "14_8": {
+      "buildings": 7,
+      "triangles": 174,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 1698,
+      "sha256": "99b1d07150e737fc86bef366bfc4725d062b7282c3a31af453c319f504d313cf"
+    },
+    "15_-1": {
+      "buildings": 113,
+      "triangles": 4039,
+      "trees": 4,
+      "lights": 39,
+      "bytes": 31623,
+      "sha256": "abe6c17f23cf0e95c350e4bd1c7cc14223ea70972f07a74a50870096b75d5ebb"
+    },
+    "15_-4": {
+      "buildings": 34,
+      "triangles": 660,
+      "trees": 0,
+      "lights": 3,
+      "bytes": 6127,
+      "sha256": "b9a3cccb5234cb4232d9d9bb18b4223af27eb4b606d33f5633ac845ca4d82c37"
+    },
+    "15_-5": {
+      "buildings": 2,
+      "triangles": 185,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 1670,
+      "sha256": "08316620229bd862e23767d85ede64bba4d71a51cce3bba5a126b34e95d32639"
+    },
+    "15_0": {
+      "buildings": 199,
+      "triangles": 8609,
+      "trees": 4,
+      "lights": 54,
+      "bytes": 69804,
+      "sha256": "0f7bbc31f550b102571519ed164ad1596e5cf52643350d89f7c2b089fd9ef1aa"
+    },
+    "15_2": {
+      "buildings": 4,
+      "triangles": 174,
+      "trees": 0,
+      "lights": 5,
+      "bytes": 1379,
+      "sha256": "7da857267739e1ed6fda1928739786644548b0f78d2d6019ba8764c35bdbdb96"
+    },
+    "16_-1": {
+      "buildings": 218,
+      "triangles": 6554,
+      "trees": 0,
+      "lights": 72,
+      "bytes": 53775,
+      "sha256": "d7745ab343c81e3a87b073cbd1b6c478729f987d99cf99be0238783bf716a232"
+    },
+    "16_-2": {
+      "buildings": 2,
+      "triangles": 20,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 238,
+      "sha256": "bf83273da7c766ed5429774c75dfe6be5686d179fb257583dc8304ad9e96816e"
+    },
+    "16_-4": {
+      "buildings": 56,
+      "triangles": 1593,
+      "trees": 0,
+      "lights": 5,
+      "bytes": 14408,
+      "sha256": "7fd72d8841fd76d939716dbbb9f25c5471a0094395e024b0f510046b988b5864"
+    },
+    "16_-5": {
+      "buildings": 19,
+      "triangles": 742,
+      "trees": 0,
+      "lights": 5,
+      "bytes": 6082,
+      "sha256": "417601fa7a3e8b815a03921ccc14f732d6b0a9e6358b4876223e347d50034ce0"
+    },
+    "16_0": {
+      "buildings": 98,
+      "triangles": 3296,
+      "trees": 0,
+      "lights": 31,
+      "bytes": 28498,
+      "sha256": "9d6b9b2eb32bed8f1044c77825d8adb802031ce13578efbaf95c6f5d7fe33521"
+    },
+    "17_-1": {
+      "buildings": 173,
+      "triangles": 5473,
+      "trees": 0,
+      "lights": 40,
+      "bytes": 46321,
+      "sha256": "342e8e7e3f595343ee7f5ee7846ef4b706352b19213b3909ef9a639e6f3a8d5f"
+    },
+    "17_-2": {
+      "buildings": 48,
+      "triangles": 1490,
+      "trees": 1,
+      "lights": 6,
+      "bytes": 13189,
+      "sha256": "df9309cf81399704aa510f54e520c915c7b1110b8530db24b7b5f52b25ca64f4"
+    },
+    "17_-3": {
+      "buildings": 2,
+      "triangles": 107,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 1124,
+      "sha256": "834657af3e05af7405171b40bc50efc474929d4e48bc5f3985bf60171a2a7d55"
+    },
+    "17_-4": {
+      "buildings": 21,
+      "triangles": 575,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 5293,
+      "sha256": "cc0bc3291e278f354e408370df6405d29c9bd4f03b2430cb039c2464decea09e"
+    },
+    "17_0": {
+      "buildings": 140,
+      "triangles": 4834,
+      "trees": 0,
+      "lights": 29,
+      "bytes": 40789,
+      "sha256": "610af7d4ffe3cb45580c869c404fcaafa9bbf62b6314823ecfa6b99103560f44"
+    },
+    "18_0": {
+      "buildings": 1,
+      "triangles": 19,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 302,
+      "sha256": "8e6cc54904f163081b258e5467458979636e5acab73be9b2ed6f4c4e918b9f44"
+    },
+    "19_0": {
+      "buildings": 6,
+      "triangles": 247,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 2230,
+      "sha256": "0fc637af5cc1cf6c22ee6a9c541f7fd18b7dfd002b94f9adb42ec767f62ad421"
+    },
+    "1_-1": {
+      "buildings": 192,
+      "triangles": 7042,
+      "trees": 149,
+      "lights": 88,
+      "bytes": 56775,
+      "sha256": "1d60014220b1c0b28eb6b754992375572e8decfc3bd66b1e9ba660bbc5d7638c"
+    },
+    "1_-2": {
+      "buildings": 40,
+      "triangles": 2765,
+      "trees": 122,
+      "lights": 64,
+      "bytes": 23051,
+      "sha256": "2362646af6da04700db232c0456ce711e2d5f587473fa06722c46a89e63375f7"
+    },
+    "1_-3": {
+      "buildings": 112,
+      "triangles": 5636,
+      "trees": 164,
+      "lights": 110,
+      "bytes": 46040,
+      "sha256": "98aed0a629fe4658377b6d43b6780f2b3b94a6e1232f6881d7f48dd4350e25c7"
+    },
+    "1_-4": {
+      "buildings": 142,
+      "triangles": 5364,
+      "trees": 763,
+      "lights": 194,
+      "bytes": 44178,
+      "sha256": "19e8642c0ab6416cd10f69dc45b079d3c331faa914f414aa6b1e4037ce92421e"
+    },
+    "1_-5": {
+      "buildings": 159,
+      "triangles": 6232,
+      "trees": 455,
+      "lights": 138,
+      "bytes": 51421,
+      "sha256": "3d5a0777aa54c0de05a222a4e7d9d8c0685481d19e8c6c1b82a46bacfc53cb4b"
+    },
+    "1_-6": {
+      "buildings": 136,
+      "triangles": 4929,
+      "trees": 708,
+      "lights": 179,
+      "bytes": 41311,
+      "sha256": "2d283b5818cb710e623e9724e27d6762405d51e046f677344e717a6575ddcb24"
+    },
+    "1_-7": {
+      "buildings": 166,
+      "triangles": 6052,
+      "trees": 572,
+      "lights": 129,
+      "bytes": 52404,
+      "sha256": "19c886b55501364f982e44e765b9da799f22e07e81dceff6c0fbb0fe24ddb767"
+    },
+    "1_-8": {
+      "buildings": 53,
+      "triangles": 1497,
+      "trees": 86,
+      "lights": 60,
+      "bytes": 13716,
+      "sha256": "6f109243fcfb30cffdab244c7f719923e4328ea02a44371f2e7966b41ca50522"
+    },
+    "1_-9": {
+      "buildings": 3,
+      "triangles": 102,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 1030,
+      "sha256": "dac130fdef58725e7bcf9213f436a0a144a6dad2b7ac35f6dc77869651107866"
+    },
+    "1_0": {
+      "buildings": 58,
+      "triangles": 1662,
+      "trees": 86,
+      "lights": 35,
+      "bytes": 14671,
+      "sha256": "5ffa1b86972e804f7af825589819ead3ac41cdfb2af3449b5b5a7406f9128cd4"
+    },
+    "1_1": {
+      "buildings": 80,
+      "triangles": 3264,
+      "trees": 402,
+      "lights": 137,
+      "bytes": 29501,
+      "sha256": "afc7b1c80ef466df9772f831033b76085862bb8cccfdfe740740d62aa9e0e7f8"
+    },
+    "1_10": {
+      "buildings": 10,
+      "triangles": 349,
+      "trees": 44,
+      "lights": 40,
+      "bytes": 3472,
+      "sha256": "d5ab33f046790ad12299eb9d75f4b4d4b8c97e2b8e1c846ff713ee2e56c22124"
+    },
+    "1_11": {
+      "buildings": 316,
+      "triangles": 8201,
+      "trees": 0,
+      "lights": 40,
+      "bytes": 66577,
+      "sha256": "367338cdc4d43bc567f7047833992675e4d03b6144ebf6b09fdf5c0a05bb943e"
+    },
+    "1_12": {
+      "buildings": 175,
+      "triangles": 4846,
+      "trees": 0,
+      "lights": 8,
+      "bytes": 38992,
+      "sha256": "7829255128133637c91250906c570b95e37e4ca0dfd6b9a1d8814ed3472e7ea9"
+    },
+    "1_2": {
+      "buildings": 256,
+      "triangles": 14458,
+      "trees": 120,
+      "lights": 201,
+      "bytes": 115107,
+      "sha256": "640c61ba15ef85e751ba2c8bceed7c1d4cce5bdde1390a84d277e14c9951b3e3"
+    },
+    "1_3": {
+      "buildings": 363,
+      "triangles": 23962,
+      "trees": 118,
+      "lights": 121,
+      "bytes": 183779,
+      "sha256": "00fb1a80c5e6ecfe9f0a00d7e5c09d16a805dbab8fdc94ba2a79358cc012a1ee"
+    },
+    "1_4": {
+      "buildings": 269,
+      "triangles": 18144,
+      "trees": 162,
+      "lights": 127,
+      "bytes": 138637,
+      "sha256": "8cbe4402f7b8f7df1f09da29b5de1f6856ae38c125f3791e66186102290401bb"
+    },
+    "1_5": {
+      "buildings": 243,
+      "triangles": 16747,
+      "trees": 301,
+      "lights": 106,
+      "bytes": 130230,
+      "sha256": "e1c8ac889079220bfa23399b3bf7efce7cc7dc4e9ab14ebd68b382325e44e5e6"
+    },
+    "1_6": {
+      "buildings": 196,
+      "triangles": 15924,
+      "trees": 335,
+      "lights": 95,
+      "bytes": 121281,
+      "sha256": "dd5c25dc781ad4e359c16850cea7708177ef473c0673fdb9ae3ad54e5f6db2b2"
+    },
+    "1_7": {
+      "buildings": 131,
+      "triangles": 9069,
+      "trees": 525,
+      "lights": 133,
+      "bytes": 73095,
+      "sha256": "19e4a417e929ec8edb425cb09bd8904079f77c4c5860ff44097ab3925df0a268"
+    },
+    "1_8": {
+      "buildings": 161,
+      "triangles": 8526,
+      "trees": 631,
+      "lights": 123,
+      "bytes": 65518,
+      "sha256": "18bc9d957781c83cf6d0b77adf16c6895038109a03d75fc8f7bf105c726ca2c9"
+    },
+    "1_9": {
+      "buildings": 56,
+      "triangles": 3406,
+      "trees": 344,
+      "lights": 108,
+      "bytes": 28892,
+      "sha256": "02a9519f307ac8bae96e2fe310cbf911a27d1cfb5481e5c341ab3efcf4cf09ce"
+    },
+    "2_-1": {
+      "buildings": 233,
+      "triangles": 5000,
+      "trees": 299,
+      "lights": 49,
+      "bytes": 39311,
+      "sha256": "d3ae6de9438f3b16ca0523e27e1ddece5a187ee8b40b03235dff2d086217ab49"
+    },
+    "2_-2": {
+      "buildings": 104,
+      "triangles": 3890,
+      "trees": 0,
+      "lights": 15,
+      "bytes": 28299,
+      "sha256": "58ac2b98f873e28b141322979ce68b62470169a3a755af6d790ac493ba7c24c2"
+    },
+    "2_-3": {
+      "buildings": 177,
+      "triangles": 5214,
+      "trees": 0,
+      "lights": 74,
+      "bytes": 41794,
+      "sha256": "68e7163b0d271022906f0265b0ce48990334b07f6c3bb46465024e7167228d7b"
+    },
+    "2_-4": {
+      "buildings": 380,
+      "triangles": 13933,
+      "trees": 275,
+      "lights": 103,
+      "bytes": 115217,
+      "sha256": "2ee49cd2bf6b5c4d233713f7d7c466d640ae39de8b1db4ac04798db343a098a0"
+    },
+    "2_-5": {
+      "buildings": 286,
+      "triangles": 10293,
+      "trees": 359,
+      "lights": 117,
+      "bytes": 84567,
+      "sha256": "0e2e7fcf6f03813042920e011853e0325d160d10dde804483b57c0c62e477b00"
+    },
+    "2_-6": {
+      "buildings": 200,
+      "triangles": 6928,
+      "trees": 511,
+      "lights": 133,
+      "bytes": 59662,
+      "sha256": "3175abc672de7546c49e1331d6a0c27d38fbd6747c187341056be5075d746bbb"
+    },
+    "2_-7": {
+      "buildings": 99,
+      "triangles": 4357,
+      "trees": 701,
+      "lights": 120,
+      "bytes": 35329,
+      "sha256": "b9868a897cfb3bceacfe863ae8c4b90f3d8ef4df10c9aa9b8d9581fffabe87e5"
+    },
+    "2_-8": {
+      "buildings": 67,
+      "triangles": 1403,
+      "trees": 191,
+      "lights": 38,
+      "bytes": 10574,
+      "sha256": "d255ded86290ceee6ef742e093fbaa2b8ad333caeffb35c170550121c67cf1ee"
+    },
+    "2_-9": {
+      "buildings": 39,
+      "triangles": 822,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 6883,
+      "sha256": "28284afc4dd49e6839fbc4960ed3c34e91d4990226bab13ff1f920685a87f2e8"
+    },
+    "2_0": {
+      "buildings": 169,
+      "triangles": 8455,
+      "trees": 52,
+      "lights": 102,
+      "bytes": 69826,
+      "sha256": "f25a2c4f7c24f0cdce54d7e964203fefb55610c839cfcfc0426140be0619459a"
+    },
+    "2_1": {
+      "buildings": 108,
+      "triangles": 6983,
+      "trees": 172,
+      "lights": 173,
+      "bytes": 59148,
+      "sha256": "eabee4380ec52890fb00b8f28d2fd3a51243c42d418e9273dd89b0a92b217c15"
+    },
+    "2_10": {
+      "buildings": 44,
+      "triangles": 1419,
+      "trees": 57,
+      "lights": 20,
+      "bytes": 11658,
+      "sha256": "4d666d0b3dff9792e89e6205df510ba3d54db30127e72457d64c8c9db6819d68"
+    },
+    "2_11": {
+      "buildings": 251,
+      "triangles": 6337,
+      "trees": 18,
+      "lights": 31,
+      "bytes": 53174,
+      "sha256": "b2ff9db8ca84c76ade4857ca45104803850a31040352e889aa8eee4c2eee4f0c"
+    },
+    "2_12": {
+      "buildings": 258,
+      "triangles": 7438,
+      "trees": 0,
+      "lights": 41,
+      "bytes": 60139,
+      "sha256": "ec3343b9dd3a3e22b51e50a2409dfdc96426da78f7100bb52c1b83ce8bbaa565"
+    },
+    "2_13": {
+      "buildings": 5,
+      "triangles": 125,
+      "trees": 0,
+      "lights": 1,
+      "bytes": 1227,
+      "sha256": "f21a5a2853bdd52b13bfd01c0b51781c382f0fa37689c966ef225ca12213e27a"
+    },
+    "2_2": {
+      "buildings": 333,
+      "triangles": 31118,
+      "trees": 52,
+      "lights": 214,
+      "bytes": 239689,
+      "sha256": "9148b12c46d4f41b49270b17741689720a88b00d39c531f0290e5e89c93312c4"
+    },
+    "2_3": {
+      "buildings": 245,
+      "triangles": 21169,
+      "trees": 220,
+      "lights": 206,
+      "bytes": 166317,
+      "sha256": "5ade80a2e564649d62ffd84657322625c8484baa0768c2bc564a5a628c2451f1"
+    },
+    "2_4": {
+      "buildings": 354,
+      "triangles": 18511,
+      "trees": 149,
+      "lights": 93,
+      "bytes": 138106,
+      "sha256": "6c2e8dd150dae64c17174b61b68a59ce9688ebc3327b2bc49f3991c3561a7e5f"
+    },
+    "2_5": {
+      "buildings": 211,
+      "triangles": 11761,
+      "trees": 207,
+      "lights": 102,
+      "bytes": 92989,
+      "sha256": "1fa50d1938f19c39fd4848274a28ae0c02ceeff4e927ea87d5bba13140cb8cb0"
+    },
+    "2_6": {
+      "buildings": 150,
+      "triangles": 6369,
+      "trees": 83,
+      "lights": 69,
+      "bytes": 49392,
+      "sha256": "8b3d164b40102936aef8cc5f8af27ceeda7896f7b1bbb3f00bcf2fdcc7cc7687"
+    },
+    "2_7": {
+      "buildings": 165,
+      "triangles": 5152,
+      "trees": 253,
+      "lights": 65,
+      "bytes": 38595,
+      "sha256": "1e75316c924a6d1664263bfd109dcc9ef742ebe87cad5af8400b103abfa688d8"
+    },
+    "2_8": {
+      "buildings": 449,
+      "triangles": 7105,
+      "trees": 296,
+      "lights": 83,
+      "bytes": 40950,
+      "sha256": "5d1f4c0de70943964d3b4abe4b0854a415754886581d091dfc7e4c67b27c4204"
+    },
+    "2_9": {
+      "buildings": 168,
+      "triangles": 3091,
+      "trees": 410,
+      "lights": 96,
+      "bytes": 21275,
+      "sha256": "00ec948d77e038fce80ab07b816a899cf45410dd20e2138b3398160852d35f91"
+    },
+    "3_-1": {
+      "buildings": 242,
+      "triangles": 7790,
+      "trees": 60,
+      "lights": 47,
+      "bytes": 65633,
+      "sha256": "b0313a49152d425594d6857e63ff4a4a480b8f29faf20aff23dd101c4971a520"
+    },
+    "3_-10": {
+      "buildings": 7,
+      "triangles": 222,
+      "trees": 0,
+      "lights": 4,
+      "bytes": 2091,
+      "sha256": "bbeb31e95ef8f3e82d3c12dfce4ae2bef1bbc9a35dc11c717b8c0717b2bc650f"
+    },
+    "3_-2": {
+      "buildings": 80,
+      "triangles": 2972,
+      "trees": 7,
+      "lights": 35,
+      "bytes": 22829,
+      "sha256": "4a92825f0563f5c90508f214421de8920034944a31ca5a6cdeee4c3a59c8f01e"
+    },
+    "3_-3": {
+      "buildings": 227,
+      "triangles": 5150,
+      "trees": 0,
+      "lights": 2,
+      "bytes": 42157,
+      "sha256": "5f61e1739080e7555b4ffbcae5f2817eb6bb22414abb88793e22e3cf63ddb5e2"
+    },
+    "3_-4": {
+      "buildings": 266,
+      "triangles": 8108,
+      "trees": 64,
+      "lights": 44,
+      "bytes": 65834,
+      "sha256": "5dba1a7b78c0ea84a5311b63c027e513e76232a54bb8c23a873f659b78aeed33"
+    },
+    "3_-5": {
+      "buildings": 210,
+      "triangles": 7603,
+      "trees": 43,
+      "lights": 66,
+      "bytes": 57984,
+      "sha256": "90ac7ce29128c32c457dfae101fd6fa4219cfed94540aa117ea8a99b4ceaa5a8"
+    },
+    "3_-6": {
+      "buildings": 167,
+      "triangles": 6869,
+      "trees": 141,
+      "lights": 83,
+      "bytes": 58281,
+      "sha256": "4843913cf26b043cfa0c8c5cfe6083595e61599c58cef1c9ca092c694e29d170"
+    },
+    "3_-7": {
+      "buildings": 126,
+      "triangles": 4075,
+      "trees": 391,
+      "lights": 96,
+      "bytes": 34572,
+      "sha256": "aa8a01cbcfe50bda99f68fb649262218dac386fa3cbf61b5750e4accc68deef8"
+    },
+    "3_-8": {
+      "buildings": 102,
+      "triangles": 3075,
+      "trees": 284,
+      "lights": 78,
+      "bytes": 25521,
+      "sha256": "b068254e4b2db8ddbc6a33b7565f08a959e2133bb6468d129e95c706de415a8a"
+    },
+    "3_-9": {
+      "buildings": 45,
+      "triangles": 1222,
+      "trees": 0,
+      "lights": 22,
+      "bytes": 10704,
+      "sha256": "e2e9f0faac5c109d2ee96a76445e3770f6d226f8d78ece2cc7d02615e40cde16"
+    },
+    "3_0": {
+      "buildings": 173,
+      "triangles": 6138,
+      "trees": 34,
+      "lights": 22,
+      "bytes": 50663,
+      "sha256": "a4d206be8b35dbe78900d6ec7d0a874af0df83bbd9b0622667257741490d2f26"
+    },
+    "3_1": {
+      "buildings": 64,
+      "triangles": 3139,
+      "trees": 182,
+      "lights": 75,
+      "bytes": 28077,
+      "sha256": "ce78b7bf86a3dbb8bd7df2b26d5d940c8c5ef4e596f1627ed4b93f17db9dfb79"
+    },
+    "3_10": {
+      "buildings": 85,
+      "triangles": 3315,
+      "trees": 151,
+      "lights": 68,
+      "bytes": 27092,
+      "sha256": "4511392c82bb3024ae0f5f191f0e6ee66c455ed5f54bd776726cfb8b3625cb71"
+    },
+    "3_11": {
+      "buildings": 87,
+      "triangles": 2093,
+      "trees": 37,
+      "lights": 23,
+      "bytes": 18306,
+      "sha256": "f32c4806e1d130ae214400287e86e75980b43eab1d7e86d0109f0abbfced121c"
+    },
+    "3_12": {
+      "buildings": 130,
+      "triangles": 3374,
+      "trees": 5,
+      "lights": 10,
+      "bytes": 29617,
+      "sha256": "4a00ad89ca959b94c9544f55471b196c5dcf226bee0e6b731c022a834a9c2ee9"
+    },
+    "3_13": {
+      "buildings": 129,
+      "triangles": 3763,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 32289,
+      "sha256": "fa269d151f40dfb79bdb4cf81380159e920304066889190f15abcf86fb1dccf4"
+    },
+    "3_2": {
+      "buildings": 100,
+      "triangles": 6651,
+      "trees": 244,
+      "lights": 230,
+      "bytes": 54796,
+      "sha256": "7fe356c08da31e1cd8cd4ec884dbd300eb16e12b3daca15b5dd95727a360d314"
+    },
+    "3_3": {
+      "buildings": 102,
+      "triangles": 7918,
+      "trees": 129,
+      "lights": 126,
+      "bytes": 58436,
+      "sha256": "a10bf7705fdda75b32bea252d7ab05001173aa3f561f1f475f95b3a78cebabe4"
+    },
+    "3_4": {
+      "buildings": 88,
+      "triangles": 4651,
+      "trees": 191,
+      "lights": 134,
+      "bytes": 38455,
+      "sha256": "8d5c2297a4492cc5f943dac3b661e4e3020ab9da2b404a5e7ae359c31b65503e"
+    },
+    "3_5": {
+      "buildings": 111,
+      "triangles": 6065,
+      "trees": 133,
+      "lights": 29,
+      "bytes": 49690,
+      "sha256": "d52716c39e25a98d5b55590fa89880f59185e57fc0693e68b4fc526ec4b7a454"
+    },
+    "3_6": {
+      "buildings": 335,
+      "triangles": 5829,
+      "trees": 60,
+      "lights": 24,
+      "bytes": 36835,
+      "sha256": "ca22f1153f599e85ffa7dd4ee848c944c1e99ab782fb840c605ac32fc8116e90"
+    },
+    "3_7": {
+      "buildings": 107,
+      "triangles": 3227,
+      "trees": 116,
+      "lights": 51,
+      "bytes": 26520,
+      "sha256": "5837324881a1f6ecb2460478bdc3b8a59b34dc479ac25309706d073b315f8a9d"
+    },
+    "3_8": {
+      "buildings": 74,
+      "triangles": 3762,
+      "trees": 18,
+      "lights": 7,
+      "bytes": 29798,
+      "sha256": "6b6832ea2596eb8b1e63608f8301678d164b74e848a6e14d13ec956e6abc68a9"
+    },
+    "3_9": {
+      "buildings": 234,
+      "triangles": 9956,
+      "trees": 126,
+      "lights": 38,
+      "bytes": 78153,
+      "sha256": "26974aaf2c44b1ad32367d54f630b559d06d26ab3b734f6bc31c9f20248e4b2a"
+    },
+    "4_-1": {
+      "buildings": 18,
+      "triangles": 373,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 3450,
+      "sha256": "0eb72a91a796cede0930b5d9930f67e4b955c8f753ab8bede5f6c7dab57a1722"
+    },
+    "4_-10": {
+      "buildings": 3,
+      "triangles": 160,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 1413,
+      "sha256": "197d543d62069a576bcb887af872e754d96aa651ac12be123aebb42df0afe657"
+    },
+    "4_-13": {
+      "buildings": 1,
+      "triangles": 12,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 224,
+      "sha256": "36669fcecd493114074b47d9b45c31d26b66d9bdf872dab02d2551ac66b92d12"
+    },
+    "4_-2": {
+      "buildings": 98,
+      "triangles": 2887,
+      "trees": 14,
+      "lights": 20,
+      "bytes": 24267,
+      "sha256": "1e9478ccdfd517d1dccdd6d0716ff956bcc134e41deeb1aa903c377453c9db25"
+    },
+    "4_-3": {
+      "buildings": 171,
+      "triangles": 4366,
+      "trees": 4,
+      "lights": 6,
+      "bytes": 37744,
+      "sha256": "7a04521e41edeb5444e20c868ce8b2c4e43475e424438d0c35b37c58734f7633"
+    },
+    "4_-5": {
+      "buildings": 14,
+      "triangles": 471,
+      "trees": 52,
+      "lights": 30,
+      "bytes": 4595,
+      "sha256": "aae6d0e13bd5eb0940c20499d9f5c072997af6eae65056de2e90929e0ac8a364"
+    },
+    "4_-6": {
+      "buildings": 88,
+      "triangles": 2735,
+      "trees": 0,
+      "lights": 36,
+      "bytes": 23902,
+      "sha256": "e3841050294a1debcef325226de6997688de51583dee795ec788dc345746206d"
+    },
+    "4_-7": {
+      "buildings": 71,
+      "triangles": 1873,
+      "trees": 0,
+      "lights": 16,
+      "bytes": 16444,
+      "sha256": "72d9da831da4a27209c0107f18af92448649c59a0ec7a74bc280fc503818319d"
+    },
+    "4_-8": {
+      "buildings": 25,
+      "triangles": 582,
+      "trees": 0,
+      "lights": 3,
+      "bytes": 5266,
+      "sha256": "12a1a30cc1914f66bdab33ec74d2864afbee93fb33c2b3ccf5008558ec2dd2b7"
+    },
+    "4_-9": {
+      "buildings": 67,
+      "triangles": 1357,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 11559,
+      "sha256": "31225310d955cfe891a8d743d0c54af71bc956d84fc9ca12c91ec72dae0d0637"
+    },
+    "4_0": {
+      "buildings": 82,
+      "triangles": 1931,
+      "trees": 1,
+      "lights": 8,
+      "bytes": 16630,
+      "sha256": "097a6fe79cb5f334b07a9ddb006be5f53b23e83a2f91d0865d4c57f217dc09f6"
+    },
+    "4_1": {
+      "buildings": 114,
+      "triangles": 5427,
+      "trees": 251,
+      "lights": 50,
+      "bytes": 27904,
+      "sha256": "b60898e0b6116bd2ffd8e232564af39b90660bdbffd56a5e0de343d5759be9c9"
+    },
+    "4_10": {
+      "buildings": 84,
+      "triangles": 2482,
+      "trees": 0,
+      "lights": 1,
+      "bytes": 20893,
+      "sha256": "ab7a3f5f32a8692e12e9cda0c12bc9322981e5b7e3c0c80812ace58018b64843"
+    },
+    "4_11": {
+      "buildings": 51,
+      "triangles": 1064,
+      "trees": 0,
+      "lights": 4,
+      "bytes": 9700,
+      "sha256": "b38c71210ab17bf05707fd70b48fa55f187d9bfe41f95a9d8fd6a928d618c156"
+    },
+    "4_12": {
+      "buildings": 106,
+      "triangles": 2870,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 24953,
+      "sha256": "78c24a04eeacc914ae917390f4488b47ce7ccddba211ae32e2550ea6365d9f31"
+    },
+    "4_13": {
+      "buildings": 101,
+      "triangles": 3284,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 27753,
+      "sha256": "96eae5ab7f767dd08da12241662557aa781836512072aa5a9720d63a8c112498"
+    },
+    "4_16": {
+      "buildings": 69,
+      "triangles": 2353,
+      "trees": 9,
+      "lights": 27,
+      "bytes": 18149,
+      "sha256": "a18fb03ed391e32bb58a6e9fccf52d64ed7f1fc408c949826de4514033661650"
+    },
+    "4_2": {
+      "buildings": 108,
+      "triangles": 8255,
+      "trees": 148,
+      "lights": 113,
+      "bytes": 66437,
+      "sha256": "1b69fa7ba706f0c8c7f3f3964cc92ecf7e60c82b464c8962410f109fbe2ef071"
+    },
+    "4_3": {
+      "buildings": 128,
+      "triangles": 8673,
+      "trees": 98,
+      "lights": 178,
+      "bytes": 70306,
+      "sha256": "93b15dd97d9b0a286ee0adbbb679235d213ac23e952b34fbb76bf3d3647f5eae"
+    },
+    "4_4": {
+      "buildings": 282,
+      "triangles": 19081,
+      "trees": 342,
+      "lights": 157,
+      "bytes": 154670,
+      "sha256": "34e617dae3d61205bc0b7b06644b121851b04c651ef92d104b8ac3ee004bdfb1"
+    },
+    "4_5": {
+      "buildings": 314,
+      "triangles": 17842,
+      "trees": 78,
+      "lights": 96,
+      "bytes": 142444,
+      "sha256": "7c6a1f59632071389a439b6a3e785a7c77dae2bddccad01f01b0869027e6e517"
+    },
+    "4_6": {
+      "buildings": 269,
+      "triangles": 10528,
+      "trees": 606,
+      "lights": 85,
+      "bytes": 83254,
+      "sha256": "7468a81954ba9f02aba55202f823c4579a6794525f16a39dca63f1bdedbc799d"
+    },
+    "4_7": {
+      "buildings": 310,
+      "triangles": 10737,
+      "trees": 320,
+      "lights": 77,
+      "bytes": 80530,
+      "sha256": "4fbf850c410d2be87054829ae32d34f4776ce8744499948cc83ccb938b70f6a7"
+    },
+    "4_8": {
+      "buildings": 166,
+      "triangles": 8458,
+      "trees": 25,
+      "lights": 110,
+      "bytes": 69522,
+      "sha256": "4aebbd08a7dbb01cb777a43dae4320f06b806a7cd767175179fcdb6fb38d823d"
+    },
+    "4_9": {
+      "buildings": 141,
+      "triangles": 4896,
+      "trees": 12,
+      "lights": 40,
+      "bytes": 38840,
+      "sha256": "d01855c0c4a1c58d905217d24802cee137cdd5658646bfc1ee31cf17f7aa698a"
+    },
+    "5_-1": {
+      "buildings": 10,
+      "triangles": 312,
+      "trees": 0,
+      "lights": 1,
+      "bytes": 2409,
+      "sha256": "eec0327cc82ae44e630ffaf8005573748bd6903e045cc3550295435c5f653372"
+    },
+    "5_-13": {
+      "buildings": 66,
+      "triangles": 2439,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 21802,
+      "sha256": "ddab1e76a26a71340de16805c90cdca4e0f44db00528ed274d2706229c2bbaf6"
+    },
+    "5_-14": {
+      "buildings": 1,
+      "triangles": 12,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 223,
+      "sha256": "3fbe5e01a39d49702eae8080f2d8fbcec640c3b004f7e877b6229207b0490a76"
+    },
+    "5_-3": {
+      "buildings": 39,
+      "triangles": 1235,
+      "trees": 7,
+      "lights": 11,
+      "bytes": 10940,
+      "sha256": "1f53ef3e8241d60b6d91aaf30c800a1dcb56829413712ce0086cce27ce2b4f69"
+    },
+    "5_-5": {
+      "buildings": 35,
+      "triangles": 1415,
+      "trees": 25,
+      "lights": 26,
+      "bytes": 12656,
+      "sha256": "ff924a215137bc2d6ff6a1424336628be91ccdcc9f3726a2d10361ef875b4810"
+    },
+    "5_-6": {
+      "buildings": 24,
+      "triangles": 684,
+      "trees": 0,
+      "lights": 13,
+      "bytes": 6035,
+      "sha256": "052afe50c0065476713f91135f99ae13a607a52dd2239ced64a29452ef72aca4"
+    },
+    "5_-7": {
+      "buildings": 59,
+      "triangles": 1493,
+      "trees": 0,
+      "lights": 25,
+      "bytes": 13166,
+      "sha256": "c552fc242344208fea347c33943a0ae7c6502b24554efe40d339a713541f6127"
+    },
+    "5_-8": {
+      "buildings": 163,
+      "triangles": 3866,
+      "trees": 0,
+      "lights": 15,
+      "bytes": 33062,
+      "sha256": "a9d85994950b3437a8e034a0ad15176b565828b5325fcb8f2a67006d14999cb4"
+    },
+    "5_-9": {
+      "buildings": 1,
+      "triangles": 30,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 398,
+      "sha256": "3eba25535822b6af433b0c07245d603be18c14e64582688b75c025fe4051be2d"
+    },
+    "5_0": {
+      "buildings": 34,
+      "triangles": 1117,
+      "trees": 0,
+      "lights": 1,
+      "bytes": 9521,
+      "sha256": "84c7a9739634c443cdc473fd6c1ce9db28f8f552600102e9fe732ed43b4bf50f"
+    },
+    "5_1": {
+      "buildings": 33,
+      "triangles": 4020,
+      "trees": 0,
+      "lights": 7,
+      "bytes": 32931,
+      "sha256": "898a0d634d36845b8abcd95aec2fdd5cd80026b42f243eea8d816097a008aed7"
+    },
+    "5_10": {
+      "buildings": 13,
+      "triangles": 302,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 2818,
+      "sha256": "ee6b57f9a9a2a24edd4d6ef1a2021ccbf975fce5031504b8b8765371052cc69c"
+    },
+    "5_11": {
+      "buildings": 13,
+      "triangles": 283,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 2681,
+      "sha256": "3edd1752e9d51aa7e7700019d92b2923e4179fca6cf762d0474546d337826506"
+    },
+    "5_12": {
+      "buildings": 139,
+      "triangles": 4394,
+      "trees": 3,
+      "lights": 20,
+      "bytes": 36821,
+      "sha256": "710c5ce519fff388c071e58791770dc69264d236a8acea973be72f7fa3669ba4"
+    },
+    "5_13": {
+      "buildings": 81,
+      "triangles": 2429,
+      "trees": 0,
+      "lights": 17,
+      "bytes": 20578,
+      "sha256": "965302022e99b26735e2d6da67b0423b78e33a2da3035a6e189eb0460f984c72"
+    },
+    "5_16": {
+      "buildings": 248,
+      "triangles": 8639,
+      "trees": 67,
+      "lights": 71,
+      "bytes": 70296,
+      "sha256": "3464d1675b18c9802d809903f02b45258176d550a580db6fe32228ba776d9f6e"
+    },
+    "5_17": {
+      "buildings": 116,
+      "triangles": 4738,
+      "trees": 7,
+      "lights": 47,
+      "bytes": 37886,
+      "sha256": "8c297b0ad1f4897ef8f158cacf97b9fad7cfa83ac7bab58a41dca73039d2898b"
+    },
+    "5_18": {
+      "buildings": 15,
+      "triangles": 347,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 3288,
+      "sha256": "e43a8b86457020d89209a96b81e6775ba19bad950c5f669f0ed4fa27dcb351f3"
+    },
+    "5_2": {
+      "buildings": 92,
+      "triangles": 3633,
+      "trees": 33,
+      "lights": 83,
+      "bytes": 28992,
+      "sha256": "a28f40f96ed21c9850fca4071efda59801c73d6e287ced262122bc2575863393"
+    },
+    "5_3": {
+      "buildings": 105,
+      "triangles": 7157,
+      "trees": 82,
+      "lights": 125,
+      "bytes": 60512,
+      "sha256": "0c890de70374887975eeb1fbc2d850a4ccf0b0fac7d085954345e24bacf4caff"
+    },
+    "5_4": {
+      "buildings": 296,
+      "triangles": 17598,
+      "trees": 342,
+      "lights": 134,
+      "bytes": 138021,
+      "sha256": "bf502b16fb9468592bf539123b2c1aceafeb1c094f973a8613da866c44d984f9"
+    },
+    "5_5": {
+      "buildings": 233,
+      "triangles": 13447,
+      "trees": 534,
+      "lights": 160,
+      "bytes": 108794,
+      "sha256": "ed0459f274ce9683745b6bf5b639ce717f082fddc7b17ae765bff4331537469d"
+    },
+    "5_6": {
+      "buildings": 344,
+      "triangles": 17581,
+      "trees": 554,
+      "lights": 138,
+      "bytes": 139948,
+      "sha256": "6e6887ab8bcded5a03a5030ef8395989e015449b17d1ae07f67b785f05c0653e"
+    },
+    "5_7": {
+      "buildings": 334,
+      "triangles": 15153,
+      "trees": 583,
+      "lights": 99,
+      "bytes": 121621,
+      "sha256": "44740e9255272a4803a01454cd93f9c27844377c99d4db9709de7668ae47f2b1"
+    },
+    "5_8": {
+      "buildings": 301,
+      "triangles": 12012,
+      "trees": 254,
+      "lights": 114,
+      "bytes": 95594,
+      "sha256": "b07f363e3ad032e56a8d1c961438ce4e9152eaba27d5f43b905920b5005e0b76"
+    },
+    "5_9": {
+      "buildings": 47,
+      "triangles": 2503,
+      "trees": 26,
+      "lights": 0,
+      "bytes": 20473,
+      "sha256": "7c6daf0bc59f8740a93b56c92bd50df84fdfbf8c6bb49d2f9d90fc84f53a4cc4"
+    },
+    "6_-1": {
+      "buildings": 69,
+      "triangles": 3102,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 25502,
+      "sha256": "709499f28419fc0f21100c20ed1b6721e6ba10b490b0b22e5babaa2a2206a2c5"
+    },
+    "6_-12": {
+      "buildings": 7,
+      "triangles": 118,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 1213,
+      "sha256": "5a366ca932a757f067c8296591b48647926d472434890841d19affa793f17fad"
+    },
+    "6_-13": {
+      "buildings": 51,
+      "triangles": 1659,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 14529,
+      "sha256": "d2226a078aa52130fce55f1e534a4f3c69f4aaa0ec01d768b4cdb0ba2af4d057"
+    },
+    "6_-14": {
+      "buildings": 9,
+      "triangles": 356,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 3405,
+      "sha256": "f8f2771310cce1f70c88530f04bd6e91aafc9d4dbc8d42ed0f0784a2c47645be"
+    },
+    "6_-2": {
+      "buildings": 18,
+      "triangles": 417,
+      "trees": 0,
+      "lights": 4,
+      "bytes": 3948,
+      "sha256": "0afec6868a30556e4f4695c5449d231aef357947bc8be0b8fbfc35464246e7e9"
+    },
+    "6_-3": {
+      "buildings": 39,
+      "triangles": 1030,
+      "trees": 0,
+      "lights": 34,
+      "bytes": 9395,
+      "sha256": "c1178b59a62898d89b7a327337434ac9fd650d8d50dc09edc459a3dd9a102622"
+    },
+    "6_-4": {
+      "buildings": 60,
+      "triangles": 2279,
+      "trees": 0,
+      "lights": 57,
+      "bytes": 19303,
+      "sha256": "e9da8d900dfc3badfa35173ad4917f6d9cdc75481b3d3e8af3c0d98819bd1b32"
+    },
+    "6_-5": {
+      "buildings": 3,
+      "triangles": 256,
+      "trees": 0,
+      "lights": 13,
+      "bytes": 2322,
+      "sha256": "9e2dad768c4703e389809287bfe831cdf70fc954c438acc75e6278eb3f102b26"
+    },
+    "6_-6": {
+      "buildings": 10,
+      "triangles": 285,
+      "trees": 0,
+      "lights": 19,
+      "bytes": 2592,
+      "sha256": "a51e75e3f228b920d068b7553d880f87dede2cd2c26ffbe4ab2cc5b5afce2ab8"
+    },
+    "6_-7": {
+      "buildings": 13,
+      "triangles": 304,
+      "trees": 0,
+      "lights": 4,
+      "bytes": 2891,
+      "sha256": "99bdf92bbcd7289dc35c85036de902afcaebb824475f1c41940f3f08d914a6e3"
+    },
+    "6_-8": {
+      "buildings": 18,
+      "triangles": 362,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 3348,
+      "sha256": "6ab550ae36cdf85a68ae9df17543254c38a4b369f6c12431e39b53ee7ee3d51a"
+    },
+    "6_0": {
+      "buildings": 99,
+      "triangles": 7132,
+      "trees": 4,
+      "lights": 3,
+      "bytes": 46569,
+      "sha256": "6dedcb7891cd8fd1f8eb69af6106f4e062d4d66c6dd64e19cd332d7ab27a2528"
+    },
+    "6_1": {
+      "buildings": 105,
+      "triangles": 3122,
+      "trees": 90,
+      "lights": 38,
+      "bytes": 24606,
+      "sha256": "cb1dd780137d0351160d30693835b529cee25b81721c62651cc02bd3d9d9ab7d"
+    },
+    "6_10": {
+      "buildings": 90,
+      "triangles": 3455,
+      "trees": 7,
+      "lights": 27,
+      "bytes": 28746,
+      "sha256": "b2ddbcca01c2fd41655992afb2aa0ea8fce820e393ecf273d5a1070b1dd96e61"
+    },
+    "6_11": {
+      "buildings": 36,
+      "triangles": 1095,
+      "trees": 5,
+      "lights": 16,
+      "bytes": 9142,
+      "sha256": "3b9d69e4b177759761d1cf0ad8f2059d4ca9c3763f0b84329eabff916653d5ba"
+    },
+    "6_12": {
+      "buildings": 125,
+      "triangles": 3399,
+      "trees": 0,
+      "lights": 26,
+      "bytes": 28360,
+      "sha256": "1771505f59b7402796d694fb1500625f7fdeafa8fb9f1d194ff85cd2916059bd"
+    },
+    "6_13": {
+      "buildings": 6,
+      "triangles": 89,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 907,
+      "sha256": "e441250814e0e9b4c691e5576e8ea2da624a4facec4ef73de9306375bdb117ed"
+    },
+    "6_16": {
+      "buildings": 152,
+      "triangles": 5598,
+      "trees": 22,
+      "lights": 39,
+      "bytes": 48525,
+      "sha256": "0a37487fbbfb1805df6cd260ba385007b654b98e5e26915eb78520a567b1308e"
+    },
+    "6_17": {
+      "buildings": 59,
+      "triangles": 2516,
+      "trees": 1,
+      "lights": 29,
+      "bytes": 21946,
+      "sha256": "211e034b37f4b1703969a74c45817a4666d75dfe0393f819453885a6462e2577"
+    },
+    "6_18": {
+      "buildings": 90,
+      "triangles": 3051,
+      "trees": 0,
+      "lights": 32,
+      "bytes": 24201,
+      "sha256": "726e8b5a8cb5e1431129d2a8ee55602115bd2648234bbf44bda203c244f0b3df"
+    },
+    "6_19": {
+      "buildings": 1,
+      "triangles": 19,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 288,
+      "sha256": "7a214ef58c97b2a58bd1cc287d63b9ef2e307283c27454a6b3ddac50c6cdc21a"
+    },
+    "6_2": {
+      "buildings": 110,
+      "triangles": 3186,
+      "trees": 17,
+      "lights": 148,
+      "bytes": 23127,
+      "sha256": "b3149402b7e35d28fa36779608069dd9b2edfcd3f3a7a3fbf9133a11d92edc7a"
+    },
+    "6_20": {
+      "buildings": 19,
+      "triangles": 622,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 5704,
+      "sha256": "f745d7c0d2d1fe889f918d79cf3ce5401e61a118bbe9130cda9af7dd4e917f93"
+    },
+    "6_3": {
+      "buildings": 39,
+      "triangles": 4837,
+      "trees": 0,
+      "lights": 1,
+      "bytes": 37153,
+      "sha256": "6a1fbf88bb0c92b1352f2e9dc74e6d683ec8e431fed9d30a72eec6d2a9817bb3"
+    },
+    "6_4": {
+      "buildings": 77,
+      "triangles": 2795,
+      "trees": 40,
+      "lights": 24,
+      "bytes": 22942,
+      "sha256": "4ebc42fafe0084e72d650931e38ac6fbaf9ca978372786f06e02c650209b48e2"
+    },
+    "6_5": {
+      "buildings": 128,
+      "triangles": 3174,
+      "trees": 463,
+      "lights": 92,
+      "bytes": 25615,
+      "sha256": "4cbc86bdea2c03fa938a4bbf07fc181458af49d3f56f87d433b48ceb9e4d650c"
+    },
+    "6_6": {
+      "buildings": 145,
+      "triangles": 5188,
+      "trees": 622,
+      "lights": 174,
+      "bytes": 43204,
+      "sha256": "e8b711258b6871ac3a73c453792f98f4b222f55a1b32a99600246c536f7ec8c3"
+    },
+    "6_7": {
+      "buildings": 267,
+      "triangles": 10372,
+      "trees": 661,
+      "lights": 129,
+      "bytes": 82571,
+      "sha256": "4c17e114ec18061739cb331083a58116534f6105fa96e791149fd0f3469c3f5d"
+    },
+    "6_8": {
+      "buildings": 216,
+      "triangles": 8287,
+      "trees": 449,
+      "lights": 117,
+      "bytes": 66628,
+      "sha256": "30aa9cb4594e44a33fdaa173b405b49fb0f1d5c7281d9cebf8a34873e0118ba9"
+    },
+    "6_9": {
+      "buildings": 136,
+      "triangles": 5527,
+      "trees": 512,
+      "lights": 92,
+      "bytes": 45228,
+      "sha256": "7679b5332f94022768767595d94f4db6c2632ec533a59d280d1c87ab6f3fabe1"
+    },
+    "7_-1": {
+      "buildings": 64,
+      "triangles": 1689,
+      "trees": 0,
+      "lights": 18,
+      "bytes": 14664,
+      "sha256": "4b294391ab75949195d696a24d92ab97e79dc09bc93d13cb693ca395fdad59ad"
+    },
+    "7_-11": {
+      "buildings": 1,
+      "triangles": 20,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 308,
+      "sha256": "576086a9baa61e54ac692524cdb5f4d78afe3ea6f0ef22c6ca2b65d3435d9e6c"
+    },
+    "7_-13": {
+      "buildings": 1,
+      "triangles": 22,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 275,
+      "sha256": "6c9fa55285d9f6a67a180f8fbef9ed3cab388ca0972f2abfb2b801ed235d7ed2"
+    },
+    "7_-2": {
+      "buildings": 57,
+      "triangles": 1595,
+      "trees": 0,
+      "lights": 22,
+      "bytes": 13253,
+      "sha256": "988b18b88d7809e7df6b224e38f379cc2c8950147c631b988b7629675f790dd9"
+    },
+    "7_-3": {
+      "buildings": 27,
+      "triangles": 660,
+      "trees": 0,
+      "lights": 35,
+      "bytes": 5633,
+      "sha256": "bc9f25666545332d3ea1197d2a5f9d9357e90a658df24e2ff7799e93938856ec"
+    },
+    "7_-4": {
+      "buildings": 51,
+      "triangles": 1858,
+      "trees": 0,
+      "lights": 57,
+      "bytes": 16187,
+      "sha256": "0b23640a135e57eabc731ac9a3a318a9553eb745f66e580d39e333ed2c930eaa"
+    },
+    "7_-5": {
+      "buildings": 52,
+      "triangles": 1636,
+      "trees": 0,
+      "lights": 45,
+      "bytes": 14317,
+      "sha256": "a6420c491897aeb80ac29ba068c1f79c086a8eadfc1c0487b1d080253d9ce808"
+    },
+    "7_-6": {
+      "buildings": 46,
+      "triangles": 1652,
+      "trees": 0,
+      "lights": 7,
+      "bytes": 14230,
+      "sha256": "8b6fbd90d3189c845cb800a430d189bfed51c2d023e5c73277b82a59aa579140"
+    },
+    "7_-7": {
+      "buildings": 3,
+      "triangles": 62,
+      "trees": 0,
+      "lights": 1,
+      "bytes": 683,
+      "sha256": "4aef134aa41e7d27a9f082f646465d866b05f20a708324d1340f03341ea6d3b1"
+    },
+    "7_0": {
+      "buildings": 41,
+      "triangles": 755,
+      "trees": 36,
+      "lights": 29,
+      "bytes": 6819,
+      "sha256": "f0b49aa0af92d72c1e774dbc1e6d6c8662fb2fec0671abab9aee3a172457f999"
+    },
+    "7_1": {
+      "buildings": 257,
+      "triangles": 6068,
+      "trees": 59,
+      "lights": 44,
+      "bytes": 44026,
+      "sha256": "8418f7d2b369dd34b127a81cd83f68a0a1fa8fbb0c4bf6c5e083a6ae9cfc44f6"
+    },
+    "7_10": {
+      "buildings": 238,
+      "triangles": 8168,
+      "trees": 138,
+      "lights": 53,
+      "bytes": 65631,
+      "sha256": "96a897abc61d8fcce36e1a3d681cdac05c043ea73a717f5414e6d1c443d99999"
+    },
+    "7_11": {
+      "buildings": 412,
+      "triangles": 12722,
+      "trees": 142,
+      "lights": 93,
+      "bytes": 103647,
+      "sha256": "537d00bea205d426d913b73f9dcc02fc66f3248c2db0f14c537d0febe14dbb25"
+    },
+    "7_12": {
+      "buildings": 46,
+      "triangles": 1648,
+      "trees": 8,
+      "lights": 13,
+      "bytes": 14200,
+      "sha256": "fbf866491a0e8559ba6ff90dc212cacea18d1f8d6a691199bad4c8740c5b7bfb"
+    },
+    "7_16": {
+      "buildings": 1,
+      "triangles": 16,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 256,
+      "sha256": "75a7e8560c9df24a7bc8d00f13fb15ab056be7ec5767fc74460c5d753e880a19"
+    },
+    "7_17": {
+      "buildings": 101,
+      "triangles": 3878,
+      "trees": 0,
+      "lights": 35,
+      "bytes": 33813,
+      "sha256": "e0cbbc114d038f2913cb63d325fae1d5dafb79c6f7ab09e55bc4f17f9edcd8fb"
+    },
+    "7_18": {
+      "buildings": 96,
+      "triangles": 3748,
+      "trees": 0,
+      "lights": 26,
+      "bytes": 31915,
+      "sha256": "5f5515036187c7d248a96a99a700ef5c03d7bdcd667358da8bf9dfb5ca11e884"
+    },
+    "7_19": {
+      "buildings": 78,
+      "triangles": 2353,
+      "trees": 0,
+      "lights": 2,
+      "bytes": 20729,
+      "sha256": "50fe43d45e0db9908ae6acb98a9db10870f9efc73c93cb7beabccad55b88ee31"
+    },
+    "7_2": {
+      "buildings": 95,
+      "triangles": 6487,
+      "trees": 35,
+      "lights": 59,
+      "bytes": 50688,
+      "sha256": "3dbc321c199e09f82510aa2b88a9df5a5554be872921914369aeabf0138a28a1"
+    },
+    "7_20": {
+      "buildings": 46,
+      "triangles": 1273,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 11012,
+      "sha256": "85aebce88b95265f5559286a725ef351362118ff0fdfd6515f99503c1f433bcb"
+    },
+    "7_21": {
+      "buildings": 1,
+      "triangles": 40,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 416,
+      "sha256": "5674c6e35b68752f5a80f6bd9f6901a024b0658a9a207d32d3bb6c4816e5aab0"
+    },
+    "7_3": {
+      "buildings": 63,
+      "triangles": 3174,
+      "trees": 25,
+      "lights": 30,
+      "bytes": 25343,
+      "sha256": "404a9dab3ee194d455ae9821d842ba1ee3151fcd01db205e1c1c4358dbb6fa93"
+    },
+    "7_4": {
+      "buildings": 2,
+      "triangles": 32,
+      "trees": 0,
+      "lights": 12,
+      "bytes": 464,
+      "sha256": "126b024eb5055641148f48cd2892cae5e8c6447f6f0672d8db786d1805ca2907"
+    },
+    "7_5": {
+      "buildings": 360,
+      "triangles": 8224,
+      "trees": 32,
+      "lights": 60,
+      "bytes": 61656,
+      "sha256": "a872548029a53b22e75eacc945ef2808b6b4b99bb93f36ff1ae899fcd77b0154"
+    },
+    "7_6": {
+      "buildings": 223,
+      "triangles": 5325,
+      "trees": 589,
+      "lights": 128,
+      "bytes": 43214,
+      "sha256": "9da46a5016839a9c00c68bf533178c8c76b29436e67c70714fe47efb8d35dbd6"
+    },
+    "7_7": {
+      "buildings": 177,
+      "triangles": 5363,
+      "trees": 469,
+      "lights": 129,
+      "bytes": 43143,
+      "sha256": "db4982deeb3c96b163f398771d0e63a1ae7592cad1f09210f78cb933c025e982"
+    },
+    "7_8": {
+      "buildings": 131,
+      "triangles": 4345,
+      "trees": 300,
+      "lights": 86,
+      "bytes": 34868,
+      "sha256": "99dd711ec38dd0d1dad697b9bf770c5d01301be8f730940b1d500f6d67c70e1c"
+    },
+    "7_9": {
+      "buildings": 169,
+      "triangles": 5941,
+      "trees": 492,
+      "lights": 83,
+      "bytes": 49342,
+      "sha256": "96473bdcfe9ce2e811ba623a311e425b41fc93b5cb88072ed2604bc260ca10d4"
+    },
+    "8_-1": {
+      "buildings": 53,
+      "triangles": 2302,
+      "trees": 63,
+      "lights": 44,
+      "bytes": 17950,
+      "sha256": "fa05d8d14653e8b09fbaeee5d350925e392766a38667636b738eb496a12f3a64"
+    },
+    "8_-2": {
+      "buildings": 2,
+      "triangles": 281,
+      "trees": 0,
+      "lights": 14,
+      "bytes": 2485,
+      "sha256": "9ebaa0188dd3c840d1bc10bc15a733a86c868168de429699a4635e0d7fa0149c"
+    },
+    "8_-3": {
+      "buildings": 21,
+      "triangles": 887,
+      "trees": 0,
+      "lights": 17,
+      "bytes": 6999,
+      "sha256": "bad4fa39d36ebdfbc1fd7fdf54477e50e59bdaef435b5666706a94edb199ba22"
+    },
+    "8_-4": {
+      "buildings": 82,
+      "triangles": 2774,
+      "trees": 0,
+      "lights": 40,
+      "bytes": 23383,
+      "sha256": "4c238a66ffdc1975689038fec3614b99941defedc78660f10ecb230bfb13e49b"
+    },
+    "8_-5": {
+      "buildings": 319,
+      "triangles": 10461,
+      "trees": 0,
+      "lights": 74,
+      "bytes": 85603,
+      "sha256": "ffd1fb3fb62e2f50a2af8961c91be6e56136fa8aa4c0b4e61ae89df861fe4969"
+    },
+    "8_-6": {
+      "buildings": 147,
+      "triangles": 4982,
+      "trees": 0,
+      "lights": 43,
+      "bytes": 41732,
+      "sha256": "6cfc641655106a5f521f09ff6bcd536fd1c20ec9ce873ca91503b70a3314b223"
+    },
+    "8_-7": {
+      "buildings": 130,
+      "triangles": 3416,
+      "trees": 0,
+      "lights": 34,
+      "bytes": 28097,
+      "sha256": "e465489d23be92a78515ba2442d0e307054271c8c71e34f70a1f44888f09e1c8"
+    },
+    "8_-8": {
+      "buildings": 3,
+      "triangles": 52,
+      "trees": 0,
+      "lights": 8,
+      "bytes": 644,
+      "sha256": "4552b5a789244e7112b0c88dd8ff9cad10f22f6a8520a5c50872e7ffac63990c"
+    },
+    "8_0": {
+      "buildings": 62,
+      "triangles": 1303,
+      "trees": 530,
+      "lights": 29,
+      "bytes": 12349,
+      "sha256": "a821ff21f46cc3ff02c7907acf3f008c22c03b5d34bc2c097f56a2387c62fe01"
+    },
+    "8_1": {
+      "buildings": 295,
+      "triangles": 7592,
+      "trees": 285,
+      "lights": 108,
+      "bytes": 57448,
+      "sha256": "25bea3e6e2eea61f4c0308fd58861cec3d9f746b56350187914bf2aa26a23288"
+    },
+    "8_10": {
+      "buildings": 19,
+      "triangles": 514,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 4225,
+      "sha256": "91b890ca8c395d89b60ef747e77af671947c651130b56c92b3466ddf18927073"
+    },
+    "8_11": {
+      "buildings": 328,
+      "triangles": 8349,
+      "trees": 93,
+      "lights": 60,
+      "bytes": 64253,
+      "sha256": "6e3652367f9b1dc52b4b300c4aceeb602ce5febdd6235e2d84b0b3f8d71feb7b"
+    },
+    "8_12": {
+      "buildings": 332,
+      "triangles": 12976,
+      "trees": 110,
+      "lights": 106,
+      "bytes": 105524,
+      "sha256": "e9e326670c8751f052ab23f94068b1a338e6cee8701f2d8b0fd7c984df5214ff"
+    },
+    "8_13": {
+      "buildings": 111,
+      "triangles": 4406,
+      "trees": 0,
+      "lights": 34,
+      "bytes": 34353,
+      "sha256": "3f1d72cab3ada70670e9c3d0c4a32bfb7193a1a6a1eead8c33d5b6661126a8d8"
+    },
+    "8_14": {
+      "buildings": 123,
+      "triangles": 3742,
+      "trees": 0,
+      "lights": 22,
+      "bytes": 31475,
+      "sha256": "b82fdd3d5f3223b1f901ba6a484b6e1a94e35cddc573f6b6e7367b85437cfa64"
+    },
+    "8_15": {
+      "buildings": 40,
+      "triangles": 1439,
+      "trees": 6,
+      "lights": 8,
+      "bytes": 12632,
+      "sha256": "ec535ce9d7f0ba612e373d66dd62f02b0f6b400917f3a6df34796b5d86bec211"
+    },
+    "8_16": {
+      "buildings": 108,
+      "triangles": 5033,
+      "trees": 17,
+      "lights": 50,
+      "bytes": 42076,
+      "sha256": "34a66ec79f92dc494c22da27f957d9217a609a1cd50c6bd558bb4161dd1e5fd1"
+    },
+    "8_17": {
+      "buildings": 9,
+      "triangles": 212,
+      "trees": 2,
+      "lights": 9,
+      "bytes": 2105,
+      "sha256": "24e4202ed8b31509fc4e56fbfaac677bfa7205cc61327064ffb191482d0fbaa1"
+    },
+    "8_18": {
+      "buildings": 16,
+      "triangles": 337,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 2973,
+      "sha256": "64bd2b50ad26712c539aafe25626f124d4471fdff907dc019be622c52c3ef56e"
+    },
+    "8_19": {
+      "buildings": 29,
+      "triangles": 700,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 6185,
+      "sha256": "58965e52ca4b247b1549ebce5c042fa1b759e4e9ead1ba1e4638c838b87dffeb"
+    },
+    "8_2": {
+      "buildings": 213,
+      "triangles": 8741,
+      "trees": 438,
+      "lights": 136,
+      "bytes": 69382,
+      "sha256": "b4671d195531e4fadebbae2c4766224de0401f255490bc5d4a5b6ee7868d2340"
+    },
+    "8_3": {
+      "buildings": 294,
+      "triangles": 10108,
+      "trees": 514,
+      "lights": 117,
+      "bytes": 79850,
+      "sha256": "884d1f1217d6335e4ccb515adb5fd36ebb27735b5cd959752cbe2dae4625cfc1"
+    },
+    "8_4": {
+      "buildings": 138,
+      "triangles": 5067,
+      "trees": 267,
+      "lights": 81,
+      "bytes": 39760,
+      "sha256": "8342d652c10be56383dcef1bd9b783ccd16aa83ad42c2b8581e590ca58997851"
+    },
+    "8_5": {
+      "buildings": 114,
+      "triangles": 2978,
+      "trees": 0,
+      "lights": 24,
+      "bytes": 25284,
+      "sha256": "adf818912709c5089cd2fbaa6ca72ccb66da144e3615f287b9f9d8097b23dd5a"
+    },
+    "8_6": {
+      "buildings": 556,
+      "triangles": 14264,
+      "trees": 167,
+      "lights": 87,
+      "bytes": 108842,
+      "sha256": "dd12c29f07719fd010750691ff8aac3c7a2f2863dba89811b61ffd8386f76fbf"
+    },
+    "8_7": {
+      "buildings": 360,
+      "triangles": 11119,
+      "trees": 182,
+      "lights": 120,
+      "bytes": 89333,
+      "sha256": "28aa60438538ec3df352ef53dae4a1525ab14dc26133a8dcfe22dd5714defcd4"
+    },
+    "8_8": {
+      "buildings": 134,
+      "triangles": 3515,
+      "trees": 4,
+      "lights": 38,
+      "bytes": 28325,
+      "sha256": "851a2cefc75f93e054bfb8f762ee997dd48e9421f2db9fe0732cb2fd807490ed"
+    },
+    "8_9": {
+      "buildings": 484,
+      "triangles": 6630,
+      "trees": 0,
+      "lights": 23,
+      "bytes": 35610,
+      "sha256": "0d8c422831fd689cfe55294aba87985a8358cd5c76b2aa7549f5d114745caabc"
+    },
+    "9_-1": {
+      "buildings": 489,
+      "triangles": 14739,
+      "trees": 248,
+      "lights": 131,
+      "bytes": 113458,
+      "sha256": "8bad60792f6261c967f8dc3a5d93f695852941fcb45524f63a038ec8129c2462"
+    },
+    "9_-2": {
+      "buildings": 175,
+      "triangles": 3594,
+      "trees": 210,
+      "lights": 63,
+      "bytes": 26044,
+      "sha256": "3e4363307c8c58971c5d8440ad7418df753f5865e13ae51bffb6f63f33734068"
+    },
+    "9_-3": {
+      "buildings": 25,
+      "triangles": 734,
+      "trees": 0,
+      "lights": 1,
+      "bytes": 6596,
+      "sha256": "7d9bf4e24e6f2a2a763f40da9437458f04f30de3760d66dfa4c98de7805b5122"
+    },
+    "9_-4": {
+      "buildings": 93,
+      "triangles": 2837,
+      "trees": 0,
+      "lights": 10,
+      "bytes": 24772,
+      "sha256": "c3b52521b6eda169aefad721107943768f3e9ba7e4a06a55c7fa1fee736a9380"
+    },
+    "9_-5": {
+      "buildings": 51,
+      "triangles": 1519,
+      "trees": 0,
+      "lights": 10,
+      "bytes": 13800,
+      "sha256": "242a17db3715214c7383c281deea59f94be1f118b99a833d704975d778f9140b"
+    },
+    "9_-6": {
+      "buildings": 22,
+      "triangles": 427,
+      "trees": 0,
+      "lights": 5,
+      "bytes": 3847,
+      "sha256": "55f6753a7fe8c4e44c1910ac86474097d956e4c7cc6e5406f31d15059e9ab2b2"
+    },
+    "9_0": {
+      "buildings": 456,
+      "triangles": 14263,
+      "trees": 296,
+      "lights": 125,
+      "bytes": 108342,
+      "sha256": "03cf7f60b49552b4770c3454e9264c8478b008033c0a5cb34e84424a97f2fcdf"
+    },
+    "9_1": {
+      "buildings": 156,
+      "triangles": 5610,
+      "trees": 636,
+      "lights": 314,
+      "bytes": 46870,
+      "sha256": "321e18a6b88e2cf5e49142c2ee35fb60869bf49bab822b92a21e2c3011d4946c"
+    },
+    "9_10": {
+      "buildings": 51,
+      "triangles": 1522,
+      "trees": 0,
+      "lights": 24,
+      "bytes": 11903,
+      "sha256": "fd935fc49325eae2f13d0a5ddaee69aa0eba9f2a67b1b5d7f1ec8cef1de799cb"
+    },
+    "9_11": {
+      "buildings": 262,
+      "triangles": 7925,
+      "trees": 18,
+      "lights": 57,
+      "bytes": 65189,
+      "sha256": "4f9cfa790075b720898bf2db6ce636a0721fe2c25cbca4aaa6e72bc584f406b6"
+    },
+    "9_12": {
+      "buildings": 330,
+      "triangles": 12057,
+      "trees": 18,
+      "lights": 73,
+      "bytes": 98280,
+      "sha256": "fb5e72a86986d89486c8ad37c189aa4540e61885975de01abd9bb50631fd84d6"
+    },
+    "9_13": {
+      "buildings": 281,
+      "triangles": 10634,
+      "trees": 36,
+      "lights": 76,
+      "bytes": 86505,
+      "sha256": "ae90527e1f22359c785ea319378d5bce732b8646884e83259f8d569f136993e4"
+    },
+    "9_14": {
+      "buildings": 281,
+      "triangles": 9524,
+      "trees": 9,
+      "lights": 68,
+      "bytes": 79841,
+      "sha256": "e5f7240121bdaf834ac395c67678fb351204a2cea85ba612b07ba7389a7d5280"
+    },
+    "9_15": {
+      "buildings": 125,
+      "triangles": 6634,
+      "trees": 49,
+      "lights": 81,
+      "bytes": 57031,
+      "sha256": "7b4a1102dd18c0429bee32e920d52752d452eb08164a69afae5fd3332e483e84"
+    },
+    "9_16": {
+      "buildings": 366,
+      "triangles": 13634,
+      "trees": 85,
+      "lights": 85,
+      "bytes": 114942,
+      "sha256": "83eac431e8798358fc4bab6595c981415a620cb2a5f8ff25c25d0d97bf4b4a0c"
+    },
+    "9_17": {
+      "buildings": 110,
+      "triangles": 4402,
+      "trees": 65,
+      "lights": 43,
+      "bytes": 36415,
+      "sha256": "040df552c5d08b91650056118947de53b89376e8df364d657eda2045378b48a5"
+    },
+    "9_19": {
+      "buildings": 22,
+      "triangles": 509,
+      "trees": 1,
+      "lights": 0,
+      "bytes": 4341,
+      "sha256": "3185d4187b8bc077498409dd298bc981f245eb284133839b5e56b98c3626e81f"
+    },
+    "9_2": {
+      "buildings": 179,
+      "triangles": 5523,
+      "trees": 349,
+      "lights": 91,
+      "bytes": 43142,
+      "sha256": "7ed728053c62aa44549921109aea52672a60a0cd9dd957903c19160ff13ed5eb"
+    },
+    "9_20": {
+      "buildings": 1,
+      "triangles": 10,
+      "trees": 0,
+      "lights": 0,
+      "bytes": 184,
+      "sha256": "08942296c83d1e0848cfb8af8857e5f8abff5b0f216457574a6744477a48a7f8"
+    },
+    "9_3": {
+      "buildings": 215,
+      "triangles": 3464,
+      "trees": 96,
+      "lights": 14,
+      "bytes": 25867,
+      "sha256": "45a30a03fbe499fc570c41fe35e5848a2ee4422474b7d96a1e87653faf4a70b5"
+    },
+    "9_4": {
+      "buildings": 197,
+      "triangles": 5514,
+      "trees": 30,
+      "lights": 53,
+      "bytes": 33970,
+      "sha256": "879a73810448193cd03abdc243a663bd303764d47230e2dbb21b077978ea03c2"
+    },
+    "9_5": {
+      "buildings": 17,
+      "triangles": 681,
+      "trees": 0,
+      "lights": 8,
+      "bytes": 5960,
+      "sha256": "c443cd2cc7070eb2da2e1f99da2008c2636044ff1f7d366524a708e54a48ae02"
+    },
+    "9_6": {
+      "buildings": 290,
+      "triangles": 9230,
+      "trees": 89,
+      "lights": 57,
+      "bytes": 73755,
+      "sha256": "6fc995b5d697f30c818f4e8964252f876aa64d258c0b2bdf36d6fd0875795849"
+    },
+    "9_7": {
+      "buildings": 501,
+      "triangles": 14372,
+      "trees": 18,
+      "lights": 89,
+      "bytes": 109448,
+      "sha256": "a80252e8f11adf213eb9a3bd0058d1594d32e843119a90b630dbf92b67227515"
+    },
+    "9_8": {
+      "buildings": 178,
+      "triangles": 5201,
+      "trees": 2,
+      "lights": 27,
+      "bytes": 38313,
+      "sha256": "8da82db3b99c67bb32ac76152f339f3a9d0746a9703ae940c316787a6632fc82"
+    },
+    "9_9": {
+      "buildings": 144,
+      "triangles": 4690,
+      "trees": 0,
+      "lights": 23,
+      "bytes": 38102,
+      "sha256": "7e8946895fe0ab62d0a3fa63e9623cb5941ccb27beb7b3dd7520f347c75a18bc"
+    }
+  },
+  "bounds": [
+    -7000,
+    -6600,
+    7000,
+    7800
+  ]
+}

@@ -4242,6 +4242,13 @@ function timeApiRequest(req, res, path) {
     return writeHead.apply(this, args);
   };
 }
+// Czechia 08.1 map tiles (docs/PLZEN-MAP-LAB.md): ~320 MB of regional packets and
+// scenery live in one folder outside git and outside every release, so a deploy
+// never drops them. Without that folder they come from dist/ (copied from public/).
+const MAP_DATA_DIR = resolve(
+  process.env.MAP_DATA_DIR || "/opt/ps3000/apps/questlayer-shared/map-data",
+);
+const MAP_DATA_PATH = /^\/ql-(?:cz|sites-08)\//;
 const server = createServer(async (req, res) => {
   res.setHeader("X-Content-Type-Options", "nosniff");
   res.setHeader("Referrer-Policy", "strict-origin-when-cross-origin");
@@ -4255,11 +4262,14 @@ const server = createServer(async (req, res) => {
       timeApiRequest(req, res, url.pathname);
       return await api(req, res, url);
     }
-    const target = resolvePublicFile(
-      resolve(APP_ROOT, "dist"),
-      url.pathname,
-      process.env.STATIC_ASSET_DIR,
-    );
+    const target =
+      MAP_DATA_PATH.test(url.pathname) && existsSync(MAP_DATA_DIR)
+        ? resolvePublicFile(MAP_DATA_DIR, url.pathname)
+        : resolvePublicFile(
+            resolve(APP_ROOT, "dist"),
+            url.pathname,
+            process.env.STATIC_ASSET_DIR,
+          );
     const ext = extname(target.file);
     res.writeHead(200, {
       "Content-Type": types[ext] || "application/octet-stream",

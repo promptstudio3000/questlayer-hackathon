@@ -2,6 +2,7 @@
 // (13 Nov 2026). Four short parts a player understands at a glance (Map, Game,
 // Help, Account); wallets, devices, receipts and developer switches wait
 // under one folded "Advanced".
+import { MapStyle } from "./map-lab/MapStyle";
 import { useState, type ReactNode } from "react";
 import {
   ArrowCounterClockwise,
@@ -125,6 +126,7 @@ export function SettingsScreen({
           {tile(MapTrifold, tr("City overview"), map.onOverview, map.overview)}
           {tile(GlobeHemisphereWest, tr("Globe"), map.onGlobe, map.globe)}
         </div>
+        <MapStyle />
         <SettingsSwitch icon={Compass} label={tr("Turn the map with me")} checked={map.rotate} onChange={map.onRotate} />
         <SettingsSwitch icon={Cube} label={tr("3D character")} checked={map3D} onChange={onMap3D} />
       </Group>
